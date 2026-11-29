@@ -32,7 +32,7 @@ try{
  dailyLoaded=true;
 }catch(e){console.warn('Daily lessons unavailable',e)}
 const latestDaily=lessons.reduce((n,l,i)=>l.date?i:n,-1);
-const all=[...new Map(lessons.flatMap(l=>l.words).map(w=>[w[0],w])).values()], key='travelEnglishV1';let state={known:[],correct:0,total:0,lesson:0};try{const s=JSON.parse(localStorage.getItem(key));if(s&&Array.isArray(s.known))state={...state,...s};}catch{} if(!lessons[state.lesson])state.lesson=0;if(latestDaily>=0&&state.lastAutoDate!==lessons[latestDaily].date){state.lesson=latestDaily;state.lastAutoDate=lessons[latestDaily].date;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}let tab='home',wordIndex=0,question=null,answered=false,speechRate=.65;const QUIZ_LIMIT=10;let quiz=null;let voiceMode='words',voiceIndex=0,conversation=null,recognizer=null,voiceToken=0,recorder=null,recordStream=null,recordUrl=null;const main=document.getElementById('main');function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{}updateHeader()}function lessonLabel(l,i){return l.number?l.title:'基礎主題 '+(i+1)+'｜'+l.title}
+const all=[...new Map(lessons.flatMap(l=>l.words).map(w=>[w[0],w])).values()], key='travelEnglishV1';let state={known:[],correct:0,total:0,lesson:0};try{const s=JSON.parse(localStorage.getItem(key));if(s&&Array.isArray(s.known))state={...state,...s};}catch{} if(!lessons[state.lesson])state.lesson=0;if(latestDaily>=0&&state.lastAutoDate!==lessons[latestDaily].date){state.lesson=latestDaily;state.lastAutoDate=lessons[latestDaily].date;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}let tab='home',wordIndex=0,question=null,answered=false,speechRate=.65;const QUIZ_LIMIT=10;let quiz=null;let voiceMode='words',voiceIndex=0,conversation=null,recognizer=null,captureCleanup=null,voiceToken=0,recorder=null,recordStream=null,recordUrl=null;const main=document.getElementById('main');function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{}updateHeader()}function lessonLabel(l,i){return l.number?l.title:'基礎主題 '+(i+1)+'｜'+l.title}
 function updateHeader(){const current=lessons[state.lesson];document.getElementById('currentLessonNumber').textContent=current.number?'第 '+current.number+' 堂課':'基礎主題 '+(state.lesson+1);document.getElementById('currentLessonTitle').textContent=current.title.replace(/^第\d+堂｜/,'');document.getElementById('currentLessonDate').textContent=current.date?'課程日期：'+current.date:'基礎複習教材';document.getElementById('bar').style.width=(state.known.length/all.length*100)+'%';document.getElementById('headline').textContent=`已掌握 ${state.known.length} / ${all.length} 個單字 · ${lessons.length} 個學習主題與課程`};function go(t){if(tab==='voice')stopVoice();tab=t;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));if(t==='quiz'&&(!quiz||quiz.lesson!==state.lesson))resetQuiz();render();window.scrollTo(0,0)}function say(text){if(!('speechSynthesis'in window)){alert('此瀏覽器不支援英文朗讀。');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=speechRate;speechSynthesis.speak(u)}function picker(){return `<label class="small lesson-select-label" for="lesson">選擇學習課程</label><select id="lesson">${lessons.map((l,i)=>`<option value="${i}" ${i===state.lesson?'selected':''}>${lessonLabel(l,i)}</option>`).join('')}</select>`}function preteach(l,d){
  const sentence=normalizeSpeech(d[0]).split(' ').join(' ');
  const matches=l.words.map((w,i)=>({w,i})).filter(({w})=>(' '+sentence+' ').includes(' '+normalizeSpeech(w[0])+' '));
@@ -65,12 +65,73 @@ function makeQuizQuestion(item){
 }
 function stopVoice(){
  voiceToken++;
+ if(captureCleanup){captureCleanup();captureCleanup=null}
  if(recognizer){try{recognizer.abort()}catch{}recognizer=null}
  if(recorder){try{if(recorder.state!=='inactive')recorder.stop()}catch{}recorder=null}
  if(recordStream){recordStream.getTracks().forEach(t=>t.stop());recordStream=null}
  if(recordUrl){URL.revokeObjectURL(recordUrl);recordUrl=null}
  if('speechSynthesis'in window)speechSynthesis.cancel();
 }
+
+function speechSegments(results){
+ const parts=[],alternatives=[];
+ for(let i=0;i<results.length;i++){
+  const r=results[i];if(!r?.length)continue;
+  const value=String(r[0].transcript||'').trim();if(!value)continue;
+  parts.push(value);
+  if(results.length===1)for(let j=1;j<Math.min(r.length,3);j++){const a=String(r[j].transcript||'').trim();if(a&&a!==value&&!alternatives.includes(a))alternatives.push(a)}
+ }
+ return {text:parts.join(' '),alternatives};
+}
+function beginSpeechCapture({Recognition,active,input,status,start,stop,send,record,append=false,short=false,onDone}){
+ if(!Recognition||recognizer||recordStream)return;
+ if('speechSynthesis'in window)speechSynthesis.cancel();
+ const base=append?input.value.trim():'';
+ if(!append)input.value='';
+ const original=input.value;
+ let r,latest='',alternatives=[],failed='',ended=false,watchdog=null,limit=null,stopTimer=null,ready=false;
+ const current=()=>active()&&recognizer===r&&!ended;
+ const join=t=>[base,t].filter(Boolean).join(' ');
+ const clearTimers=()=>{clearTimeout(watchdog);clearTimeout(limit);clearTimeout(stopTimer)};
+ function finish(){
+  if(!current())return;
+  ended=true;clearTimers();captureCleanup=null;recognizer=null;start.disabled=false;stop.disabled=true;
+  if(send)send.disabled=false;if(record)record.disabled=!(navigator.mediaDevices?.getUserMedia&&window.MediaRecorder);
+  input.readOnly=false;input.value=latest?join(latest):original;
+  status.textContent=failed?(latest?'已保留目前辨識文字。':'')+failed:latest?'已保留辨識文字，可確認後送出，或按「接續說」補上後半句。':'未收到語音。請確認顯示正在聆聽後再說，或改用短句模式／英文鍵盤聽寫。';
+  if(onDone)onDone({text:input.value,alternatives:alternatives.map(join)});
+ }
+ function stopNow(){
+  if(!current())return;stop.disabled=true;status.textContent='正在整理辨識結果…';
+  try{r.stop()}catch{}
+  stopTimer=setTimeout(()=>{if(current()){try{r.abort()}catch{}finish()}},3500);
+ }
+ try{
+  r=new Recognition();recognizer=r;r.lang='en-US';r.continuous=!short;r.interimResults=true;r.maxAlternatives=3;
+  start.disabled=true;stop.disabled=false;if(send)send.disabled=true;if(record)record.disabled=true;input.readOnly=true;
+  status.textContent='正在啟動麥克風，請先等候「正在聆聽」…';
+  captureCleanup=()=>{clearTimers();ended=true};
+  function listening(){if(!current())return;ready=true;clearTimeout(watchdog);status.textContent='🔴 正在聆聽，請慢慢說；說完按停止。'}
+  r.onstart=listening;r.onaudiostart=listening;
+  r.onspeechstart=()=>{if(current())status.textContent='🔴 已收到聲音，請繼續說完。'};
+  r.onresult=e=>{if(!current())return;const v=speechSegments(e.results);if(v.text){latest=v.text;alternatives=v.alternatives;input.value=join(latest);status.textContent='🔴 即時辨識中，說完後按停止。'}};
+  r.onerror=e=>{if(!current())return;failed=({'not-allowed':'麥克風或語音辨識未獲授權。請檢查 Safari 權限。','no-speech':'未偵測到語音，可接續說或重試。','network':'語音服務連線失敗，請確認網路。','audio-capture':'無法取得麥克風，請檢查權限。','aborted':'辨識已停止。','service-not-allowed':'瀏覽器語音服務不可用，可試英文鍵盤聽寫。'})[e.error]||'語音服務未完成，可切換短句模式。';status.textContent=failed;clearTimeout(stopTimer);stopTimer=setTimeout(finish,1500)};
+  r.onend=finish;stop.onclick=stopNow;
+  watchdog=setTimeout(()=>{if(current()&&!ready){failed='麥克風未能啟動，可用 Safari 或英文鍵盤聽寫。';try{r.abort()}catch{}finish()}},10000);
+  limit=setTimeout(stopNow,45000);
+  r.start();
+ }catch(e){
+  failed='無法啟動語音辨識，請使用 Safari 或英文鍵盤聽寫。';
+  if(r&&recognizer===r)finish();else status.textContent=failed;
+ }
+}
+function showSpeechOptions(container,input,values){
+ container.replaceChildren();
+ if(!values.length)return;
+ const p=document.createElement('p');p.className='small';p.textContent='其他辨識結果（可選擇）：';container.append(p);
+ values.forEach(value=>{const b=document.createElement('button');b.type='button';b.textContent=value;b.onclick=()=>{input.value=value;container.replaceChildren()};container.append(b)});
+}
+
 function normalizeSpeech(s){return String(s).toLowerCase().replace(/[’‘]/g,"'").replace(/\bit's\b/g,'it is').replace(/\bi'd\b/g,'i would').replace(/\bdon't\b/g,'do not').replace(/\bdoesn't\b/g,'does not').replace(/\bisn't\b/g,'is not').replace(/\bcan't\b/g,'cannot').replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim()}
 
 const roleScenes={
@@ -116,7 +177,7 @@ function renderConversation(l){
  main.innerHTML='<section class="card">'+picker()+'<div class="voice-modes"><button id="voiceWords">單字跟讀</button><button id="voiceSentences">句型跟讀</button><button id="voiceConversation" aria-pressed="true">雙向對話</button></div></section>'+
  '<section class="card"><h2>雙向語音對話</h2><p class="small">每次只問一題。你說完後再比對回答，準備好才進入下一句。此模式為教材引導式對話，非開放式 AI。</p><label class="small" for="scenePicker">選擇對話情境</label><select id="scenePicker"><option value="daily">今日課程｜英文老師</option>'+Object.entries(roleScenes).map(([k,s])=>'<option value="'+k+'" '+(cv.scene===k?'selected':'')+'>'+s.label+'</option>').join('')+'</select><label class="small" for="conversationRate">語速：<span id="conversationRateLabel">'+speechRate.toFixed(2)+'</span></label><input id="conversationRate" type="range" min="0.45" max="1" step="0.05" value="'+speechRate+'"></section>'+
  '<section class="card"><div class="row"><span class="tag">'+(cv.done?'完成':'第 '+(cv.index+1)+' / '+steps.length+' 回合')+'</span><button id="restartConversation">重新開始</button></div><div id="conversationLog" class="conversation-log" aria-live="polite"></div>'+
- (cv.done?'<h2>對話練習完成</h2><p>你已完成本次情境。可以重複練習或更換情境。</p>':'<div id="conversationPrompt"></div><div class="conversation-actions"><button class="primary" id="speakQuestion">'+(cv.started?'重聽問題':'開始對話')+'</button><button id="replyMic">🎙 開口回答</button><button id="replyStop" disabled>說完了</button></div><p class="small" id="conversationStatus" role="status">'+(recognition?'按開口回答，說完可點「說完了」。':'此瀏覽器未提供語音辨識，可用 iPhone 英文鍵盤聽寫或輸入回答。')+'</p><label class="small" for="replyText">你的英文回答（可修正辨識文字）</label><input id="replyText" class="voice-input" lang="en" autocapitalize="off" spellcheck="false" autocomplete="off" placeholder="Speak or type in English"><div class="conversation-actions"><button id="sendReply">送出回答</button><button id="showHint">查看提示</button></div><div id="answerHint" class="note" hidden></div><p id="conversationFeedback" role="status"></p><button class="primary" id="nextTurn" hidden>下一回合 →</button>')+'</section><p class="small">語音可能由瀏覽器服務處理；不會由本 App 儲存錄音或對話紀錄。辨識結果僅供練習，不是專業發音評分。</p>';
+ (cv.done?'<h2>對話練習完成</h2><p>你已完成本次情境。可以重複練習或更換情境。</p>':'<div id="conversationPrompt"></div><div class="conversation-actions"><button class="primary" id="speakQuestion">'+(cv.started?'重聽問題':'開始對話')+'</button><button id="replyMic">🎙 開口回答</button><button id="replyStop" disabled>說完了</button></div><div class="conversation-actions"><button id="replyContinue">接續說</button><button id="replyClear">清除重來</button></div><label class="small"><input type="checkbox" id="replyShort"> 短句相容模式（若長句收音失敗）</label><p class="small" id="conversationStatus" role="status">'+(recognition?'按開口回答，說完可點「說完了」。':'此瀏覽器未提供語音辨識，可用 iPhone 英文鍵盤聽寫或輸入回答。')+'</p><label class="small" for="replyText">你的英文回答（可修正辨識文字）</label><input id="replyText" class="voice-input" lang="en" autocapitalize="off" spellcheck="false" autocomplete="off" placeholder="Speak or type in English"><div id="replyAlternatives" class="conversation-actions"></div><div class="conversation-actions"><button id="sendReply">送出回答</button><button id="showHint">查看提示</button></div><div id="answerHint" class="note" hidden></div><p id="conversationFeedback" role="status"></p><button class="primary" id="nextTurn" hidden>下一回合 →</button>')+'</section><p class="small">語音可能由瀏覽器服務處理；不會由本 App 儲存錄音或對話紀錄。辨識結果僅供練習，不是專業發音評分。</p>';
  const el=id=>document.getElementById(id);
  const token=voiceToken,active=()=>tab==='voice'&&voiceMode==='conversation'&&token===voiceToken;
  el('scenePicker').value=cv.scene;
@@ -140,7 +201,7 @@ function renderConversation(l){
  function paint(){
   el('conversationFeedback').textContent=cv.feedback;el('conversationFeedback').className=cv.accepted?'ok':'small';
   el('nextTurn').hidden=!cv.accepted;el('nextTurn').textContent=cv.index===steps.length-1?'完成對話 →':'下一回合 →';
-  el('replyMic').disabled=!recognition||cv.accepted;el('sendReply').disabled=cv.accepted;el('replyText').disabled=cv.accepted;
+  el('replyMic').disabled=!recognition||cv.accepted;el('sendReply').disabled=cv.accepted;el('replyText').disabled=cv.accepted;el('replyContinue').disabled=!recognition||cv.accepted;el('replyClear').disabled=cv.accepted;
  }
  paint();
  el('showHint').onclick=()=>{const h=el('answerHint');h.hidden=false;h.textContent='參考回答：'+step.answers[0];if(!recognizer)say(step.answers[0])};
@@ -154,20 +215,17 @@ function renderConversation(l){
   showLog();paint();say(cv.lastReply);
  }
  el('sendReply').onclick=submitReply;el('replyText').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();submitReply()}};
- el('replyMic').onclick=()=>{
+ function captureReply(append){
   if(!recognition||recognizer||cv.accepted)return;
-  cv.started=true;showLog();if('speechSynthesis'in window)speechSynthesis.cancel();
-  try{
-   const r=new recognition();recognizer=r;r.lang='en-US';r.continuous=false;r.interimResults=false;
-   el('replyMic').disabled=true;el('replyStop').disabled=false;el('sendReply').disabled=true;el('replyText').value='';el('conversationStatus').textContent='正在聆聽，慢慢說完。';
-   let got=false,failed=false;
-   r.onresult=e=>{if(active()&&recognizer===r){got=true;el('replyText').value=e.results[e.resultIndex][0].transcript}};
-   r.onerror=e=>{if(!active()||recognizer!==r)return;failed=true;el('conversationStatus').textContent=e.error==='not-allowed'?'未取得麥克風或語音辨識權限，可改用 Safari 或鍵盤聽寫。':'語音辨識未完成，請再試或使用鍵盤聽寫。'};
-   r.onend=()=>{if(!active()||recognizer!==r)return;recognizer=null;el('replyMic').disabled=false;el('replyStop').disabled=true;el('sendReply').disabled=false;if(!failed)el('conversationStatus').textContent=got?'辨識完成，確認文字後按送出回答。':'沒有辨識到語音，請再試。'};
-   r.start();
-  }catch(e){recognizer=null;el('replyMic').disabled=false;el('replyStop').disabled=true;el('sendReply').disabled=false;el('conversationStatus').textContent='無法啟動辨識，請使用鍵盤聽寫或 Safari。'}
- };
- el('replyStop').onclick=()=>{try{recognizer?.stop()}catch{}};
+  cv.started=true;showLog();el('replyAlternatives').replaceChildren();
+  el('replyContinue').disabled=true;el('replyClear').disabled=true;
+  beginSpeechCapture({Recognition:recognition,active,input:el('replyText'),status:el('conversationStatus'),start:el('replyMic'),stop:el('replyStop'),send:el('sendReply'),append,short:el('replyShort').checked,onDone:({alternatives})=>{
+   el('replyContinue').disabled=false;el('replyClear').disabled=false;showSpeechOptions(el('replyAlternatives'),el('replyText'),alternatives);
+  }});
+ }
+ el('replyContinue').disabled=!recognition||cv.accepted;el('replyClear').disabled=cv.accepted;
+ el('replyMic').onclick=()=>captureReply(false);el('replyContinue').onclick=()=>captureReply(true);
+ el('replyClear').onclick=()=>{if(!recognizer&&!cv.accepted){el('replyText').value='';el('replyAlternatives').replaceChildren();el('conversationStatus').textContent='已清除，可以重新回答。'}};
  el('nextTurn').onclick=()=>{if(!cv.accepted)return;stopVoice();cv.index++;cv.accepted=false;cv.feedback='';cv.lastReply='';cv.started=true;if(cv.index>=steps.length)cv.done=true;render();if(!cv.done)say(steps[cv.index].q)};
 }
 
@@ -179,10 +237,10 @@ function renderVoice(l){
  main.innerHTML='<section class="card">'+picker()+'<div class="voice-modes"><button id="voiceWords" aria-pressed="'+(voiceMode==='words')+'">單字跟讀</button><button id="voiceSentences" aria-pressed="'+(voiceMode==='sentences')+'">句型跟讀</button><button id="voiceConversation" aria-pressed="false">雙向對話</button></div></section>'+
  '<section class="card voice-card"><div class="row"><span class="tag">第 '+(voiceIndex+1)+' / '+rows.length+' 項</span><span class="small">不限跟讀次數</span></div><h2 style="margin-top:12px">先聽，再開口跟讀</h2>'+(voiceMode==='sentences'?preteach(l,item):'')+'<p class="voice-target">'+target+'</p><p>'+item[voiceMode==='words'?4:1]+'</p>'+
  (voiceMode==='words'?'<p class="phon">IPA '+item[1]+'　KK '+item[2]+'</p><p>注音近似：'+item[3]+'</p>':'<p class="note">'+item[2]+'</p>')+
- '<div class="voice-controls"><button class="primary" id="voiceListen">▶ 聽慢速示範</button><button id="voiceMic">🎙 開始辨識</button><button id="voiceStop" disabled>停止辨識</button></div>'+
+ '<div class="voice-controls"><button class="primary" id="voiceListen">▶ 聽慢速示範</button><button id="voiceMic">🎙 開始辨識</button><button id="voiceStop" disabled>說完了</button></div><div class="voice-controls"><button id="voiceContinue">接續說</button><button id="voiceClear">清除重來</button></div><label class="small"><input type="checkbox" id="voiceShort"> 短句相容模式（若長句收音失敗）</label>'+
  '<label class="small" for="voiceRate">朗讀速度：<span id="voiceRateLabel">'+speechRate.toFixed(2)+'</span></label><input id="voiceRate" type="range" min="0.45" max="1" step="0.05" value="'+speechRate+'">'+
  '<p class="voice-status small" id="voiceStatus" role="status">'+(recognition?'按開始辨識，允許麥克風後跟讀。':'此瀏覽器未提供直接語音辨識，可用下方錄音或鍵盤英文聽寫。')+'</p>'+
- '<label class="small" for="voiceText">辨識文字／英文鍵盤聽寫</label><input class="voice-input" id="voiceText" lang="en" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="辨識結果顯示於此"><button id="voiceCheck" style="margin-top:8px">比對文字</button><p id="voiceFeedback" role="status"></p>'+
+ '<label class="small" for="voiceText">辨識文字／英文鍵盤聽寫</label><input class="voice-input" id="voiceText" lang="en" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="辨識結果顯示於此"><div id="voiceAlternatives" class="conversation-actions"></div><button id="voiceCheck" style="margin-top:8px">比對文字</button><p id="voiceFeedback" role="status"></p>'+
  '<p class="small">比對的是辨識出的文字，不是音標、口音或發音分數。語音辨識可能由瀏覽器服務處理，可能需要網路。</p>'+
  '<div class="note"><b>錄音回聽</b><p class="small">自行比較示範與自己的聲音。錄音只保留在此頁面，不上傳到本 App 的伺服器。</p><div class="voice-controls"><button id="voiceRecord">開始錄音</button><button id="voiceEndRecord" disabled>停止錄音</button></div><p id="recordStatus" class="small" role="status"></p><audio id="voiceAudio" controls hidden></audio></div>'+
  '<div class="row" style="margin-top:14px"><button id="voicePrev" '+(voiceIndex===0?'disabled':'')+'>← 上一項</button><button id="voiceNext">'+(voiceIndex===rows.length-1?(voiceMode==='words'?'進入句型 →':'返回首頁 →'):'下一項 →')+'</button></div></section>';
@@ -194,21 +252,17 @@ function renderVoice(l){
  el('voiceRate').oninput=e=>{speechRate=Number(e.target.value);el('voiceRateLabel').textContent=speechRate.toFixed(2)};
  function compare(){const spoken=normalizeSpeech(el('voiceText').value),expected=normalizeSpeech(target),p=el('voiceFeedback');p.className=spoken===expected?'ok':'small';p.textContent=!spoken?'尚未取得文字，請再試一次。':spoken===expected?'辨識文字與目標一致！可再跟讀一次。':'辨識文字與目標不同，請聽示範後再試。目標：'+target}
  el('voiceCheck').onclick=compare;el('voiceMic').disabled=!recognition;
- el('voiceMic').onclick=()=>{
-  if(recognizer||recordStream)return;
-  if('speechSynthesis'in window)speechSynthesis.cancel();
-  try{
-   const r=new recognition();recognizer=r;r.lang='en-US';r.continuous=false;r.interimResults=false;
-   el('voiceMic').disabled=true;el('voiceRecord').disabled=true;el('voiceStop').disabled=false;el('voiceFeedback').textContent='';el('voiceText').value='';el('voiceStatus').textContent='正在啟動語音辨識…';
-   r.onstart=()=>{if(active()&&recognizer===r)el('voiceStatus').textContent='正在聆聽，請慢慢說完英文。'};
-   let got=false,failed=false;
-   r.onresult=e=>{if(!active()||recognizer!==r)return;const value=e.results[e.resultIndex][0].transcript;got=true;el('voiceText').value=value;compare()};
-   r.onerror=e=>{if(!active()||recognizer!==r)return;failed=true;el('voiceStatus').textContent=({'not-allowed':'麥克風或語音辨識未獲授權，請允許權限或用 Safari 開啟網站。','no-speech':'沒有辨識到語音，請再試。','network':'語音服務連線失敗，請檢查網路。','audio-capture':'無法使用麥克風。'})[e.error]||'語音辨識未完成，可重新嘗試或使用錄音回聽。'};
-   r.onend=()=>{if(!active()||recognizer!==r)return;recognizer=null;el('voiceMic').disabled=false;el('voiceRecord').disabled=false;el('voiceStop').disabled=true;if(!failed)el('voiceStatus').textContent=got?'辨識完成，可再次跟讀。':'未取得辨識結果，請再試。'};
-   r.start();
-  }catch(e){recognizer=null;el('voiceMic').disabled=false;el('voiceRecord').disabled=false;el('voiceStop').disabled=true;el('voiceStatus').textContent='無法啟動語音辨識，請使用 Safari 或錄音回聽。'}
- };
- el('voiceStop').onclick=()=>{try{recognizer?.stop()}catch{}};
+ function captureWord(append){
+  if(!recognition||recognizer||recordStream)return;
+  el('voiceAlternatives').replaceChildren();el('voiceFeedback').textContent='';
+  el('voiceContinue').disabled=true;el('voiceClear').disabled=true;
+  beginSpeechCapture({Recognition:recognition,active,input:el('voiceText'),status:el('voiceStatus'),start:el('voiceMic'),stop:el('voiceStop'),send:el('voiceCheck'),record:el('voiceRecord'),append,short:el('voiceShort').checked,onDone:({text,alternatives})=>{
+   el('voiceContinue').disabled=false;el('voiceClear').disabled=false;showSpeechOptions(el('voiceAlternatives'),el('voiceText'),alternatives);if(text)compare();
+  }});
+ }
+ el('voiceContinue').disabled=!recognition;
+ el('voiceMic').onclick=()=>captureWord(false);el('voiceContinue').onclick=()=>captureWord(true);
+ el('voiceClear').onclick=()=>{if(!recognizer){el('voiceText').value='';el('voiceFeedback').textContent='';el('voiceAlternatives').replaceChildren();el('voiceStatus').textContent='已清除，可以重新跟讀。'}};
  const canRecord=!!(navigator.mediaDevices?.getUserMedia&&window.MediaRecorder);
  el('voiceRecord').disabled=!canRecord;
  if(!canRecord)el('recordStatus').textContent='此瀏覽器不支援錄音回聽。';
