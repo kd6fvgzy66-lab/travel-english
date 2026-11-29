@@ -4,6 +4,7 @@
 .quiz-progress{margin:10px 0 18px}.quiz-progress .progress i{background:#239b83}.option.correct-answer{border-color:#13856d;background:#e6f6f2;color:#08765f;opacity:1}.option.wrong-answer{border-color:#b54738;color:#b54738;opacity:1}.quiz-result{font-size:36px;font-weight:750;margin:6px 0}.quiz-actions{display:flex;gap:8px;flex-wrap:wrap}
 .daily-material{margin-top:20px}.daily-material h3{font-size:18px;margin:20px 0 10px}.lesson-entry{border:1px solid #d1deea;border-radius:12px;padding:12px;margin:8px 0}.lesson-entry .word{font-size:22px}.lesson-entry .sentence{font-size:19px}.lesson-entry button{margin-top:8px;padding:7px 12px}.daily-overview{border-bottom:1px solid #dce5ee;padding-bottom:14px;margin-bottom:14px}.daily-overview h3{margin:6px 0}.daily-links{display:flex;gap:8px;flex-wrap:wrap}.daily-links button{flex:1}.lesson-entry .small{overflow-wrap:anywhere}
 .voice-target{font-size:25px;line-height:1.45;font-weight:750;overflow-wrap:anywhere}.voice-controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.voice-controls button{flex:1;min-width:120px}.voice-status{min-height:26px}.voice-input{width:100%;font:inherit;color:inherit;background:transparent;border:1px solid #a9bbcc;border-radius:12px;padding:12px}.voice-modes{display:flex;gap:8px;margin-top:12px}.voice-modes button{flex:1}.voice-modes button[aria-pressed=true]{background:#17395d;color:white}.voice-card audio{width:100%;margin:8px 0}nav button{min-width:0;font-size:12px} @media(max-width:340px){nav button{font-size:11px;padding:5px 1px}}
+.conversation-log{display:flex;flex-direction:column;gap:12px;margin:12px 0}.chat-bubble{max-width:92%;align-self:flex-start;background:#edf4fb;border-radius:14px;padding:12px;overflow-wrap:anywhere}.chat-bubble.mine{align-self:flex-end;background:#17395d;color:#fff}.chat-bubble p{margin:5px 0}.chat-bubble .small{font-size:12px}.chat-bubble.mine .small{color:#c8d9eb}.conversation-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.conversation-actions button{flex:1}.voice-modes{flex-wrap:wrap}.voice-modes button{min-width:85px;padding:9px 6px}@media(prefers-color-scheme:dark){.chat-bubble{background:#2b4156}}
 </style></head><body><header><div><div class="hero-small">TRAVEL ENGLISH · 初階自助旅行</div><h1>每日旅遊英文</h1><p>每天一點，開口更有自信。</p><div class="lesson-banner" aria-live="polite"><div class="label">目前學習課程</div><strong id="currentLessonNumber">載入中…</strong><div class="subject" id="currentLessonTitle"></div><div class="hero-small" id="currentLessonDate"></div></div><div class="progress" aria-label="單字學習進度"><i id="bar"></i></div><div class="hero-small" id="headline"></div></div></header><main id="main"></main><nav aria-label="主要功能"><div><button data-tab="home" class="active"><span>⌂</span>首頁</button><button data-tab="words"><span>Ａ</span>單字</button><button data-tab="dialog"><span>▤</span>會話</button><button data-tab="voice"><span>♩</span>口說</button><button data-tab="quiz"><span>✓</span>測驗</button><button data-tab="stats"><span>▥</span>進度</button></div></nav><script>
 const lessons=[
 {title:'問路與交通',words:[['station','/ˈsteɪʃən/','[ˈsteʃən]','ㄙㄊㄟ－ㄕㄣ','車站'],['restroom','/ˈrestrʊm/','[ˈrɛstrʊm]','ㄖㄟㄙㄊ－ㄖㄨㄇ','洗手間'],['left','/left/','[lɛft]','ㄌㄟㄈㄊ','左邊'],['right','/raɪt/','[raɪt]','ㄖㄞㄊ','右邊'],['straight','/streɪt/','[stret]','ㄙㄊㄖㄟㄊ','直行']],dialog:[['Excuse me, where is the station?','不好意思，車站在哪裡？','Excuse me：不好意思；where：哪裡；is：be 動詞；the station：車站。'],['Go straight and turn left.','直走然後左轉。','Go straight：直走；and：然後；turn left：左轉。'],["It’s on the right.",'它在右邊。','It’s = It is；on the right：在右邊。']]},
@@ -30,8 +31,8 @@ try{
  dailyLoaded=true;
 }catch(e){console.warn('Daily lessons unavailable',e)}
 const latestDaily=lessons.reduce((n,l,i)=>l.date?i:n,-1);
-const all=[...new Map(lessons.flatMap(l=>l.words).map(w=>[w[0],w])).values()], key='travelEnglishV1';let state={known:[],correct:0,total:0,lesson:0};try{const s=JSON.parse(localStorage.getItem(key));if(s&&Array.isArray(s.known))state={...state,...s};}catch{} if(!lessons[state.lesson])state.lesson=0;if(latestDaily>=0&&state.lastAutoDate!==lessons[latestDaily].date){state.lesson=latestDaily;state.lastAutoDate=lessons[latestDaily].date;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}let tab='home',wordIndex=0,question=null,answered=false,speechRate=.65;const QUIZ_LIMIT=10;let quiz=null;let voiceMode='words',voiceIndex=0,recognizer=null,voiceToken=0,recorder=null,recordStream=null,recordUrl=null;const main=document.getElementById('main');function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{}updateHeader()}function lessonLabel(l,i){return l.number?l.title:'基礎主題 '+(i+1)+'｜'+l.title}
-function updateHeader(){const current=lessons[state.lesson];document.getElementById('currentLessonNumber').textContent=current.number?'第 '+current.number+' 堂課':'基礎主題 '+(state.lesson+1);document.getElementById('currentLessonTitle').textContent=current.title.replace(/^第\d+堂｜/,'');document.getElementById('currentLessonDate').textContent=current.date?'課程日期：'+current.date:'基礎複習教材';document.getElementById('bar').style.width=(state.known.length/all.length*100)+'%';document.getElementById('headline').textContent=`已掌握 ${state.known.length} / ${all.length} 個單字 · ${lessons.length} 個學習主題與課程`};function go(t){if(tab==='voice'&&t!=='voice')stopVoice();tab=t;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));if(t==='quiz'&&(!quiz||quiz.lesson!==state.lesson))resetQuiz();render();window.scrollTo(0,0)}function say(text){if(!('speechSynthesis'in window)){alert('此瀏覽器不支援英文朗讀。');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=speechRate;speechSynthesis.speak(u)}function picker(){return `<label class="small lesson-select-label" for="lesson">選擇學習課程</label><select id="lesson">${lessons.map((l,i)=>`<option value="${i}" ${i===state.lesson?'selected':''}>${lessonLabel(l,i)}</option>`).join('')}</select>`}function dailyInfo(l){
+const all=[...new Map(lessons.flatMap(l=>l.words).map(w=>[w[0],w])).values()], key='travelEnglishV1';let state={known:[],correct:0,total:0,lesson:0};try{const s=JSON.parse(localStorage.getItem(key));if(s&&Array.isArray(s.known))state={...state,...s};}catch{} if(!lessons[state.lesson])state.lesson=0;if(latestDaily>=0&&state.lastAutoDate!==lessons[latestDaily].date){state.lesson=latestDaily;state.lastAutoDate=lessons[latestDaily].date;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}let tab='home',wordIndex=0,question=null,answered=false,speechRate=.65;const QUIZ_LIMIT=10;let quiz=null;let voiceMode='words',voiceIndex=0,conversation=null,recognizer=null,voiceToken=0,recorder=null,recordStream=null,recordUrl=null;const main=document.getElementById('main');function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{}updateHeader()}function lessonLabel(l,i){return l.number?l.title:'基礎主題 '+(i+1)+'｜'+l.title}
+function updateHeader(){const current=lessons[state.lesson];document.getElementById('currentLessonNumber').textContent=current.number?'第 '+current.number+' 堂課':'基礎主題 '+(state.lesson+1);document.getElementById('currentLessonTitle').textContent=current.title.replace(/^第\d+堂｜/,'');document.getElementById('currentLessonDate').textContent=current.date?'課程日期：'+current.date:'基礎複習教材';document.getElementById('bar').style.width=(state.known.length/all.length*100)+'%';document.getElementById('headline').textContent=`已掌握 ${state.known.length} / ${all.length} 個單字 · ${lessons.length} 個學習主題與課程`};function go(t){if(tab==='voice')stopVoice();tab=t;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));if(t==='quiz'&&(!quiz||quiz.lesson!==state.lesson))resetQuiz();render();window.scrollTo(0,0)}function say(text){if(!('speechSynthesis'in window)){alert('此瀏覽器不支援英文朗讀。');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=speechRate;speechSynthesis.speak(u)}function picker(){return `<label class="small lesson-select-label" for="lesson">選擇學習課程</label><select id="lesson">${lessons.map((l,i)=>`<option value="${i}" ${i===state.lesson?'selected':''}>${lessonLabel(l,i)}</option>`).join('')}</select>`}function dailyInfo(l){
  if(!l.date)return '';
  const isReview=/^第\d+堂｜一週總複習/.test(l.title)||l.review.some(s=>s.includes('以上皆為舊單字'));
  const reconstructed=l.title.includes('課程重建');
@@ -64,11 +65,111 @@ function stopVoice(){
  if('speechSynthesis'in window)speechSynthesis.cancel();
 }
 function normalizeSpeech(s){return String(s).toLowerCase().replace(/[’‘]/g,"'").replace(/\bit's\b/g,'it is').replace(/\bi'd\b/g,'i would').replace(/\bdon't\b/g,'do not').replace(/\bdoesn't\b/g,'does not').replace(/\bisn't\b/g,'is not').replace(/\bcan't\b/g,'cannot').replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim()}
+
+const roleScenes={
+ hotel:{label:'飯店入住',role:'飯店櫃檯',steps:[
+ {q:'Hello. Do you have a reservation?',zh:'您好，您有預訂嗎？',hint:'告知櫃檯你有預訂。',answers:["I have a reservation.","Yes, I do.","Yes, I have a reservation."],patterns:[/\b(?:have|made) (?:a |my )?(?:reservation|booking)\b/,/^(?:yes|yes i do)$/],reply:'Great.'},
+ {q:'May I see your passport, please?',zh:'可以看一下您的護照嗎？',hint:'這是我的護照。',answers:["Here is my passport.","Here you are."],patterns:[/\bhere (?:is my passport|you are)\b/,/\b(?:sure|of course|certainly)\b/],reply:'Thank you.'},
+ {q:'Is there anything else I can help you with?',zh:'還有什麼需要幫忙嗎？',hint:'詢問電梯、房間或是否可以寄放行李。',answers:["Where is the elevator?","Can I leave my luggage here?","Where is my room?"],patterns:[/\bwhere\b.*\b(?:elevator|lift|room)\b/,/\b(?:leave|store|keep)\b.*\b(?:luggage|bag|bags)\b/,/^(?:no|no thank you|that is all thank you|thats all thank you)$/],reply:s=>/\b(?:elevator|lift)\b/.test(s)?"The elevator is on the right.":/\b(?:luggage|bag|bags)\b/.test(s)?"Of course. You can leave your luggage here.":/\broom\b/.test(s)?"Your room is on the second floor.":"Enjoy your stay."}]},
+ cafe:{label:'餐廳點餐',role:'餐廳店員',steps:[
+ {q:'Hello! What would you like to drink?',zh:'您好！您想喝什麼？',hint:'點一杯咖啡、茶或水。',answers:["I'd like a cup of coffee, please.","I'd like tea, please.","I'd like a glass of water."],patterns:[/\b(?:coffee|tea|water|juice|milk)\b/],reply:s=>/\btea\b/.test(s)?"One tea.":/\bwater\b/.test(s)?"One water.":/\bcoffee\b/.test(s)?"One coffee.":"Of course."},
+ {q:'Anything else?',zh:'還需要其他的嗎？',hint:'可以再點一樣飲料，或說這樣就好。',answers:["That's all, thank you.","No, thank you.","A glass of water, please."],patterns:[/\b(?:all|no|coffee|tea|water|juice|milk)\b/],reply:s=>/\b(?:coffee|tea|water|juice|milk)\b/.test(s)&&!/\bno\b/.test(s)?"Of course.":"All right."},
+ {q:'Would you like to pay by card or in cash?',zh:'您要刷卡還是付現金？',hint:'用英文回答付款方式。',answers:["Can I pay by card?","By card, please.","In cash, please."],patterns:[/\b(?:card|cash)\b/],reply:s=>/\bcash\b/.test(s)?"Cash is fine. Thank you!":"Card is fine. Thank you!"}]},
+ directions:{label:'問路與方向',role:'路人',steps:[
+ {q:'Hello. Can I help you?',zh:'您好，有什麼可以幫忙的嗎？',hint:'請問車站或洗手間在哪裡？',answers:["Where is the station?","Where is the restroom, please?"],patterns:[/\bwhere\b.*\b(?:station|restroom|toilet|bathroom|airport)\b/],reply:s=>/\b(?:restroom|toilet|bathroom)\b/.test(s)?"The restroom is on the left.":"Go straight and turn right."},
+ {q:'Do you understand?',zh:'您了解嗎？',hint:'回答了解，或請對方再說一次。',answers:["Yes, I do.","Can you say that again, please?"],patterns:[/^(?:yes|yes i do|i understand|okay|ok)$/,/\b(?:again|repeat)\b/],reply:s=>/\b(?:again|repeat)\b/.test(s)?"Go straight. Look for the sign.":"Great."},
+ {q:'Is there anything else?',zh:'還有其他需要嗎？',hint:'向對方道謝。',answers:["No, thank you.","That's all, thank you."],patterns:[/\b(?:thank|thanks|no)\b/],reply:"You're welcome!"}]},
+ shopping:{label:'購物與結帳',role:'商店店員',steps:[
+ {q:'Hello! Can I help you?',zh:'您好，有什麼可以幫忙的嗎？',hint:'詢問是否可以試穿。',answers:["Can I try this on?","Can I try it on?"],patterns:[/\btry\b.*\bon\b/],reply:"Of course."},
+ {q:'What size would you like?',zh:'您想要什麼尺寸？',hint:'回答大、中、小尺寸。',answers:["A large, please.","Do you have this in a large?","Medium, please."],patterns:[/\b(?:large|medium|small|extra large)\b/],reply:s=>/\bsmall\b/.test(s)?"Here is a small.":/\bmedium\b/.test(s)?"Here is a medium.":"Here is a large."},
+ {q:'How would you like to pay?',zh:'您想怎麼付款？',hint:'回答刷卡或現金付款。',answers:["Can I pay by card?","Can I pay in cash?"],patterns:[/\b(?:card|cash)\b/],reply:"Certainly. Here is your receipt."}]},
+ airport:{label:'機場與登機',role:'機場人員',steps:[
+ {q:'Hello. May I see your passport?',zh:'您好，可以看一下護照嗎？',hint:'把護照交給機場人員。',answers:["Here is my passport.","Here you are."],patterns:[/\bhere (?:is my passport|you are)\b/,/\b(?:sure|certainly)\b/],reply:"Thank you."},
+ {q:'Do you need any help finding your flight?',zh:'需要幫忙找航班嗎？',hint:'詢問登機門在哪裡。',answers:["Where is my boarding gate?","Where is the gate?"],patterns:[/\bwhere\b.*\bgate\b/],reply:"Your gate is on the second floor."},
+ {q:'Do you have another question?',zh:'還有其他問題嗎？',hint:'詢問幾點登機。',answers:["What time is boarding?","What time does boarding start?"],patterns:[/\b(?:what time|when)\b.*\bboard(?:ing)?\b/],reply:"Boarding starts at three."}]}
+};
+function conversationSteps(l,scene){
+ if(scene!=='daily')return roleScenes[scene].steps;
+ const words=l.words.slice(0,3).map(w=>({q:'How do you say this word in English?',zh:'這個單字的英文怎麼說？',hint:w[4],answers:[w[0]],patterns:[],reply:'Good. Let us practice the next one.'}));
+ const dialogs=l.dialog.map(d=>({q:'Can you say this in English?',zh:'你可以用英文說出這句話嗎？',hint:d[1],answers:[d[0]],patterns:[],reply:'Good. Let us continue.'}));
+ return [...words,...dialogs].slice(0,10);
+}
+function matchConversation(step,input){
+ const n=normalizeSpeech(input);
+ if(!n)return false;
+ const exact=step.answers.some(a=>normalizeSpeech(a)===n);
+ return exact||step.patterns.some(p=>p.test(n));
+}
+function renderConversation(l){
+ const lessonKey=l.date||String(state.lesson);
+ if(!conversation||conversation.lesson!==lessonKey)conversation={lesson:lessonKey,scene:'daily',index:0,attempts:0,done:false,started:false,history:[],feedback:'',lastReply:'',accepted:false};
+ const cv=conversation,steps=conversationSteps(l,cv.scene),step=steps[cv.index],role=cv.scene==='daily'?'英文老師':roleScenes[cv.scene].role;
+ const recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+ const escapeHtml=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+ main.innerHTML='<section class="card">'+picker()+'<div class="voice-modes"><button id="voiceWords">單字跟讀</button><button id="voiceSentences">句型跟讀</button><button id="voiceConversation" aria-pressed="true">雙向對話</button></div></section>'+
+ '<section class="card"><h2>雙向語音對話</h2><p class="small">每次只問一題。你說完後再比對回答，準備好才進入下一句。此模式為教材引導式對話，非開放式 AI。</p><label class="small" for="scenePicker">選擇對話情境</label><select id="scenePicker"><option value="daily">今日課程｜英文老師</option>'+Object.entries(roleScenes).map(([k,s])=>'<option value="'+k+'" '+(cv.scene===k?'selected':'')+'>'+s.label+'</option>').join('')+'</select><label class="small" for="conversationRate">語速：<span id="conversationRateLabel">'+speechRate.toFixed(2)+'</span></label><input id="conversationRate" type="range" min="0.45" max="1" step="0.05" value="'+speechRate+'"></section>'+
+ '<section class="card"><div class="row"><span class="tag">'+(cv.done?'完成':'第 '+(cv.index+1)+' / '+steps.length+' 回合')+'</span><button id="restartConversation">重新開始</button></div><div id="conversationLog" class="conversation-log" aria-live="polite"></div>'+
+ (cv.done?'<h2>對話練習完成</h2><p>你已完成本次情境。可以重複練習或更換情境。</p>':'<div id="conversationPrompt"></div><div class="conversation-actions"><button class="primary" id="speakQuestion">'+(cv.started?'重聽問題':'開始對話')+'</button><button id="replyMic">🎙 開口回答</button><button id="replyStop" disabled>說完了</button></div><p class="small" id="conversationStatus" role="status">'+(recognition?'按開口回答，說完可點「說完了」。':'此瀏覽器未提供語音辨識，可用 iPhone 英文鍵盤聽寫或輸入回答。')+'</p><label class="small" for="replyText">你的英文回答（可修正辨識文字）</label><input id="replyText" class="voice-input" lang="en" autocapitalize="off" spellcheck="false" autocomplete="off" placeholder="Speak or type in English"><div class="conversation-actions"><button id="sendReply">送出回答</button><button id="showHint">查看提示</button></div><div id="answerHint" class="note" hidden></div><p id="conversationFeedback" role="status"></p><button class="primary" id="nextTurn" hidden>下一回合 →</button>')+'</section><p class="small">語音可能由瀏覽器服務處理；不會由本 App 儲存錄音或對話紀錄。辨識結果僅供練習，不是專業發音評分。</p>';
+ const el=id=>document.getElementById(id);
+ const token=voiceToken,active=()=>tab==='voice'&&voiceMode==='conversation'&&token===voiceToken;
+ el('scenePicker').value=cv.scene;
+ el('scenePicker').onchange=e=>{const scene=e.target.value;stopVoice();conversation={lesson:lessonKey,scene,index:0,attempts:0,done:false,started:false,history:[],feedback:'',lastReply:'',accepted:false};render()};
+ el('restartConversation').onclick=()=>{stopVoice();conversation={lesson:lessonKey,scene:cv.scene,index:0,attempts:0,done:false,started:false,history:[],feedback:'',lastReply:'',accepted:false};render()};
+ el('voiceWords').onclick=()=>{stopVoice();voiceMode='words';voiceIndex=0;render()};el('voiceSentences').onclick=()=>{stopVoice();voiceMode='sentences';voiceIndex=0;render()};
+ el('conversationRate').oninput=e=>{speechRate=Number(e.target.value);el('conversationRateLabel').textContent=speechRate.toFixed(2)};
+ function bubble(who,body,zh){
+  const b=document.createElement('div');b.className='chat-bubble'+(who==='你'?' mine':'');const a=document.createElement('div');a.className='small';a.textContent=who;b.append(a);const p=document.createElement('p');p.textContent=body;b.append(p);if(zh){const t=document.createElement('p');t.className='small';t.textContent=zh;b.append(t)}el('conversationLog').append(b);
+ }
+ function showLog(){
+  el('conversationLog').replaceChildren();
+  cv.history.forEach(h=>bubble(h.who,h.body,h.zh));
+  if(!cv.done&&cv.started&&!cv.accepted){bubble(role,step.q,step.zh)}
+ }
+ showLog();
+ if(cv.done)return;
+ el('conversationPrompt').innerHTML='<p class="small">情境提示：'+escapeHtml(step.hint)+'</p>';
+ function readQuestion(){if(recognizer||recordStream)return;cv.started=true;showLog();el('speakQuestion').textContent='重聽問題';say(step.q)}
+ el('speakQuestion').onclick=readQuestion;
+ function paint(){
+  el('conversationFeedback').textContent=cv.feedback;el('conversationFeedback').className=cv.accepted?'ok':'small';
+  el('nextTurn').hidden=!cv.accepted;el('nextTurn').textContent=cv.index===steps.length-1?'完成對話 →':'下一回合 →';
+  el('replyMic').disabled=!recognition||cv.accepted;el('sendReply').disabled=cv.accepted;el('replyText').disabled=cv.accepted;
+ }
+ paint();
+ el('showHint').onclick=()=>{const h=el('answerHint');h.hidden=false;h.textContent='參考回答：'+step.answers[0];if(!recognizer)say(step.answers[0])};
+ function submitReply(){
+  if(cv.accepted||recognizer)return;
+  const value=el('replyText').value.trim();if(!value){el('conversationStatus').textContent='尚未取得回答，請再試。';return}
+  cv.started=true;cv.attempts++;
+  if(!matchConversation(step,value)){cv.feedback='暫時無法確認這個回答。請試著換句話說，或點查看提示。';el('conversationFeedback').textContent=cv.feedback;el('conversationFeedback').className='small';el('conversationStatus').textContent='可重複練習，不會自動跳題。';return}
+  cv.accepted=true;cv.feedback='已辨識到符合本回合的回答。';cv.lastReply=typeof step.reply==='function'?step.reply(normalizeSpeech(value)):step.reply;
+  cv.history.push({who:role,body:step.q,zh:step.zh},{who:'你',body:value},{who:role,body:cv.lastReply});
+  showLog();paint();say(cv.lastReply);
+ }
+ el('sendReply').onclick=submitReply;el('replyText').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();submitReply()}};
+ el('replyMic').onclick=()=>{
+  if(!recognition||recognizer||cv.accepted)return;
+  cv.started=true;showLog();if('speechSynthesis'in window)speechSynthesis.cancel();
+  try{
+   const r=new recognition();recognizer=r;r.lang='en-US';r.continuous=false;r.interimResults=false;
+   el('replyMic').disabled=true;el('replyStop').disabled=false;el('sendReply').disabled=true;el('replyText').value='';el('conversationStatus').textContent='正在聆聽，慢慢說完。';
+   let got=false,failed=false;
+   r.onresult=e=>{if(active()&&recognizer===r){got=true;el('replyText').value=e.results[e.resultIndex][0].transcript}};
+   r.onerror=e=>{if(!active()||recognizer!==r)return;failed=true;el('conversationStatus').textContent=e.error==='not-allowed'?'未取得麥克風或語音辨識權限，可改用 Safari 或鍵盤聽寫。':'語音辨識未完成，請再試或使用鍵盤聽寫。'};
+   r.onend=()=>{if(!active()||recognizer!==r)return;recognizer=null;el('replyMic').disabled=false;el('replyStop').disabled=true;el('sendReply').disabled=false;if(!failed)el('conversationStatus').textContent=got?'辨識完成，確認文字後按送出回答。':'沒有辨識到語音，請再試。'};
+   r.start();
+  }catch(e){recognizer=null;el('replyMic').disabled=false;el('replyStop').disabled=true;el('sendReply').disabled=false;el('conversationStatus').textContent='無法啟動辨識，請使用鍵盤聽寫或 Safari。'}
+ };
+ el('replyStop').onclick=()=>{try{recognizer?.stop()}catch{}};
+ el('nextTurn').onclick=()=>{if(!cv.accepted)return;stopVoice();cv.index++;cv.accepted=false;cv.feedback='';cv.lastReply='';cv.started=true;if(cv.index>=steps.length)cv.done=true;render();if(!cv.done)say(steps[cv.index].q)};
+}
+
 function renderVoice(l){
+ if(voiceMode==='conversation'){renderConversation(l);return}
  const rows=voiceMode==='words'?l.words:l.dialog;
  voiceIndex=Math.max(0,Math.min(voiceIndex,rows.length-1));
  const item=rows[voiceIndex],target=item[0],recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
- main.innerHTML='<section class="card">'+picker()+'<div class="voice-modes"><button id="voiceWords" aria-pressed="'+(voiceMode==='words')+'">單字跟讀</button><button id="voiceSentences" aria-pressed="'+(voiceMode==='sentences')+'">句型跟讀</button></div></section>'+
+ main.innerHTML='<section class="card">'+picker()+'<div class="voice-modes"><button id="voiceWords" aria-pressed="'+(voiceMode==='words')+'">單字跟讀</button><button id="voiceSentences" aria-pressed="'+(voiceMode==='sentences')+'">句型跟讀</button><button id="voiceConversation" aria-pressed="false">雙向對話</button></div></section>'+
  '<section class="card voice-card"><div class="row"><span class="tag">第 '+(voiceIndex+1)+' / '+rows.length+' 項</span><span class="small">不限跟讀次數</span></div><h2 style="margin-top:12px">先聽，再開口跟讀</h2><p class="voice-target">'+target+'</p><p>'+item[voiceMode==='words'?4:1]+'</p>'+
  (voiceMode==='words'?'<p class="phon">IPA '+item[1]+'　KK '+item[2]+'</p><p>注音近似：'+item[3]+'</p>':'<p class="note">'+item[2]+'</p>')+
  '<div class="voice-controls"><button class="primary" id="voiceListen">▶ 聽慢速示範</button><button id="voiceMic">🎙 開始辨識</button><button id="voiceStop" disabled>停止辨識</button></div>'+
@@ -81,7 +182,7 @@ function renderVoice(l){
  const el=id=>document.getElementById(id);
  const token=voiceToken,active=()=>tab==='voice'&&token===voiceToken;
  const changeMode=mode=>{stopVoice();voiceMode=mode;voiceIndex=0;render()};
- el('voiceWords').onclick=()=>changeMode('words');el('voiceSentences').onclick=()=>changeMode('sentences');
+ el('voiceWords').onclick=()=>changeMode('words');el('voiceSentences').onclick=()=>changeMode('sentences');el('voiceConversation').onclick=()=>changeMode('conversation');
  el('voiceListen').onclick=()=>{if(!recognizer&&!recordStream)say(target)};
  el('voiceRate').oninput=e=>{speechRate=Number(e.target.value);el('voiceRateLabel').textContent=speechRate.toFixed(2)};
  function compare(){const spoken=normalizeSpeech(el('voiceText').value),expected=normalizeSpeech(target),p=el('voiceFeedback');p.className=spoken===expected?'ok':'small';p.textContent=!spoken?'尚未取得文字，請再試一次。':spoken===expected?'辨識文字與目標一致！可再跟讀一次。':'辨識文字與目標不同，請聽示範後再試。目標：'+target}
