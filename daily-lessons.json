@@ -68,95 +68,132 @@
     "plan": "舊單字與數字 10 分鐘、新單字 15 分鐘、句型 20 分鐘、口說與測驗 15 分鐘。"
   },
   {
-    "number": 21,
+    "number": 22,
     "date": "2026-11-29",
-    "title": "一週總複習：問路、點餐、購物與飯店",
+    "title": "搭乘電梯與詢問樓層（含一週總複習）",
     "words": [
       [
-        "station",
-        "/ˈsteɪʃən/",
-        "[ˈsteʃən]",
-        "ㄙㄊㄟ－ㄕㄣ",
-        "車站"
+        "elevator",
+        "/ˈeləveɪtər/",
+        "[ˋɛlə͵vetɚ]",
+        "ㄝㄌㄜ・ㄨㄟ・ㄊㄜㄦ",
+        "電梯"
       ],
       [
-        "straight",
-        "/streɪt/",
-        "[stret]",
-        "ㄙㄊㄖㄟㄊ",
-        "直行"
+        "floor",
+        "/flɔːr/",
+        "[flɔr]",
+        "ㄈㄌㄛㄦ",
+        "樓層"
       ],
       [
-        "cash",
-        "/kæʃ/",
-        "[kæʃ]",
-        "ㄎㄟㄚㄕ",
-        "現金"
+        "first",
+        "/fɝːst/",
+        "[fɝst]",
+        "ㄈㄜㄦㄙㄊ",
+        "第一"
       ],
       [
-        "size",
-        "/saɪz/",
-        "[saɪz]",
-        "ㄙㄞㄗ",
-        "尺寸"
+        "second",
+        "/ˈsekənd/",
+        "[ˋsɛkənd]",
+        "ㄙㄝ・ㄎㄣㄉ",
+        "第二"
       ],
       [
-        "reservation",
-        "/ˌrezərˈveɪʃən/",
-        "[ˌrɛzɚˈveʃən]",
-        "ㄖㄟㄗㄜㄦ－ㄨㄟ－ㄕㄣ",
-        "預訂"
-      ],
-      [
-        "check in",
-        "/tʃek ɪn/",
-        "[tʃɛk ɪn]",
-        "ㄑㄧㄝㄎ－ㄧㄣ",
-        "辦理入住"
+        "third",
+        "/θɝːd/",
+        "[θɝd]",
+        "ㄙㄜㄦㄉ",
+        "第三"
       ]
     ],
     "dialog": [
       [
-        "Excuse me, where is the station?",
-        "不好意思，車站在哪裡？",
-        "Excuse me：不好意思；where：哪裡；is：be 動詞；the station：車站。"
+        "Excuse me, where is the elevator?",
+        "不好意思，請問電梯在哪裡？",
+        "Excuse me：不好意思、打擾一下；where：哪裡；is：Be 動詞；the：指特定事物；elevator：電梯。沿用 Where is the restroom?，替換最後的名詞。"
       ],
       [
-        "Go straight and turn left.",
-        "直走然後左轉。",
-        "Go straight：直行；and：然後；turn left：左轉。"
+        "It's on the second floor.",
+        "它在二樓。",
+        "It's = It is；on：在某個樓層；the：定冠詞；second：第二；floor：樓層。表示位於某個樓層通常用 on。"
       ],
       [
-        "I'd like a cup of coffee, please.",
-        "我想要一杯咖啡，謝謝。",
-        "I'd like = I would like：我想要；a cup of：一杯；coffee：咖啡；please：請。"
-      ],
-      [
-        "Can I pay in cash?",
-        "我可以付現金嗎？",
-        "Can I：我可以嗎；pay：付款；in cash：以現金。"
-      ],
-      [
-        "Can I try this on?",
-        "我可以試穿這個嗎？",
-        "Can I：我可以嗎；try on：試穿；this：這個。"
-      ],
-      [
-        "I have a reservation.",
-        "我有預訂。",
-        "I：我；have：有；a reservation：一筆預訂。"
+        "Can I use the elevator?",
+        "我可以使用電梯嗎？",
+        "Can：可以、能夠；I：我；use：使用；the：定冠詞；elevator：電梯。"
       ]
     ],
     "review": [
-      "本課為複習，以上皆為舊單字。",
-      "數字 12、20、214：twelve、twenty、two hundred and fourteen。",
-      "I like tea. / She likes tea. / I don't like coffee. / She doesn't like coffee."
+      "本週舊單字：Where（哪裡）、There（那裡）、Station（車站）、Restroom（洗手間）、Left（左邊）、Right（右邊）、Straight（直走）、Turn（轉彎）、Cash（現金）、Card（卡片）、Pay（付款）、Receipt（收據）、Size（尺寸）、Large（大尺寸）。",
+      "I am hungry.（我餓了。）／I am not tired.（我不累。）／She doesn't like coffee.（她不喜歡咖啡。）",
+      "I'd like a cup of coffee.（我想要一杯咖啡。）／I'd like a glass of water.（我想要一杯水。）",
+      "Where is the station?（車站在哪裡？）／Turn right at the station.（在車站右轉。）／It's on the left.（它在左邊。）",
+      "Can I try this on?（我可以試穿這個嗎？）／Can I pay by card?（我可以刷卡嗎？）／Can I pay in cash?（我可以付現金嗎？）／That's all, thank you.（就這些，謝謝。）",
+      "Where：哪裡；There：那裡；by card：用卡片付款；in cash：用現金付款。",
+      "數字：one /wʌn/、two /tuː/、three /θriː/、ten /ten/、twelve /twelv/、twenty /ˈtwenti/、thirty /ˈθɝːti/。一般數字 one/two/three 對應順序數字 first/second/third。",
+      "原 App 總複習補充：數字 12、20、214：twelve、twenty、two hundred and fourteen。；I like tea. / She likes tea. / I don't like coffee. / She doesn't like coffee.",
+      "Excuse me, where is the station?（不好意思，車站在哪裡？）Excuse me：不好意思；where：哪裡；is：be 動詞；the station：車站。",
+      "Go straight and turn left.（直走然後左轉。）Go straight：直行；and：然後；turn left：左轉。",
+      "I'd like a cup of coffee, please.（我想要一杯咖啡，謝謝。）I'd like = I would like：我想要；a cup of：一杯；coffee：咖啡；please：請。",
+      "Can I pay in cash?（我可以付現金嗎？）Can I：我可以嗎；pay：付款；in cash：以現金。",
+      "Can I try this on?（我可以試穿這個嗎？）Can I：我可以嗎；try on：試穿；this：這個。",
+      "I have a reservation.（我有預訂。）I：我；have：有；a reservation：一筆預訂。"
     ],
     "practice": [
+      "旅遊情境（你）：Excuse me, where is the restroom?（不好意思，請問洗手間在哪裡？）",
+      "飯店人員：It's on the second floor.（它在二樓。）",
+      "你：Where is the elevator?（電梯在哪裡？）",
+      "飯店人員：It's on the right.（它在右邊。）",
+      "你：Thank you.（謝謝。）",
+      "慢速跟讀 elevator、floor、first、second、third；逐題口說及拼字。",
       "不看英文，說出：車站在哪裡？",
       "不看英文，說出：我可以試穿這個嗎？",
       "拼出 station、cash、size。"
     ],
-    "plan": "週日總複習 30 分鐘；其餘 30 分鐘可安排綜合情境、慢速跟讀與測驗。"
+    "plan": "20:00–20:15 舊單字及數字總複習；20:15–20:30 舊句型及獨立口說；20:30–20:40 新單字及慢速跟讀；20:40–20:50 新句型及文法；20:50–20:55 旅遊情境；20:55–21:00 拼字、口說測驗及總結。",
+    "quiz": [
+      [
+        "「哪裡」的英文怎麼說？",
+        "Where"
+      ],
+      [
+        "「那裡」的英文怎麼說？",
+        "There"
+      ],
+      [
+        "請問洗手間在哪裡？",
+        "Where is the restroom, please?"
+      ],
+      [
+        "我可以刷卡嗎？",
+        "Can I pay by card?"
+      ],
+      [
+        "我可以付現金嗎？",
+        "Can I pay in cash?"
+      ],
+      [
+        "請給我一杯咖啡。",
+        "I'd like a cup of coffee, please."
+      ],
+      [
+        "電梯的英文怎麼拼？",
+        "Elevator"
+      ],
+      [
+        "請問電梯在哪裡？",
+        "Where is the elevator?"
+      ],
+      [
+        "它在二樓。",
+        "It's on the second floor."
+      ],
+      [
+        "請用英文說出數字30。",
+        "Thirty"
+      ]
+    ]
   }
 ]
