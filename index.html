@@ -24,7 +24,7 @@ try{
  for(const r of rows.sort((a,b)=>a.number-b.number)){
   if(!Number.isInteger(r.number)||!/^\d{4}-\d{2}-\d{2}$/.test(r.date)||r.date>releaseDate||dates.has(r.date)||numbers.has(r.number)||typeof r.title!=='string'||!Array.isArray(r.words)||!r.words.length||!r.words.every(w=>Array.isArray(w)&&w.length===5&&w.every(s=>typeof s==='string'))||!Array.isArray(r.dialog)||!r.dialog.length||!r.dialog.every(d=>Array.isArray(d)&&d.length===3&&d.every(s=>typeof s==='string')))continue;
   dates.add(r.date);numbers.add(r.number);
-  lessons.push({number:r.number,date:r.date,title:'第'+r.number+'堂｜'+clean(r.title),words:r.words.map(w=>w.map(clean)),dialog:r.dialog.map(d=>d.map(clean)),review:Array.isArray(r.review)?r.review.map(clean):[],practice:Array.isArray(r.practice)?r.practice.map(clean):[],plan:clean(r.plan||'每日 60 分鐘：複習、單字、句型、口說與測驗。')});
+  lessons.push({number:r.number,date:r.date,title:'第'+r.number+'堂｜'+clean(r.title),words:r.words.map(w=>w.map(clean)),dialog:r.dialog.map(d=>d.map(clean)),review:Array.isArray(r.review)?r.review.map(clean):[],practice:Array.isArray(r.practice)?r.practice.map(clean):[],plan:clean(r.plan||'每日 60 分鐘：複習、單字、句型、口說與測驗。'),quiz:Array.isArray(r.quiz)&&r.quiz.length===10&&r.quiz.every(q=>Array.isArray(q)&&q.length===2&&q.every(s=>typeof s==='string'))?r.quiz.map(q=>q.map(clean)):null});
  }
  dailyLoaded=true;
 }catch(e){console.warn('Daily lessons unavailable',e)}
@@ -32,13 +32,15 @@ const latestDaily=lessons.reduce((n,l,i)=>l.date?i:n,-1);
 const all=[...new Map(lessons.flatMap(l=>l.words).map(w=>[w[0],w])).values()], key='travelEnglishV1';let state={known:[],correct:0,total:0,lesson:0};try{const s=JSON.parse(localStorage.getItem(key));if(s&&Array.isArray(s.known))state={...state,...s};}catch{} if(!lessons[state.lesson])state.lesson=0;if(latestDaily>=0&&state.lastAutoDate!==lessons[latestDaily].date){state.lesson=latestDaily;state.lastAutoDate=lessons[latestDaily].date;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}let tab='home',wordIndex=0,question=null,answered=false,speechRate=.65;const QUIZ_LIMIT=10;let quiz=null;const main=document.getElementById('main');function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{}updateHeader()}function lessonLabel(l,i){return l.number?l.title:'基礎主題 '+(i+1)+'｜'+l.title}
 function updateHeader(){const current=lessons[state.lesson];document.getElementById('currentLessonNumber').textContent=current.number?'第 '+current.number+' 堂課':'基礎主題 '+(state.lesson+1);document.getElementById('currentLessonTitle').textContent=current.title.replace(/^第\d+堂｜/,'');document.getElementById('currentLessonDate').textContent=current.date?'課程日期：'+current.date:'基礎複習教材';document.getElementById('bar').style.width=(state.known.length/all.length*100)+'%';document.getElementById('headline').textContent=`已掌握 ${state.known.length} / ${all.length} 個單字 · ${lessons.length} 個學習主題與課程`};function go(t){tab=t;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));if(t==='quiz'&&(!quiz||quiz.lesson!==state.lesson))resetQuiz();render();window.scrollTo(0,0)}function say(text){if(!('speechSynthesis'in window)){alert('此瀏覽器不支援英文朗讀。');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=speechRate;speechSynthesis.speak(u)}function picker(){return `<label class="small lesson-select-label" for="lesson">選擇學習課程</label><select id="lesson">${lessons.map((l,i)=>`<option value="${i}" ${i===state.lesson?'selected':''}>${lessonLabel(l,i)}</option>`).join('')}</select>`}function dailyInfo(l){
  if(!l.date)return '';
- const isReview=l.title.includes('總複習')||l.review.some(s=>s.includes('皆為舊單字'));
+ const isReview=/^第\d+堂｜一週總複習/.test(l.title)||l.review.some(s=>s.includes('以上皆為舊單字'));
  const reconstructed=l.title.includes('課程重建');
  const wordHeading=isReview?'本日複習單字':reconstructed?'本課單字（重建教材）':'本日新單字';
  return `<div class="daily-material"><p class="small">課程日期：${l.date}（台灣時間）</p><p>${l.plan}</p>${l.review.length?`<h3>一、舊單字、句型與數字複習</h3><div class="note">${l.review.map(x=>`<p>${x}</p>`).join('')}</div>`:''}<h3>二、${wordHeading}（${l.words.length} 個）</h3>${isReview?'<p class="small">本課以鞏固已學內容為主，這些不是新單字。</p>':''}${l.words.map((w,i)=>`<div class="lesson-entry"><div class="small">${i+1} / ${l.words.length}</div><div class="word">${w[0]}</div><p><b>${w[4]}</b></p><p class="phon">IPA ${w[1]}　KK ${w[2]}</p><p>注音近似：${w[3]}</p><button data-read-word="${i}">▶ 慢速發音</button></div>`).join('')}<h3>三、句型與文法教學（${l.dialog.length} 句）</h3>${l.dialog.map((d,i)=>`<div class="lesson-entry"><div class="small">句型 ${i+1}</div><p class="sentence">${d[0]}</p><p>${d[1]}</p><div class="note">${d[2]}</div><button data-read-dialog="${i}">▶ 慢速跟讀</button></div>`).join('')}${l.practice.length?`<h3>四、口說與拼字練習</h3><div class="note">${l.practice.map(x=>`<p>${x}</p>`).join('')}</div>`:''}<h3>五、課後測驗</h3><p>共 10 題，每題 10 分。</p><button class="primary" data-go="quiz">開始本課測驗（10題）</button></div>`;
 }
 function shuffled(items){const a=[...items];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function resetQuiz(){
+ const shared=lessons[state.lesson].quiz;
+ if(shared){quiz={lesson:state.lesson,queue:shared.map(q=>({shared:true,prompt:q[0],answer:q[1],choices:shared.map(x=>x[1])})),index:0,correct:0};question=null;answered=false;return;}
  const words=[...new Map(lessons[state.lesson].words.map(w=>[w[0],w])).values()];
  const first=shuffled(words).map(w=>({w,reverse:false}));
  const second=shuffled(words).map(w=>({w,reverse:true}));
@@ -47,6 +49,7 @@ function resetQuiz(){
  quiz={lesson:state.lesson,queue:shuffled(queue),index:0,correct:0};question=null;answered=false;
 }
 function makeQuizQuestion(item){
+ if(item.shared){const others=shuffled([...new Set(item.choices.filter(x=>x!==item.answer))]).slice(0,3);return {...item,opts:shuffled([item.answer,...others]),selected:null};}
  const field=item.reverse?0:4, answer=item.w[field];
  const others=shuffled([...new Set(all.filter(w=>w[field]!==answer).map(w=>w[field]))]).slice(0,3);
  return {...item,answer,opts:shuffled([answer,...others]),selected:null};
@@ -59,7 +62,7 @@ function render(){const l=lessons[state.lesson];updateHeader();if(tab==='home'){
  }else{
   if(!question){question=makeQuizQuestion(quiz.queue[quiz.index]);answered=false}
   const q=question;
-  main.innerHTML=`<section class="card">${picker()}</section><section class="card"><div class="row"><span class="tag">第 ${quiz.index+1} / ${QUIZ_LIMIT} 題</span><span class="small">已答對 ${quiz.correct} 題</span></div><div class="quiz-progress"><div class="progress"><i style="width:${(quiz.index+(answered?1:0))*10}%"></i></div></div><h2>${q.reverse?'這個中文的英文怎麼說？':'這個單字是什麼意思？'}</h2><p class="word">${q.reverse?q.w[4]:q.w[0]}</p>${!q.reverse?'<button id="listen">▶ 聽發音</button>':''}<div id="options">${q.opts.map((o,i)=>`<button class="option" data-answer="${i}">${o}</button>`).join('')}</div><p id="feedback" role="status"></p><button class="primary" id="nextQuestion" disabled>${quiz.index===QUIZ_LIMIT-1?'查看測驗結果 →':'下一題 →'}</button></section>`;
+  main.innerHTML=`<section class="card">${picker()}</section><section class="card"><div class="row"><span class="tag">第 ${quiz.index+1} / ${QUIZ_LIMIT} 題</span><span class="small">已答對 ${quiz.correct} 題</span></div><div class="quiz-progress"><div class="progress"><i style="width:${(quiz.index+(answered?1:0))*10}%"></i></div></div><h2>${q.shared?'今日同步課後測驗':q.reverse?'這個中文的英文怎麼說？':'這個單字是什麼意思？'}</h2><p class="word">${q.shared?q.prompt:q.reverse?q.w[4]:q.w[0]}</p>${!q.shared&&!q.reverse?'<button id="listen">▶ 聽發音</button>':''}<div id="options">${q.opts.map((o,i)=>`<button class="option" data-answer="${i}">${o}</button>`).join('')}</div><p id="feedback" role="status"></p><button class="primary" id="nextQuestion" disabled>${quiz.index===QUIZ_LIMIT-1?'查看測驗結果 →':'下一題 →'}</button></section>`;
   const listen=document.getElementById('listen');if(listen)listen.onclick=()=>say(q.w[0]);
   const paint=()=>{main.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=true;const o=q.opts[Number(b.dataset.answer)];if(o===q.answer)b.classList.add('correct-answer');else if(o===q.selected)b.classList.add('wrong-answer')});const f=document.getElementById('feedback');f.className=q.selected===q.answer?'ok':'bad';f.textContent=q.selected===q.answer?'答對了！':'正確答案：'+q.answer;document.getElementById('nextQuestion').disabled=false;main.querySelector('.quiz-progress i').style.width=((quiz.index+1)*10)+'%';};
   if(answered)paint();
