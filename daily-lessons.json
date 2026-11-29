@@ -1,0 +1,162 @@
+[
+  {
+    "number": 20,
+    "date": "2026-11-28",
+    "title": "飯店住宿與辦理入住（課程重建）",
+    "words": [
+      [
+        "hotel",
+        "/hoʊˈtel/",
+        "[hoˈtɛl]",
+        "ㄏㄡ－ㄊㄟㄌ",
+        "飯店"
+      ],
+      [
+        "room",
+        "/ruːm/",
+        "[rum]",
+        "ㄖㄨㄇ",
+        "房間"
+      ],
+      [
+        "reservation",
+        "/ˌrezərˈveɪʃən/",
+        "[ˌrɛzɚˈveʃən]",
+        "ㄖㄟㄗㄜㄦ－ㄨㄟ－ㄕㄣ",
+        "預訂"
+      ],
+      [
+        "check in",
+        "/tʃek ɪn/",
+        "[tʃɛk ɪn]",
+        "ㄑㄧㄝㄎ－ㄧㄣ",
+        "辦理入住"
+      ],
+      [
+        "passport",
+        "/ˈpæspɔːrt/",
+        "[ˈpæspɔrt]",
+        "ㄆㄟㄚㄙ－ㄆㄛㄦㄊ",
+        "護照"
+      ]
+    ],
+    "dialog": [
+      [
+        "I have a reservation.",
+        "我有預訂。",
+        "I：我；have：有；a：一筆；reservation：預訂。"
+      ],
+      [
+        "Can I check in now?",
+        "我現在可以辦理入住嗎？",
+        "Can I：我可以嗎；check in：辦理入住；now：現在。"
+      ],
+      [
+        "Here is my passport.",
+        "這是我的護照。",
+        "Here is：這是；my：我的；passport：護照。"
+      ]
+    ],
+    "review": [
+      "複習購物句型：Can I pay by card?",
+      "數字：twelve（12）、twenty（20）。"
+    ],
+    "practice": [
+      "不看英文，說出：我有預訂。",
+      "拼出 hotel、room、passport。"
+    ],
+    "plan": "舊單字與數字 10 分鐘、新單字 15 分鐘、句型 20 分鐘、口說與測驗 15 分鐘。"
+  },
+  {
+    "number": 21,
+    "date": "2026-11-29",
+    "title": "一週總複習：問路、點餐、購物與飯店",
+    "words": [
+      [
+        "station",
+        "/ˈsteɪʃən/",
+        "[ˈsteʃən]",
+        "ㄙㄊㄟ－ㄕㄣ",
+        "車站"
+      ],
+      [
+        "straight",
+        "/streɪt/",
+        "[stret]",
+        "ㄙㄊㄖㄟㄊ",
+        "直行"
+      ],
+      [
+        "cash",
+        "/kæʃ/",
+        "[kæʃ]",
+        "ㄎㄟㄚㄕ",
+        "現金"
+      ],
+      [
+        "size",
+        "/saɪz/",
+        "[saɪz]",
+        "ㄙㄞㄗ",
+        "尺寸"
+      ],
+      [
+        "reservation",
+        "/ˌrezərˈveɪʃən/",
+        "[ˌrɛzɚˈveʃən]",
+        "ㄖㄟㄗㄜㄦ－ㄨㄟ－ㄕㄣ",
+        "預訂"
+      ],
+      [
+        "check in",
+        "/tʃek ɪn/",
+        "[tʃɛk ɪn]",
+        "ㄑㄧㄝㄎ－ㄧㄣ",
+        "辦理入住"
+      ]
+    ],
+    "dialog": [
+      [
+        "Excuse me, where is the station?",
+        "不好意思，車站在哪裡？",
+        "Excuse me：不好意思；where：哪裡；is：be 動詞；the station：車站。"
+      ],
+      [
+        "Go straight and turn left.",
+        "直走然後左轉。",
+        "Go straight：直行；and：然後；turn left：左轉。"
+      ],
+      [
+        "I'd like a cup of coffee, please.",
+        "我想要一杯咖啡，謝謝。",
+        "I'd like = I would like：我想要；a cup of：一杯；coffee：咖啡；please：請。"
+      ],
+      [
+        "Can I pay in cash?",
+        "我可以付現金嗎？",
+        "Can I：我可以嗎；pay：付款；in cash：以現金。"
+      ],
+      [
+        "Can I try this on?",
+        "我可以試穿這個嗎？",
+        "Can I：我可以嗎；try on：試穿；this：這個。"
+      ],
+      [
+        "I have a reservation.",
+        "我有預訂。",
+        "I：我；have：有；a reservation：一筆預訂。"
+      ]
+    ],
+    "review": [
+      "本課為複習，以上皆為舊單字。",
+      "數字 12、20、214：twelve、twenty、two hundred and fourteen。",
+      "I like tea. / She likes tea. / I don't like coffee. / She doesn't like coffee."
+    ],
+    "practice": [
+      "不看英文，說出：車站在哪裡？",
+      "不看英文，說出：我可以試穿這個嗎？",
+      "拼出 station、cash、size。"
+    ],
+    "plan": "週日總複習 30 分鐘；其餘 30 分鐘可安排綜合情境、慢速跟讀與測驗。"
+  }
+]
