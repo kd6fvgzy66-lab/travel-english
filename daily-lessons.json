@@ -202,5 +202,125 @@
         "Thirty"
       ]
     ]
+  },
+  {
+    "number": 23,
+    "date": "2026-11-30",
+    "title": "飯店退房與寄放行李",
+    "words": [
+      [
+        "check out",
+        "/tʃek aʊt/",
+        "[tʃɛk aʊt]",
+        "ㄑㄧㄝㄎ－ㄠㄊ",
+        "辦理退房（動詞片語）"
+      ],
+      [
+        "leave",
+        "/liːv/",
+        "[liv]",
+        "ㄌㄧ－ㄨ（v）",
+        "留下、寄放（動詞）；leave my luggage"
+      ],
+      [
+        "luggage",
+        "/ˈlʌɡɪdʒ/",
+        "[ˈlʌɡɪdʒ]",
+        "ㄌㄚ－ㄍㄧㄐ",
+        "行李（不可數名詞）"
+      ],
+      [
+        "here",
+        "/hɪr/",
+        "[hɪr]",
+        "ㄏㄧㄦ",
+        "這裡（副詞；曾接觸，補充地點用法）"
+      ],
+      [
+        "pick up",
+        "/pɪk ʌp/",
+        "[pɪk ʌp]",
+        "ㄆㄧㄎ－ㄚㄆ",
+        "領取（動詞片語）"
+      ],
+      [
+        "later",
+        "/ˈleɪtər/",
+        "[ˈletɚ]",
+        "ㄌㄟ－ㄊㄜㄦ",
+        "稍後（副詞）"
+      ]
+    ],
+    "dialog": [
+      [
+        "I'd like to check out, please.",
+        "我想辦理退房，謝謝。",
+        "I'd = I would；like to＋原形動詞：想要做某事；check out：辦理退房；please：請。"
+      ],
+      [
+        "Can I leave my luggage here?",
+        "我可以把行李寄放在這裡嗎？",
+        "Can I＋原形動詞：我可以嗎；leave：留下、寄放；my：我的；luggage：行李，不加 s；here：這裡。"
+      ],
+      [
+        "Can I pick up my luggage later?",
+        "我可以稍後領取我的行李嗎？",
+        "Can I：我可以嗎；pick up：領取；my luggage：我的行李；later：稍後。"
+      ]
+    ],
+    "review": [
+      "舊單字：hotel、room、passport、reservation、check in、elevator、floor、use、receipt。",
+      "舊句型：I'd like to check in, please.／Can I use the elevator?／Here is my passport.／Can I pay by card?",
+      "數字：twelve（12）、twenty（20）、fifteen（15）、fifty（50）；first、second、third。",
+      "舊詞與文法：I、my、can、please、I'd like to；here 曾在 Here is my passport 中接觸，本課補充地點用法。"
+    ],
+    "practice": [
+      "逐字慢速跟讀新詞，再練 leave my luggage、pick up my luggage。",
+      "旅客：I'd like to check out, please. 櫃檯：OK.（好。）旅客：Can I leave my luggage here? 櫃檯：Yes.（可以。）旅客：Can I pick up my luggage later? 櫃檯：Yes. 旅客：Thank you.",
+      "不看英文說出三個本課句型；拼寫 leave、luggage、later；逐題訂正。"
+    ],
+    "plan": "20:00–20:10 舊單字、句型與數字；20:10–20:25 新詞及慢速跟讀；20:25–20:40 逐字文法及句型；20:40–20:50 情境口說；20:50–21:00 十題測驗及總結。",
+    "quiz": [
+      [
+        "辦理退房",
+        "check out"
+      ],
+      [
+        "寄放（動詞）",
+        "leave"
+      ],
+      [
+        "行李",
+        "luggage"
+      ],
+      [
+        "這裡",
+        "here"
+      ],
+      [
+        "領取",
+        "pick up"
+      ],
+      [
+        "稍後",
+        "later"
+      ],
+      [
+        "我想辦理退房，謝謝。",
+        "I'd like to check out, please."
+      ],
+      [
+        "我可以把行李寄放在這裡嗎？",
+        "Can I leave my luggage here?"
+      ],
+      [
+        "我可以稍後領取我的行李嗎？",
+        "Can I pick up my luggage later?"
+      ],
+      [
+        "五十",
+        "fifty"
+      ]
+    ]
   }
 ]
