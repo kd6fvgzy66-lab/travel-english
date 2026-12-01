@@ -322,5 +322,124 @@
         "fifty"
       ]
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "number": 24,
+    "title": "車站購票與單程、來回票",
+    "words": [
+      [
+        "ticket",
+        "/ˈtɪkɪt/",
+        "[ˈtɪkɪt]",
+        "ㄊㄧ－ㄎㄧㄊ",
+        "車票（名詞）；a ticket"
+      ],
+      [
+        "buy",
+        "/baɪ/",
+        "[baɪ]",
+        "ㄅㄞ",
+        "購買（動詞）；buy a ticket"
+      ],
+      [
+        "one-way",
+        "/ˌwʌnˈweɪ/",
+        "[ˌwʌnˈwe]",
+        "ㄨㄢ－ㄨㄟ",
+        "單程的（形容詞）；one-way ticket"
+      ],
+      [
+        "round-trip",
+        "/ˌraʊndˈtrɪp/",
+        "[ˌraʊndˈtrɪp]",
+        "ㄖㄠㄣㄉ－ㄊㄖㄧㄆ",
+        "來回的（形容詞）；round-trip ticket"
+      ],
+      [
+        "how much",
+        "/haʊ mʌtʃ/",
+        "[haʊ mʌtʃ]",
+        "ㄏㄠ－ㄇㄚㄑ",
+        "多少錢（詢問價格的片語）"
+      ],
+      [
+        "train",
+        "/treɪn/",
+        "[tren]",
+        "ㄊㄖㄟㄣ",
+        "火車（名詞）；train ticket"
+      ]
+    ],
+    "dialog": [
+      [
+        "Can I buy a train ticket here?",
+        "我可以在這裡買火車票嗎？",
+        "Can I：我可以嗎；buy：購買（原形）；a：一張；train：火車，修飾 ticket；ticket：票；here：這裡。"
+      ],
+      [
+        "I'd like a one-way ticket, please.",
+        "我想要一張單程票，謝謝。",
+        "I'd = I would；like：想要；a：一張；one-way：單程的；ticket：票；please：請。也可把 one-way 換成 round-trip。"
+      ],
+      [
+        "How much is a round-trip ticket?",
+        "一張來回票多少錢？",
+        "How much：多少錢；is：be 動詞，配合單數名詞；a：一張；round-trip：來回的；ticket：票。"
+      ]
+    ],
+    "review": [
+      "舊單字：station（車站）、here（這裡）、leave（寄放）、luggage（行李）、later（稍後）、card（卡片）、cash（現金）、pay（付款）。",
+      "舊句型：Where is the station?／Can I leave my luggage here?／Can I pay by card?／I'd like a cup of coffee, please.",
+      "數字：12 twelve [twɛlv] ㄊㄨㄝㄌㄨ（尾音 v）；20 twenty [ˈtwɛntɪ] ㄊㄨㄝㄣ－ㄊㄧ；15 fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ；50 fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ。"
+    ],
+    "practice": [
+      "慢速跟讀 ticket、buy、one-way、round-trip、how much、train；先單詞再組合 train ticket、one-way ticket、round-trip ticket。",
+      "情境：旅客 Can I buy a train ticket here?（我可以在這裡買火車票嗎？）售票員 Yes.（可以。）旅客 I'd like a one-way ticket, please.（我想要一張單程票。）售票員 Twenty.（二十元，情境假設。）旅客 Can I pay by card?（可以刷卡嗎？）售票員 Yes. 旅客 Thank you.",
+      "替換練習：把單程票改成來回票，再詢問價格；拼寫 ticket、buy、train。"
+    ],
+    "plan": "20:00–20:10 舊單字、句型及數字；20:10–20:25 新單字及慢速跟讀；20:25–20:40 逐字文法；20:40–20:50 車站情境口說；20:50–21:00 十題測驗及總結。",
+    "quiz": [
+      [
+        "車票",
+        "ticket"
+      ],
+      [
+        "購買",
+        "buy"
+      ],
+      [
+        "單程的",
+        "one-way"
+      ],
+      [
+        "來回的",
+        "round-trip"
+      ],
+      [
+        "多少錢",
+        "how much"
+      ],
+      [
+        "火車",
+        "train"
+      ],
+      [
+        "我可以在這裡買火車票嗎？",
+        "Can I buy a train ticket here?"
+      ],
+      [
+        "我想要一張單程票，謝謝。",
+        "I'd like a one-way ticket, please."
+      ],
+      [
+        "一張來回票多少錢？",
+        "How much is a round-trip ticket?"
+      ],
+      [
+        "請用英文說出50。",
+        "fifty"
+      ]
+    ]
   }
 ]
