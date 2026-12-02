@@ -441,5 +441,125 @@
         "fifty"
       ]
     ]
+  },
+  {
+    "number": 25,
+    "date": "2026-12-02",
+    "title": "車站詢問月台與發車時間",
+    "words": [
+      [
+        "platform",
+        "/ˈplætfɔːrm/",
+        "[ˈplætfɔrm]",
+        "ㄆㄌㄚㄊ－ㄈㄛㄦㄇ",
+        "月台（名詞）；platform two：第二月台"
+      ],
+      [
+        "which",
+        "/wɪtʃ/",
+        "[wɪtʃ]",
+        "ㄨㄧㄑ",
+        "哪一個（疑問詞）；which platform：哪個月台"
+      ],
+      [
+        "what time",
+        "/wʌt taɪm/",
+        "[wʌt taɪm]",
+        "ㄨㄚㄊ－ㄊㄞㄇ",
+        "幾點（疑問片語）"
+      ],
+      [
+        "does",
+        "/dʌz/",
+        "[dʌz]",
+        "ㄉㄚㄗ",
+        "助動詞；搭配第三人稱單數，後接原形動詞"
+      ],
+      [
+        "next",
+        "/nekst/",
+        "[nɛkst]",
+        "ㄋㄝㄎㄙㄊ",
+        "下一個的（形容詞）；the next train"
+      ],
+      [
+        "arrive",
+        "/əˈraɪv/",
+        "[əˈraɪv]",
+        "ㄜ－ㄖㄞㄨ（v）",
+        "抵達（動詞）"
+      ]
+    ],
+    "dialog": [
+      [
+        "Which platform?",
+        "哪個月台？",
+        "Which：哪一個；platform：月台。這是車站情境常用的簡短問法。"
+      ],
+      [
+        "What time does the train leave?",
+        "火車幾點出發？",
+        "What time：幾點；does：第三人稱單數疑問句助動詞；the train：這班火車；leave：離開、出發（舊詞延伸）。does 後使用原形 leave，不加 s。"
+      ],
+      [
+        "What time does the next train arrive?",
+        "下一班火車幾點抵達？",
+        "What time：幾點；does：助動詞；the：定冠詞；next：下一個；train：火車；arrive：抵達。"
+      ]
+    ],
+    "review": [
+      "舊單字：train [tren] ㄊㄖㄟㄣ 火車；ticket [ˈtɪkɪt] ㄊㄧ－ㄎㄧㄊ 車票；buy [baɪ] ㄅㄞ 購買；leave [liv] ㄌㄧ－ㄨ（v） 離開、留下；station [ˈsteʃən] ㄙㄊㄟ－ㄒㄣ 車站。",
+      "舊句型：Can I buy a train ticket here?／I'd like a one-way ticket, please.／How much is a round-trip ticket?",
+      "數字：two [tu] ㄊㄨ 二；three [θri] ㄙㄖㄧ 三；fifteen [ˈfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十。",
+      "舊文法：Where is the station?；She doesn't like coffee. 本課補充 does 的疑問句用法。"
+    ],
+    "practice": [
+      "慢速跟讀 platform、which、what time、does、next、arrive；再跟讀 train ticket，注意 train 為單音節。",
+      "旅客：Which platform?（哪個月台？）站務員：Platform two.（第二月台。）旅客：What time does the train leave?（火車幾點出發？）站務員：Two fifteen.（兩點十五分。）旅客：Thank you.（謝謝。）",
+      "獨立口說：下一班火車幾點抵達？先說 What time，再接 does the next train arrive；拼出 platform、next、arrive。"
+    ],
+    "plan": "20:00–20:10 舊詞與數字複習；20:10–20:25 新詞慢速跟讀；20:25–20:40 逐字文法；20:40–20:50 車站情境；20:50–21:00 十題測驗及總結。",
+    "quiz": [
+      [
+        "月台",
+        "platform"
+      ],
+      [
+        "哪一個",
+        "which"
+      ],
+      [
+        "幾點",
+        "what time"
+      ],
+      [
+        "第三人稱單數疑問句助動詞",
+        "does"
+      ],
+      [
+        "下一個的",
+        "next"
+      ],
+      [
+        "抵達",
+        "arrive"
+      ],
+      [
+        "哪個月台？",
+        "Which platform?"
+      ],
+      [
+        "火車幾點出發？",
+        "What time does the train leave?"
+      ],
+      [
+        "下一班火車幾點抵達？",
+        "What time does the next train arrive?"
+      ],
+      [
+        "十五",
+        "fifteen"
+      ]
+    ]
   }
 ]
