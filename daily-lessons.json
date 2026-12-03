@@ -561,5 +561,118 @@
         "fifteen"
       ]
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "搭乘火車與轉乘確認",
+    "words": [
+      [
+        "take",
+        "/teɪk/",
+        "[tek]",
+        "ㄊㄟㄎ",
+        "搭乘（動詞）"
+      ],
+      [
+        "transfer",
+        "/trænsˈfɝː/",
+        "[trænsˈfɝ]",
+        "ㄊㄖㄢㄙ－ㄈㄜㄦ",
+        "轉乘（動詞）"
+      ],
+      [
+        "need",
+        "/niːd/",
+        "[nid]",
+        "ㄋㄧㄉ",
+        "需要（動詞）"
+      ],
+      [
+        "get off",
+        "/ɡet ɔːf/",
+        "[ɡɛt ɔf]",
+        "ㄍㄝㄊ－ㄛㄈ",
+        "下車（片語）"
+      ],
+      [
+        "change trains",
+        "/tʃeɪndʒ treɪnz/",
+        "[tʃendʒ trenz]",
+        "ㄑㄟㄣㄐ－ㄊㄖㄟㄣㄗ",
+        "換車、轉乘（補充片語）"
+      ]
+    ],
+    "dialog": [
+      [
+        "Can I take this train?",
+        "我可以搭這班火車嗎？",
+        "Can：可以；I：我；take：搭乘；this：這個；train：火車。Can 後接原形動詞。"
+      ],
+      [
+        "Do I need to transfer?",
+        "我需要轉乘嗎？",
+        "Do：疑問句助動詞；I：我；need：需要；to：接原形動詞；transfer：轉乘。need to＋原形動詞表示需要做某事。"
+      ],
+      [
+        "Where do I get off?",
+        "我在哪裡下車？",
+        "Where：哪裡；do：助動詞；I：我；get off：下車。Where＋do＋I＋原形動詞。"
+      ]
+    ],
+    "review": [
+      "舊單字：train [tren] ㄊㄖㄟㄣ 火車；ticket [ˈtɪkɪt] ㄊㄧ－ㄎㄧㄊ 車票；platform [ˈplætfɔrm] ㄆㄌㄚㄊ－ㄈㄛㄦㄇ 月台；station [ˈsteʃən] ㄙㄊㄟ－ㄒㄣ 車站；leave [liv] ㄌㄧ－ㄨ（v） 出發；arrive [əˈraɪv] ㄜ－ㄖㄞㄨ（v） 抵達。",
+      "舊句型：Can I buy a train ticket here? 我可以在這裡買火車票嗎？ What time does the train leave? 火車幾點出發？ Which platform? 哪個月台？",
+      "數字：fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十；twenty [ˈtwɛntɪ] ㄊㄨㄝㄣ－ㄊㄧ 二十。",
+      "舊詞：this [ðɪs] 這個；do [du] 助動詞；to [tu] 接原形動詞；at [æt] 在。先複習再進入新句型。"
+    ],
+    "practice": [
+      "先慢速跟讀 take、transfer、need、get off；再複習 train、ticket。每次一題，等完整回答後訂正。",
+      "情境：你在車站向站務員詢問能否搭乘這班火車、是否需要轉乘、在哪裡下車。依序用本課三句提問；站務員以已學的 Yes、No 或車站名稱回答。",
+      "不看英文，逐題口說三個新句型，並複習詢問發車時間。"
+    ],
+    "plan": "20:00–20:10 舊單字及數字複習；20:10–20:25 新單字慢速跟讀；20:25–20:40 逐字文法與句型；20:40–20:50 車站情境口說；20:50–21:00 十題口說測驗及總結。",
+    "quiz": [
+      [
+        "搭乘",
+        "take"
+      ],
+      [
+        "轉乘",
+        "transfer"
+      ],
+      [
+        "需要",
+        "need"
+      ],
+      [
+        "下車",
+        "get off"
+      ],
+      [
+        "我可以搭這班火車嗎？",
+        "Can I take this train?"
+      ],
+      [
+        "我需要轉乘嗎？",
+        "Do I need to transfer?"
+      ],
+      [
+        "我在哪裡下車？",
+        "Where do I get off?"
+      ],
+      [
+        "火車幾點出發？",
+        "What time does the train leave?"
+      ],
+      [
+        "月台",
+        "platform"
+      ],
+      [
+        "五十",
+        "fifty"
+      ]
+    ],
+    "number": 26
   }
 ]
