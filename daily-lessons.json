@@ -674,5 +674,125 @@
       ]
     ],
     "number": 26
+  },
+  {
+    "number": 27,
+    "date": "2026-12-04",
+    "title": "火車方向與確認停靠站",
+    "words": [
+      [
+        "stop",
+        "/stɑp/",
+        "[stɑp]",
+        "ㄙㄊㄚㄆ",
+        "停靠（動詞）；stop at＋地點"
+      ],
+      [
+        "at",
+        "/æt/",
+        "[æt]",
+        "ㄟ（短促）ㄊ",
+        "在（特定地點或時間）；at Taipei Station"
+      ],
+      [
+        "station",
+        "/ˈsteɪʃən/",
+        "[ˈsteʃən]",
+        "ㄙㄊㄟ－ㄒㄣ",
+        "車站（名詞）；train station"
+      ],
+      [
+        "go",
+        "/ɡoʊ/",
+        "[ɡo]",
+        "ㄍㄡ",
+        "前往（動詞）；go to＋地點"
+      ],
+      [
+        "to",
+        "/tu/",
+        "[tu]",
+        "ㄊㄨ",
+        "到、往（介系詞）；go to"
+      ],
+      [
+        "direct",
+        "/dəˈrɛkt/",
+        "[dəˈrɛkt]",
+        "ㄉㄜ－ㄖㄝㄎㄊ",
+        "直達的（形容詞）；direct train"
+      ]
+    ],
+    "dialog": [
+      [
+        "Does this train stop at Taipei Station?",
+        "這班火車有停靠台北車站嗎？",
+        "Does：第三人稱單數疑問助動詞；this：這個；train：火車；stop：停靠（does 後用原形）；at：在；Taipei Station：台北車站（專有名稱）。"
+      ],
+      [
+        "Does this train go to Taipei?",
+        "這班火車有到台北嗎？",
+        "Does：疑問助動詞；this：這個；train：火車；go：前往（原形）；to：往；Taipei：台北。"
+      ],
+      [
+        "Is this a direct train?",
+        "這是直達車嗎？",
+        "Is：be 動詞移到句首形成問句；this：這個；a：一個；direct：直達的；train：火車。"
+      ]
+    ],
+    "review": [
+      "舊單字：train、ticket、platform、transfer、get off、take、need。",
+      "舊句型：Can I take this train? / Do I need to transfer? / Where do I get off?",
+      "數字複習：15 fifteen、50 fifty、12 twelve、20 twenty。"
+    ],
+    "practice": [
+      "情境：在月台向站務員確認火車是否停靠台北車站，一次練習一句。",
+      "情境：確認是否直達台北，再複習是否需要轉乘。",
+      "拼字：stop、station、direct；先聽慢速發音，再逐字母拼讀。",
+      "口說：每句慢速拆讀三次，等待完整回答再進下一題。"
+    ],
+    "plan": "20:00–20:10 舊單字、句型及數字；20:10–20:25 六個詞逐一教學（station、go、to、at 若已熟悉則作複習）；20:25–20:40 逐字文法；20:40–20:50 旅遊情境與慢速跟讀；20:50–21:00 十題測驗及總結。",
+    "quiz": [
+      [
+        "停靠的英文？",
+        "stop"
+      ],
+      [
+        "車站的英文？",
+        "station"
+      ],
+      [
+        "直達的英文？",
+        "direct"
+      ],
+      [
+        "前往的英文？",
+        "go"
+      ],
+      [
+        "stop ___ Taipei Station",
+        "at"
+      ],
+      [
+        "go ___ Taipei",
+        "to"
+      ],
+      [
+        "這班火車有停靠台北車站嗎？",
+        "Does this train stop at Taipei Station?"
+      ],
+      [
+        "這班火車有到台北嗎？",
+        "Does this train go to Taipei?"
+      ],
+      [
+        "這是直達車嗎？",
+        "Is this a direct train?"
+      ],
+      [
+        "我需要轉乘嗎？",
+        "Do I need to transfer?"
+      ]
+    ]
   }
 ]
