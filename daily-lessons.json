@@ -794,5 +794,123 @@
         "Do I need to transfer?"
       ]
     ]
+  },
+  {
+    "number": 28,
+    "date": "2026-12-05",
+    "title": "車站異常狀況：延誤與取消",
+    "words": [
+      [
+        "delayed",
+        "/dɪˈleɪd/",
+        "[dɪˈled]",
+        "ㄉㄧ－ㄌㄟㄉ",
+        "延誤的；be delayed"
+      ],
+      [
+        "canceled",
+        "/ˈkænsəld/",
+        "[ˈkænsəld]",
+        "ㄎㄢ－ㄙㄜㄌㄉ",
+        "取消的；be canceled"
+      ],
+      [
+        "wait",
+        "/weɪt/",
+        "[wet]",
+        "ㄨㄟㄊ",
+        "等待（動詞）"
+      ],
+      [
+        "how long",
+        "/haʊ lɔŋ/",
+        "[haʊ lɔŋ]",
+        "ㄏㄠ－ㄌㄛㄥ",
+        "多久（詢問時間長度）"
+      ],
+      [
+        "minute",
+        "/ˈmɪnɪt/",
+        "[ˈmɪnɪt]",
+        "ㄇㄧ－ㄋㄧㄊ",
+        "分鐘（名詞）；複數 minutes"
+      ]
+    ],
+    "dialog": [
+      [
+        "Is this train delayed?",
+        "這班火車延誤了嗎？",
+        "Is：be 動詞置於句首；this：這班；train：火車；delayed：延誤的。"
+      ],
+      [
+        "Is this train canceled?",
+        "這班火車取消了嗎？",
+        "Is：be 動詞；this train：這班火車；canceled：取消的。"
+      ],
+      [
+        "How long do I need to wait?",
+        "我需要等多久？",
+        "How long：多久；do：疑問助動詞；I：我；need to：需要做；wait：等待。"
+      ],
+      [
+        "Ten minutes.",
+        "十分鐘。",
+        "Ten：十；minutes：分鐘，數量大於一使用複數。"
+      ]
+    ],
+    "review": [
+      "舊單字：train [tren] ㄊㄖㄟㄣ 火車；ticket [ˈtɪkɪt] ㄊㄧ－ㄎㄧㄊ 車票；transfer [trænsˈfɝ] ㄊㄖㄢㄙ－ㄈㄜㄦ 轉乘；direct [dəˈrɛkt] ㄉㄜ－ㄖㄝㄎㄊ 直達的。",
+      "舊句型：Is this a direct train? / Do I need to transfer? / What time does the train leave?",
+      "數字：ten [tɛn] ㄊㄝㄣ 十；fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十。"
+    ],
+    "practice": [
+      "先逐一慢速跟讀五個新詞，區分 delayed 與 canceled；每次等待完整回答。",
+      "車站情境：先詢問是否延誤，再詢問是否取消，最後詢問需要等多久。站務員用已學 Yes、No 或 Ten minutes. 回答。",
+      "交換角色，練習用十五分鐘或五十分鐘回答；複習是否需要轉乘。",
+      "拼字：wait、minute、delayed、canceled；一次一題，訂正後再繼續。"
+    ],
+    "plan": "20:00–20:15 舊課複習；20:15–20:30 新詞與慢速跟讀；20:30–20:50 逐字文法；20:50–21:15 情境與口說；21:15–21:25 十題測驗；21:25–21:30 訂正與總結。",
+    "quiz": [
+      [
+        "延誤的",
+        "delayed"
+      ],
+      [
+        "取消的",
+        "canceled"
+      ],
+      [
+        "等待",
+        "wait"
+      ],
+      [
+        "多久",
+        "how long"
+      ],
+      [
+        "分鐘（單數）",
+        "minute"
+      ],
+      [
+        "這班火車延誤了嗎？",
+        "Is this train delayed?"
+      ],
+      [
+        "這班火車取消了嗎？",
+        "Is this train canceled?"
+      ],
+      [
+        "我需要等多久？",
+        "How long do I need to wait?"
+      ],
+      [
+        "十分鐘",
+        "Ten minutes."
+      ],
+      [
+        "我需要轉乘嗎？",
+        "Do I need to transfer?"
+      ]
+    ]
   }
 ]
