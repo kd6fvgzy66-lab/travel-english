@@ -912,5 +912,125 @@
         "Do I need to transfer?"
       ]
     ]
+  },
+  {
+    "number": 29,
+    "date": "2026-12-06",
+    "title": "週日總複習與車站退票、換票",
+    "words": [
+      [
+        "refund",
+        "/ˈriːfʌnd/",
+        "[ˈrifʌnd]",
+        "ㄖㄧ－ㄈㄚㄣㄉ",
+        "退款（名詞）；a refund"
+      ],
+      [
+        "change",
+        "/tʃeɪndʒ/",
+        "[tʃendʒ]",
+        "ㄑㄟㄣㄐ",
+        "更換（動詞）；change my ticket；已學 change trains，今日延伸用法"
+      ],
+      [
+        "my",
+        "/maɪ/",
+        "[maɪ]",
+        "ㄇㄞ",
+        "我的（所有格）；my ticket；若已熟悉則複習"
+      ],
+      [
+        "another",
+        "/əˈnʌðər/",
+        "[əˈnʌðɚ]",
+        "ㄜ－ㄋㄚ－ㄉㄜㄦ",
+        "另一個；another train"
+      ],
+      [
+        "available",
+        "/əˈveɪləbəl/",
+        "[əˈveləbəl]",
+        "ㄜ－ㄨㄟ（v）－ㄌㄜ－ㄅㄜㄌ",
+        "可使用的、有空位的（形容詞）"
+      ],
+      [
+        "get",
+        "/ɡet/",
+        "[ɡɛt]",
+        "ㄍㄝㄊ",
+        "取得（動詞）；已學 get a receipt，今日複習搭配 get a refund"
+      ]
+    ],
+    "dialog": [
+      [
+        "Can I get a refund?",
+        "我可以退款嗎？",
+        "Can：可以；I：我；get：取得；a：一個；refund：退款。Can 後接原形動詞。"
+      ],
+      [
+        "Can I change my ticket?",
+        "我可以換票嗎？",
+        "Can：可以；I：我；change：更換；my：我的；ticket：車票。my 後接名詞。"
+      ],
+      [
+        "Is another train available?",
+        "還有其他火車可以搭嗎？",
+        "Is：be 動詞置於句首；another：另一個；train：火車；available：可搭乘的、有空位的。"
+      ]
+    ],
+    "review": [
+      "飯店：I have a reservation. / Can I leave my luggage here?；點餐：I'd like iced coffee, please.；購物：Can I pay by card?",
+      "車站：Can I buy a train ticket here? / Which platform? / What time does the train leave? / Do I need to transfer? / Where do I get off?",
+      "異常狀況：Is this train delayed? / Is this train canceled? / How long do I need to wait?",
+      "數字：ten [tɛn] ㄊㄝㄣ 十；twelve [twɛlv] ㄊㄨㄝㄌㄨ 十二；twenty [ˈtwɛntɪ] ㄊㄨㄝㄣ－ㄊㄧ 二十；fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十。"
+    ],
+    "practice": [
+      "先逐一教 refund、another、available；change、my、get 為延伸或複習，不當作全新詞；確認理解後再教句型。",
+      "情境：火車取消，先用已學句型確認取消，再詢問退款、換票及其他班次；一次一題，等待完整回答。",
+      "交換角色，使用 Yes 或 No 回答；慢速跟讀並拼寫 refund、another、available。"
+    ],
+    "plan": "19:00–19:30 週日總複習；19:30–19:45 新詞及慢速跟讀；19:45–20:00 逐字文法；20:00–20:15 情境口說；20:15–20:25 十題測驗；20:25–20:30 訂正及總結。",
+    "quiz": [
+      [
+        "退款",
+        "refund"
+      ],
+      [
+        "另一個",
+        "another"
+      ],
+      [
+        "可使用的、有空位的",
+        "available"
+      ],
+      [
+        "我的車票",
+        "my ticket"
+      ],
+      [
+        "我可以退款嗎？",
+        "Can I get a refund?"
+      ],
+      [
+        "我可以換票嗎？",
+        "Can I change my ticket?"
+      ],
+      [
+        "還有其他火車可以搭嗎？",
+        "Is another train available?"
+      ],
+      [
+        "這班火車取消了嗎？",
+        "Is this train canceled?"
+      ],
+      [
+        "我需要等多久？",
+        "How long do I need to wait?"
+      ],
+      [
+        "五十",
+        "fifty"
+      ]
+    ]
   }
 ]
