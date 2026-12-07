@@ -1032,5 +1032,132 @@
         "fifty"
       ]
     ]
+  },
+  {
+    "number": 30,
+    "date": "2026-12-07",
+    "title": "機場報到與托運行李",
+    "words": [
+      [
+        "airport",
+        "/ˈerˌpɔrt/",
+        "[ˈɛrˌpɔrt]",
+        "ㄟㄦ－ㄆㄛㄦㄊ",
+        "機場（名詞）；at the airport；基礎主題曾出現，正式複習"
+      ],
+      [
+        "flight",
+        "/flaɪt/",
+        "[flaɪt]",
+        "ㄈㄌㄞㄊ",
+        "航班（名詞）；my flight；基礎主題曾出現，正式複習"
+      ],
+      [
+        "baggage",
+        "/ˈbæɡɪdʒ/",
+        "[ˈbæɡɪdʒ]",
+        "ㄅㄟ（短音）－ㄍㄧㄐ",
+        "行李（不可數名詞）；my baggage"
+      ],
+      [
+        "check",
+        "/tʃek/",
+        "[tʃɛk]",
+        "ㄑㄝㄎ",
+        "托運、查驗（動詞）；check my baggage"
+      ],
+      [
+        "counter",
+        "/ˈkaʊntər/",
+        "[ˈkaʊntɚ]",
+        "ㄎㄠㄣ－ㄊㄜㄦ",
+        "櫃檯（名詞）；check-in counter"
+      ],
+      [
+        "check-in counter",
+        "/ˈtʃek ɪn ˈkaʊntər/",
+        "[ˈtʃɛk ɪn ˈkaʊntɚ]",
+        "ㄑㄝㄎ－ㄧㄣ－ㄎㄠㄣ－ㄊㄜㄦ",
+        "報到櫃檯（名詞片語）"
+      ],
+      [
+        "for",
+        "/fɔr/",
+        "[fɔr]",
+        "ㄈㄛㄦ",
+        "為了、針對（介系詞）；for my flight"
+      ]
+    ],
+    "dialog": [
+      [
+        "Where is the check-in counter?",
+        "報到櫃檯在哪裡？",
+        "Where：哪裡；is：be 動詞；the：特定的；check-in counter：報到櫃檯。"
+      ],
+      [
+        "I'd like to check in for my flight.",
+        "我想辦理航班報到。",
+        "I'd like to：我想要做；check in：辦理報到；for：針對；my：我的；flight：航班。"
+      ],
+      [
+        "Can I check my baggage?",
+        "我可以托運行李嗎？",
+        "Can：可以；I：我；check：托運（原形）；my：我的；baggage：行李，不可數。"
+      ]
+    ],
+    "review": [
+      "舊詞：airport、flight（基礎主題）；check in、passport、luggage、my、where、the、I'd like to、Can I。",
+      "舊句型：Can I get a refund? / Can I change my ticket? / Is another train available?",
+      "數字：twelve [twɛlv] ㄊㄨㄝㄌㄨ 十二；twenty [ˈtwɛntɪ] ㄊㄨㄝㄣ－ㄊㄧ 二十；fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十。"
+    ],
+    "practice": [
+      "先複習 airport、flight，再逐一教 baggage、check、counter、check-in counter、for，確認理解才進文法。",
+      "機場情境：詢問報到櫃檯、辦理報到、詢問托運；一次一題，等完整回答。",
+      "拼字：baggage、check、counter；慢速跟讀並訂正。",
+      "交換角色，複習 Here is my passport.；不引入未教的新詞。"
+    ],
+    "plan": "19:00–19:15 舊課複習；19:15–19:30 新詞及慢速跟讀；19:30–19:50 逐字文法；19:50–20:15 情境口說；20:15–20:25 十題測驗；20:25–20:30 訂正及總結。",
+    "quiz": [
+      [
+        "行李（不可數）",
+        "baggage"
+      ],
+      [
+        "托運（動詞）",
+        "check"
+      ],
+      [
+        "櫃檯",
+        "counter"
+      ],
+      [
+        "報到櫃檯",
+        "check-in counter"
+      ],
+      [
+        "針對（介系詞）",
+        "for"
+      ],
+      [
+        "報到櫃檯在哪裡？",
+        "Where is the check-in counter?"
+      ],
+      [
+        "我想辦理航班報到。",
+        "I'd like to check in for my flight."
+      ],
+      [
+        "我可以托運行李嗎？",
+        "Can I check my baggage?"
+      ],
+      [
+        "我可以退款嗎？",
+        "Can I get a refund?"
+      ],
+      [
+        "五十",
+        "fifty"
+      ]
+    ]
   }
 ]
