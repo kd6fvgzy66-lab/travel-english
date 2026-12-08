@@ -1159,5 +1159,152 @@
         "fifty"
       ]
     ]
+  },
+  {
+    "number": 31,
+    "date": "2026-12-08",
+    "title": "機場登機門與登機時間",
+    "words": [
+      [
+        "boarding pass",
+        "/ˈbɔrdɪŋ pæs/",
+        "[ˈbɔrdɪŋ pæs]",
+        "ㄅㄛㄦ－ㄉㄧㄥ ㄆㄟㄚㄙ",
+        "登機證（名詞）；先確認是否已學，若熟悉則複習"
+      ],
+      [
+        "gate",
+        "/ɡeɪt/",
+        "[ɡet]",
+        "ㄍㄟㄊ",
+        "登機門（名詞）；基礎主題曾出現，複習"
+      ],
+      [
+        "boarding",
+        "/ˈbɔrdɪŋ/",
+        "[ˈbɔrdɪŋ]",
+        "ㄅㄛㄦ－ㄉㄧㄥ",
+        "登機（名詞）；基礎主題曾出現，複習"
+      ],
+      [
+        "show",
+        "/ʃoʊ/",
+        "[ʃo]",
+        "ㄕㄡ",
+        "出示（動詞）；show my passport"
+      ],
+      [
+        "boarding time",
+        "/ˈbɔrdɪŋ taɪm/",
+        "[ˈbɔrdɪŋ taɪm]",
+        "ㄅㄛㄦ－ㄉㄧㄥ ㄊㄞㄇ",
+        "登機時間（名詞片語）"
+      ],
+      [
+        "start",
+        "/stɑrt/",
+        "[stɑrt]",
+        "ㄙㄊㄚㄦㄊ",
+        "開始（動詞）；boarding starts"
+      ],
+      [
+        "starts",
+        "/stɑrts/",
+        "[stɑrts]",
+        "ㄙㄊㄚㄦㄊㄙ",
+        "開始；start 的第三人稱單數形式"
+      ],
+      [
+        "boarding gate",
+        "/ˈbɔrdɪŋ ɡeɪt/",
+        "[ˈbɔrdɪŋ ɡet]",
+        "ㄅㄛㄦ－ㄉㄧㄥ ㄍㄟㄊ",
+        "登機門（片語）；基礎句型複習"
+      ],
+      [
+        "security",
+        "/sɪˈkjʊrəti/",
+        "[sɪˈkjʊrətɪ]",
+        "ㄙㄧ－ㄎㄧㄨㄦ－ㄜ－ㄊㄧ",
+        "安全檢查（機場情境名詞）"
+      ]
+    ],
+    "dialog": [
+      [
+        "Where is security?",
+        "安檢處在哪裡？",
+        "Where：哪裡；is：be 動詞；security：機場安檢。"
+      ],
+      [
+        "Can I show my boarding pass?",
+        "我可以出示登機證嗎？",
+        "Can：可以；I：我；show：出示（原形）；my：我的；boarding pass：登機證。"
+      ],
+      [
+        "What time does boarding start?",
+        "幾點開始登機？",
+        "What time：幾點；does：疑問助動詞；boarding：登機；start：開始，does 後用原形。"
+      ],
+      [
+        "Boarding starts at ten.",
+        "十點開始登機。",
+        "Boarding：登機；starts：開始，單數主詞加 s；at：在（時間）；ten：十。"
+      ]
+    ],
+    "review": [
+      "跨課複習：platform [ˈplætfɔrm] ㄆㄌㄟㄚㄊ－ㄈㄛㄦㄇ 月台；transfer [trænsˈfɝ] ㄊㄖㄢㄙ－ㄈㄜㄦ 轉乘；luggage [ˈlʌɡɪdʒ] ㄌㄚ－ㄍㄧㄐ 行李；baggage [ˈbæɡɪdʒ] ㄅㄟㄚ－ㄍㄧㄐ 行李。",
+      "舊詞 gate、boarding、boarding gate、boarding pass 先確認熟悉度；不算新詞。",
+      "舊句型：Where is my boarding gate? / Can I check my baggage? / What time does the train leave?",
+      "數字：ten [tɛn] ㄊㄝㄣ 十；fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十。"
+    ],
+    "practice": [
+      "新詞與形式：show、boarding time、start、starts、security；先教詞再教文法。starts 是 start 的變化，不另算獨立詞根。",
+      "先不看答案，聽辨登機時間問句及回答；一次一題，先不給中文。",
+      "獨立造句：詢問安檢處、出示登機證、詢問登機時間；先回答再訂正。",
+      "拼字與慢速跟讀：show、start、security；不插話，等待完整回答。"
+    ],
+    "plan": "19:00–19:15 跨課舊詞與句型複習；19:15–19:30 新詞及慢速跟讀；19:30–19:50 文法；19:50–20:15 聽力、獨立造句及情境口說；20:15–20:25 十題測驗；20:25–20:30 訂正及總結。",
+    "quiz": [
+      [
+        "出示",
+        "show"
+      ],
+      [
+        "登機時間",
+        "boarding time"
+      ],
+      [
+        "開始（原形）",
+        "start"
+      ],
+      [
+        "安檢",
+        "security"
+      ],
+      [
+        "登機證（複習）",
+        "boarding pass"
+      ],
+      [
+        "安檢處在哪裡？",
+        "Where is security?"
+      ],
+      [
+        "我可以出示登機證嗎？",
+        "Can I show my boarding pass?"
+      ],
+      [
+        "幾點開始登機？",
+        "What time does boarding start?"
+      ],
+      [
+        "十點開始登機。",
+        "Boarding starts at ten."
+      ],
+      [
+        "我需要轉乘嗎？",
+        "Do I need to transfer?"
+      ]
+    ]
   }
 ]
