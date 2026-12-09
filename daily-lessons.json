@@ -1306,5 +1306,137 @@
         "Do I need to transfer?"
       ]
     ]
+  },
+  {
+    "number": 32,
+    "date": "2026-12-09",
+    "title": "機場安檢：隨身行李與液體",
+    "words": [
+      [
+        "carry-on bag",
+        "/ˈkæri ɑn bæɡ/",
+        "[ˈkærɪ ɑn bæɡ]",
+        "ㄎㄟㄚ－ㄖㄧ ㄤ ㄅㄟㄚㄍ",
+        "隨身行李（名詞片語）"
+      ],
+      [
+        "liquid",
+        "/ˈlɪkwɪd/",
+        "[ˈlɪkwɪd]",
+        "ㄌㄧ－ㄎㄨㄧㄉ",
+        "液體（名詞）"
+      ],
+      [
+        "laptop",
+        "/ˈlæptɑp/",
+        "[ˈlæptɑp]",
+        "ㄌㄟㄚㄆ－ㄊㄚㄆ",
+        "筆記型電腦（名詞）"
+      ],
+      [
+        "take out",
+        "/teɪk aʊt/",
+        "[tek aʊt]",
+        "ㄊㄟㄎ ㄠㄊ",
+        "取出（動詞片語）；take out my laptop"
+      ],
+      [
+        "put",
+        "/pʊt/",
+        "[pʊt]",
+        "ㄆㄨㄊ",
+        "放置（動詞）；put my bag here"
+      ],
+      [
+        "tray",
+        "/treɪ/",
+        "[tre]",
+        "ㄊㄖㄟ",
+        "托盤（名詞）"
+      ]
+    ],
+    "dialog": [
+      [
+        "Can I take my carry-on bag?",
+        "我可以帶我的隨身行李嗎？",
+        "Can I：我可以嗎；take：攜帶；my：我的；carry-on bag：隨身行李。"
+      ],
+      [
+        "Do I need to take out my laptop?",
+        "我需要取出筆記型電腦嗎？",
+        "Do I need to：我需要做某事嗎；take out：取出；my laptop：我的筆記型電腦。"
+      ],
+      [
+        "Can I take this liquid?",
+        "我可以攜帶這個液體嗎？",
+        "Can I：我可以嗎；take：攜帶；this：這個（舊詞）；liquid：液體。"
+      ],
+      [
+        "Can I put my laptop here?",
+        "我可以把筆記型電腦放在這裡嗎？",
+        "Can I：我可以嗎；put：放置；my laptop：我的筆記型電腦；here：這裡。"
+      ],
+      [
+        "Where is the tray?",
+        "托盤在哪裡？",
+        "Where：哪裡；is：be 動詞；the：特定的；tray：托盤。"
+      ]
+    ],
+    "review": [
+      "跨課舊詞：security [sɪˈkjʊrətɪ] ㄙㄧ－ㄎㄧㄨㄦ－ㄜ－ㄊㄧ 安檢；boarding pass [ˈbɔrdɪŋ pæs] ㄅㄛㄦ－ㄉㄧㄥ ㄆㄟㄚㄙ 登機證；transfer [trænsˈfɝ] ㄊㄖㄢㄙ－ㄈㄜㄦ 轉乘；luggage [ˈlʌɡɪdʒ] ㄌㄚ－ㄍㄧㄐ 行李。",
+      "舊句型：What time does boarding start? / Do I need to transfer? / Can I check my baggage?；主動回想，優先訂正不熟詞。",
+      "數字：fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十。",
+      "舊功能詞：this、my、here、the、take、Do I need to、Can I；先確認熟悉度。"
+    ],
+    "practice": [
+      "六個新詞逐一慢速拆讀及跟讀；先教詞再進文法，不顯示 IPA。",
+      "聽力：朗讀本課問句，先不提供中文，等待完整回答後訂正。",
+      "獨立造句：詢問是否需要取出電腦、是否可以攜帶液體、托盤在哪裡；先讓學員回答。",
+      "安檢情境角色扮演，使用本課已教句型；實際安檢規定依機場公告，不以練習句當作許可。",
+      "拼字與口說：liquid、laptop、tray；一次一題，不插話。"
+    ],
+    "plan": "19:00–19:15 跨課舊詞及句型複習；19:15–19:30 六個新詞及慢速跟讀；19:30–19:50 逐字文法；19:50–20:15 聽力10分鐘、獨立造句及情境口說15分鐘；20:15–20:25 十題測驗；20:25–20:30 訂正及總結。",
+    "quiz": [
+      [
+        "隨身行李",
+        "carry-on bag"
+      ],
+      [
+        "液體",
+        "liquid"
+      ],
+      [
+        "筆記型電腦",
+        "laptop"
+      ],
+      [
+        "取出",
+        "take out"
+      ],
+      [
+        "放置",
+        "put"
+      ],
+      [
+        "托盤",
+        "tray"
+      ],
+      [
+        "我需要取出筆記型電腦嗎？",
+        "Do I need to take out my laptop?"
+      ],
+      [
+        "我可以攜帶這個液體嗎？",
+        "Can I take this liquid?"
+      ],
+      [
+        "托盤在哪裡？",
+        "Where is the tray?"
+      ],
+      [
+        "幾點開始登機？",
+        "What time does boarding start?"
+      ]
+    ]
   }
 ]
