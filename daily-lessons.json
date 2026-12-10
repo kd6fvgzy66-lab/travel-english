@@ -1438,5 +1438,135 @@
         "What time does boarding start?"
       ]
     ]
+  },
+  {
+    "number": 33,
+    "date": "2026-12-10",
+    "title": "機上服務：座位與飲水",
+    "words": [
+      [
+        "seat",
+        "/siːt/",
+        "[sit]",
+        "ㄙㄧㄊ",
+        "座位（名詞）；my seat"
+      ],
+      [
+        "window seat",
+        "/ˈwɪndoʊ siːt/",
+        "[ˈwɪndo sit]",
+        "ㄨㄧㄣ－ㄉㄡ ㄙㄧㄊ",
+        "靠窗座位（名詞片語）"
+      ],
+      [
+        "aisle seat",
+        "/aɪl siːt/",
+        "[aɪl sit]",
+        "ㄞㄌ ㄙㄧㄊ",
+        "靠走道座位（名詞片語）；aisle 的 s 不發音"
+      ],
+      [
+        "blanket",
+        "/ˈblæŋkɪt/",
+        "[ˈblæŋkɪt]",
+        "ㄅㄌㄟㄤ－ㄎㄧㄊ",
+        "毯子（可數名詞）；a blanket"
+      ],
+      [
+        "some",
+        "/sʌm/",
+        "[sʌm]",
+        "ㄙㄚㄇ",
+        "一些（限定詞）；some water"
+      ],
+      [
+        "an",
+        "/æn/",
+        "[æn]",
+        "ㄟㄢ",
+        "不定冠詞；母音開頭的單數名詞前使用；若已熟則複習"
+      ]
+    ],
+    "dialog": [
+      [
+        "Where is my seat?",
+        "我的座位在哪裡？",
+        "Where：哪裡；is：be 動詞；my：我的；seat：座位。"
+      ],
+      [
+        "I'd like a window seat, please.",
+        "我想要靠窗座位，謝謝。",
+        "I'd like：我想要；a：一個；window seat：靠窗座位；please：請。"
+      ],
+      [
+        "Can I get an aisle seat?",
+        "我可以要靠走道座位嗎？",
+        "Can I：我可以嗎；get：取得；an：母音開頭的單數名詞前使用（先複習）；aisle seat：靠走道座位。"
+      ],
+      [
+        "Can I get a blanket?",
+        "可以給我一條毯子嗎？",
+        "Can I get：我可以取得嗎；a：一條；blanket：毯子。"
+      ],
+      [
+        "Can I get some water?",
+        "可以給我一些水嗎？",
+        "Can I get：我可以取得嗎；some：一些；water：水，不可數，不加 a。"
+      ]
+    ],
+    "review": [
+      "舊詞：water [ˈwɔtɚ] ㄨㄛ－ㄊㄜㄦ 水；get [ɡɛt] ㄍㄝㄊ 取得；tray [tre] ㄊㄖㄟ 托盤；laptop [ˈlæptɑp] ㄌㄟㄚㄆ－ㄊㄚㄆ 筆記型電腦。",
+      "舊功能詞：my、a、an、please、Where is、Can I get、I'd like；若 an 不熟，先教 a/an 的母音規則再造句。",
+      "數字：fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十。"
+    ],
+    "practice": [
+      "先教新詞及 an 的用法（若已熟則複習），拆音慢讀；正確即換題。",
+      "聽力10分鐘：朗讀本課句子，先不顯示中文，一次一題。",
+      "獨立造句與情境15分鐘：詢問座位、選靠窗或走道座位、向空服員索取毯子及水；先回答再訂正。",
+      "拼字 seat、aisle、blanket；錯誤只訂正錯處，不重複熟句。"
+    ],
+    "plan": "19:00–19:05 舊課複習；19:05–19:15 新詞；19:15–19:30 文法；19:30–19:40 聽力；19:40–19:55 獨立造句與情境；19:55–20:00 十題短測驗、訂正與總結。共60分鐘。",
+    "quiz": [
+      [
+        "座位",
+        "seat"
+      ],
+      [
+        "靠窗座位",
+        "window seat"
+      ],
+      [
+        "靠走道座位",
+        "aisle seat"
+      ],
+      [
+        "毯子",
+        "blanket"
+      ],
+      [
+        "一些",
+        "some"
+      ],
+      [
+        "我的座位在哪裡？",
+        "Where is my seat?"
+      ],
+      [
+        "我想要靠窗座位，謝謝。",
+        "I'd like a window seat, please."
+      ],
+      [
+        "可以給我一條毯子嗎？",
+        "Can I get a blanket?"
+      ],
+      [
+        "可以給我一些水嗎？",
+        "Can I get some water?"
+      ],
+      [
+        "五十",
+        "fifty"
+      ]
+    ]
   }
 ]
