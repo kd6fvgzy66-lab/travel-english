@@ -1568,5 +1568,131 @@
         "fifty"
       ]
     ]
+  },
+  {
+    "number": 34,
+    "date": "2026-12-11",
+    "title": "機上服務：餐點與飲料",
+    "words": [
+      [
+        "meal",
+        "/miːl/",
+        "[mil]",
+        "ㄇㄧㄌ",
+        "餐點（可數名詞）；a meal"
+      ],
+      [
+        "chicken",
+        "/ˈtʃɪkɪn/",
+        "[ˈtʃɪkɪn]",
+        "ㄑㄧ－ㄎㄧㄣ",
+        "雞肉（食物，不可數）"
+      ],
+      [
+        "beef",
+        "/biːf/",
+        "[bif]",
+        "ㄅㄧㄈ",
+        "牛肉（不可數）"
+      ],
+      [
+        "rice",
+        "/raɪs/",
+        "[raɪs]",
+        "ㄖㄞㄙ",
+        "米飯（不可數）"
+      ],
+      [
+        "milk",
+        "/mɪlk/",
+        "[mɪlk]",
+        "ㄇㄧㄌㄎ",
+        "牛奶（不可數）"
+      ],
+      [
+        "with",
+        "/wɪð/",
+        "[wɪð]",
+        "ㄨㄧ－ㄉ（舌尖輕觸齒間）",
+        "搭配、和……一起（介系詞）；chicken with rice"
+      ]
+    ],
+    "dialog": [
+      [
+        "Can I get a meal?",
+        "可以給我一份餐點嗎？",
+        "Can I get：可以給我嗎；a：一份；meal：餐點。"
+      ],
+      [
+        "Would you like chicken or beef?",
+        "您想要雞肉還是牛肉？",
+        "Would you like：您想要嗎（舊句型）；chicken：雞肉；or：或（舊詞）；beef：牛肉。"
+      ],
+      [
+        "I'd like chicken with rice, please.",
+        "我想要雞肉配飯，謝謝。",
+        "I'd like：我想要；chicken：雞肉；with：搭配；rice：米飯；please：請。雞肉與米飯作食物時不加 a。"
+      ],
+      [
+        "Can I get some milk?",
+        "可以給我一些牛奶嗎？",
+        "Can I get：可以給我嗎；some：一些；milk：牛奶，不可數。"
+      ]
+    ],
+    "review": [
+      "舊詞：blanket [ˈblæŋkɪt] ㄅㄌㄟㄤ－ㄎㄧㄊ 毯子；some [sʌm] ㄙㄚㄇ 一些；transfer [trænsˈfɝ] ㄊㄖㄢㄙ－ㄈㄜㄦ 轉乘。",
+      "舊句型：Would you like coffee or tea? / Can I get some water?；主動回想，熟悉即換題。",
+      "數字：fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十。"
+    ],
+    "practice": [
+      "先逐一教六個新詞、詞性、搭配與慢速跟讀；不顯示 IPA。",
+      "文法：a meal 與 some milk 的可數及不可數差異；with 表示搭配；先確認舊句型 Would you like 和 or。",
+      "聽力：朗讀本課問句或回答，先不顯示中文，等待完整回答。",
+      "情境：空服員詢問雞肉或牛肉，學員自行選擇並要求配飯及牛奶；先獨立造句再訂正。",
+      "拼字：meal、beef、rice；一次一題，答對即換題，錯誤只訂正錯處。"
+    ],
+    "plan": "19:00–19:05 舊課複習；19:05–19:15 新詞；19:15–19:30 文法；19:30–19:40 聽力；19:40–19:55 獨立造句與情境；19:55–20:00 十題短測驗、訂正及總結。共60分鐘。",
+    "quiz": [
+      [
+        "餐點",
+        "meal"
+      ],
+      [
+        "雞肉",
+        "chicken"
+      ],
+      [
+        "牛肉",
+        "beef"
+      ],
+      [
+        "米飯",
+        "rice"
+      ],
+      [
+        "牛奶",
+        "milk"
+      ],
+      [
+        "搭配（介系詞）",
+        "with"
+      ],
+      [
+        "可以給我一份餐點嗎？",
+        "Can I get a meal?"
+      ],
+      [
+        "您想要雞肉還是牛肉？",
+        "Would you like chicken or beef?"
+      ],
+      [
+        "我想要雞肉配飯，謝謝。",
+        "I'd like chicken with rice, please."
+      ],
+      [
+        "可以給我一些牛奶嗎？",
+        "Can I get some milk?"
+      ]
+    ]
   }
 ]
