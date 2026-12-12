@@ -1694,5 +1694,136 @@
         "Can I get some milk?"
       ]
     ]
+  },
+  {
+    "number": 35,
+    "date": "2026-12-12",
+    "title": "機上服務：身體不適與尋求協助",
+    "words": [
+      [
+        "feel",
+        "/fiːl/",
+        "[fil]",
+        "ㄈㄧㄌ",
+        "感覺（動詞）；I feel sick"
+      ],
+      [
+        "sick",
+        "/sɪk/",
+        "[sɪk]",
+        "ㄙㄧㄎ",
+        "不舒服、生病的（形容詞）"
+      ],
+      [
+        "dizzy",
+        "/ˈdɪzi/",
+        "[ˈdɪzɪ]",
+        "ㄉㄧ－ㄗㄧ",
+        "頭暈的（形容詞）"
+      ],
+      [
+        "headache",
+        "/ˈhɛdeɪk/",
+        "[ˈhɛdek]",
+        "ㄏㄝㄉ－ㄟㄎ",
+        "頭痛（可數名詞）；a headache"
+      ],
+      [
+        "help",
+        "/hɛlp/",
+        "[hɛlp]",
+        "ㄏㄝㄌㄆ",
+        "幫助（名詞或動詞）；some help"
+      ],
+      [
+        "doctor",
+        "/ˈdɑktər/",
+        "[ˈdɑktɚ]",
+        "ㄉㄚㄎ－ㄊㄜㄦ",
+        "醫生（可數名詞）；a doctor"
+      ]
+    ],
+    "dialog": [
+      [
+        "I feel sick.",
+        "我覺得不舒服。",
+        "I：我；feel：感覺；sick：不舒服的。feel 後接形容詞。"
+      ],
+      [
+        "I feel dizzy.",
+        "我覺得頭暈。",
+        "I：我；feel：感覺；dizzy：頭暈的。"
+      ],
+      [
+        "I have a headache.",
+        "我頭痛。",
+        "I：我；have：有（舊詞）；a：一個；headache：頭痛。"
+      ],
+      [
+        "I need some help.",
+        "我需要一些幫助。",
+        "I：我；need：需要；some：一些；help：幫助（此處不可數）。"
+      ],
+      [
+        "I need a doctor.",
+        "我需要醫生。",
+        "I：我；need：需要；a：一位；doctor：醫生。"
+      ]
+    ],
+    "review": [
+      "舊詞：need [nid] ㄋㄧㄉ 需要；some [sʌm] ㄙㄚㄇ 一些；with [wɪð] ㄨㄧㄉ 搭配；delayed [dɪˈled] ㄉㄧ－ㄌㄟㄉ 延誤。",
+      "舊句型：I have a reservation. / Can I get some water? / I'd like chicken with rice, please.；主動回想，不熟才訂正。",
+      "數字：twelve [twɛlv] ㄊㄨㄝㄌㄈ 十二；twenty [ˈtwɛntɪ] ㄊㄨㄝㄣ－ㄊㄧ 二十。"
+    ],
+    "practice": [
+      "先逐一教六個新詞、詞性、搭配及慢速跟讀，不顯示 IPA。",
+      "文法：feel 加形容詞；have 加名詞；need 加名詞。先確認舊詞 have、need、some、a。",
+      "聽力：朗讀本課句子，先不給中文，一次一題，等待完整回答。",
+      "情境：在飛機上感到頭暈或頭痛，向空服員表達症狀並請求協助；先獨立造句，再訂正。實際嚴重不適應立即告知空服員。",
+      "拼字：dizzy、headache、doctor；答對即換題，錯誤只訂正錯處，不插話、不為填時間重複。"
+    ],
+    "plan": "19:00–19:05 舊課複習；19:05–19:15 新詞；19:15–19:30 文法；19:30–19:40 聽力；19:40–19:55 獨立造句與情境；19:55–20:00 十題短測驗、訂正及總結。共60分鐘。",
+    "quiz": [
+      [
+        "感覺（動詞）",
+        "feel"
+      ],
+      [
+        "不舒服的",
+        "sick"
+      ],
+      [
+        "頭暈的",
+        "dizzy"
+      ],
+      [
+        "頭痛",
+        "headache"
+      ],
+      [
+        "幫助",
+        "help"
+      ],
+      [
+        "醫生",
+        "doctor"
+      ],
+      [
+        "我覺得頭暈。",
+        "I feel dizzy."
+      ],
+      [
+        "我頭痛。",
+        "I have a headache."
+      ],
+      [
+        "我需要一些幫助。",
+        "I need some help."
+      ],
+      [
+        "我需要醫生。",
+        "I need a doctor."
+      ]
+    ]
   }
 ]
