@@ -1956,5 +1956,136 @@
         "Do I need to fill out an arrival card?"
       ]
     ]
+  },
+  {
+    "number": 37,
+    "date": "2026-12-15",
+    "title": "抵達機場：搭乘計程車",
+    "words": [
+      [
+        "taxi",
+        "/ˈtæksi/",
+        "[ˈtæksɪ]",
+        "ㄊㄟㄚㄎ－ㄙㄧ",
+        "計程車（名詞）；a taxi"
+      ],
+      [
+        "taxi stand",
+        "/ˈtæksi stænd/",
+        "[ˈtæksɪ stænd]",
+        "ㄊㄟㄚㄎㄙㄧ－ㄙㄊㄟㄚㄣㄉ",
+        "計程車招呼站（名詞）"
+      ],
+      [
+        "address",
+        "/ˈædres/",
+        "[ˈædrɛs]",
+        "ㄟㄚㄉ－ㄖㄝㄙ",
+        "地址（名詞）；my address"
+      ],
+      [
+        "driver",
+        "/ˈdraɪvər/",
+        "[ˈdraɪvɚ]",
+        "ㄉㄖㄞ－ㄨㄜㄦ",
+        "司機（名詞）；taxi driver"
+      ],
+      [
+        "fare",
+        "/fer/",
+        "[fɛr]",
+        "ㄈㄝㄦ",
+        "車資（名詞）；the fare"
+      ],
+      [
+        "this",
+        "/ðɪs/",
+        "[ðɪs]",
+        "ㄉㄧㄙ",
+        "這個（指示詞）；this address"
+      ]
+    ],
+    "dialog": [
+      [
+        "Where is the taxi stand?",
+        "計程車招呼站在哪裡？",
+        "Where is：在哪裡；the：特指；taxi stand：計程車招呼站。"
+      ],
+      [
+        "I need a taxi.",
+        "我需要一輛計程車。",
+        "I：我；need：需要；a：一輛；taxi：計程車。"
+      ],
+      [
+        "Can I go to this address?",
+        "我可以去這個地址嗎？",
+        "Can I：我可以嗎；go to：前往；this：這個；address：地址。"
+      ],
+      [
+        "How much is the fare?",
+        "車資多少錢？",
+        "How much：多少錢；is：be 動詞；the fare：這趟車資。"
+      ],
+      [
+        "Can I show the driver my address?",
+        "我可以給司機看我的地址嗎？",
+        "Can I：我可以嗎；show：給人看；the driver：司機；my address：我的地址。show 加人再加物。"
+      ]
+    ],
+    "review": [
+      "舊詞：hotel [hoˈtɛl] ㄏㄡ－ㄊㄝㄌ 飯店；exit [ˈɛɡzɪt] ㄝㄍ－ㄗㄧㄊ 出口；show [ʃo] ㄕㄡ 給人看；how much [haʊ mʌtʃ] ㄏㄠ ㄇㄚㄔ 多少錢。",
+      "舊句型：Where is the exit? / Do I need to fill out an arrival card? / Can I pay by card?",
+      "數字：fifteen [ˌfɪfˈtin] ㄈㄧㄈ－ㄊㄧㄣ 十五；fifty [ˈfɪftɪ] ㄈㄧㄈ－ㄊㄧ 五十。"
+    ],
+    "practice": [
+      "先教六個新詞及搭配，慢速跟讀；不顯示 IPA。",
+      "文法：詢問地點、車資；this 加單數名詞；show 加人再加物。先確認舊詞 can、go、to、my、the。",
+      "聽力：朗讀本課句子，先不給中文，一次一題。",
+      "情境：抵達機場，找計程車、出示地址、詢問車資；先自行造句，再訂正。",
+      "拼字：taxi、address、driver；答對即換題，僅訂正錯處，不插話、不為填時間重複。"
+    ],
+    "plan": "19:00–19:05 舊課複習；19:05–19:15 新詞；19:15–19:30 文法；19:30–19:40 聽力；19:40–19:55 獨立造句與情境；19:55–20:00 十題短測驗、訂正及總結。共60分鐘。",
+    "quiz": [
+      [
+        "計程車",
+        "taxi"
+      ],
+      [
+        "計程車招呼站",
+        "taxi stand"
+      ],
+      [
+        "地址",
+        "address"
+      ],
+      [
+        "司機",
+        "driver"
+      ],
+      [
+        "車資",
+        "fare"
+      ],
+      [
+        "這個",
+        "this"
+      ],
+      [
+        "計程車招呼站在哪裡？",
+        "Where is the taxi stand?"
+      ],
+      [
+        "我需要一輛計程車。",
+        "I need a taxi."
+      ],
+      [
+        "我可以去這個地址嗎？",
+        "Can I go to this address?"
+      ],
+      [
+        "車資多少錢？",
+        "How much is the fare?"
+      ]
+    ]
   }
 ]
