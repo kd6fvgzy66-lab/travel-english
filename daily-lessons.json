@@ -2216,5 +2216,128 @@
         "Can I get off here?"
       ]
     ]
+  },
+  {
+    "number": 39,
+    "date": "2026-12-17",
+    "title": "餐廳進階：一般過去式",
+    "words": [
+      [
+        "yesterday",
+        "/ˈjestərdeɪ/",
+        "[ˈjɛstɚde]",
+        "ㄧㄝ斯特得",
+        "昨天"
+      ],
+      [
+        "ordered",
+        "/ˈɔrdərd/",
+        "[ˈɔrdɚd]",
+        "ㄛㄦ德ㄦ德",
+        "點餐了；order 的過去式"
+      ],
+      [
+        "ate",
+        "/eɪt/",
+        "[et]",
+        "ㄟ特",
+        "吃了；eat 的過去式"
+      ],
+      [
+        "paid",
+        "/peɪd/",
+        "[ped]",
+        "ㄆㄟ德",
+        "付款了；pay 的過去式"
+      ],
+      [
+        "delicious",
+        "/dɪˈlɪʃəs/",
+        "[dɪˈlɪʃəs]",
+        "ㄉㄧ－ㄌㄧ－ㄕㄜ斯",
+        "美味的"
+      ]
+    ],
+    "dialog": [
+      [
+        "I ordered chicken yesterday.",
+        "我昨天點了雞肉。",
+        "order → ordered：規則動詞加 -ed；yesterday 表示過去。"
+      ],
+      [
+        "I ate rice yesterday.",
+        "我昨天吃了飯。",
+        "eat → ate：不規則過去式。"
+      ],
+      [
+        "I paid the bill.",
+        "我付了帳單。",
+        "pay → paid：不規則過去式；bill 是舊詞。"
+      ],
+      [
+        "It was delicious.",
+        "它很好吃。",
+        "is → was：單數主詞的 be 動詞過去式。"
+      ],
+      [
+        "I ordered chicken and ate rice.",
+        "我點了雞肉並吃了飯。",
+        "and 連接兩個過去的動作。"
+      ]
+    ],
+    "review": [
+      "只複習尚未熟悉的方向詞，最多5分鐘。menu、bill、chicken、rice 為舊詞。",
+      "先教 order（點餐）、eat（吃）、pay（付款）、was（is 的過去式）、and（和），再進入句型。"
+    ],
+    "practice": [
+      "先教新詞及原形與過去式對照，不考拼字。",
+      "文法：主詞＋過去式動詞；規則與不規則變化。",
+      "聽力：先不顯示中文，一次一題，答完再訂正。",
+      "情境：描述昨天在餐廳吃了什麼、點了什麼、是否付款；獨立造句後再回饋。",
+      "最後口頭總結，不強制測驗。"
+    ],
+    "plan": "19:00–19:05 複習；19:05–19:15 新詞；19:15–19:30 文法；19:30–19:40 聽力；19:40–19:55 獨立造句與情境；19:55–20:00 口頭總結。共60分鐘。",
+    "quiz": [
+      [
+        "昨天",
+        "yesterday"
+      ],
+      [
+        "點餐了",
+        "ordered"
+      ],
+      [
+        "吃了",
+        "ate"
+      ],
+      [
+        "付款了",
+        "paid"
+      ],
+      [
+        "美味的",
+        "delicious"
+      ],
+      [
+        "我昨天點了雞肉。",
+        "I ordered chicken yesterday."
+      ],
+      [
+        "我昨天吃了飯。",
+        "I ate rice yesterday."
+      ],
+      [
+        "我付了帳單。",
+        "I paid the bill."
+      ],
+      [
+        "它很好吃。",
+        "It was delicious."
+      ],
+      [
+        "我點了雞肉並吃了飯。",
+        "I ordered chicken and ate rice."
+      ]
+    ]
   }
 ]
