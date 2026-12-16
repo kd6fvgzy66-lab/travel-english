@@ -2087,5 +2087,134 @@
         "How much is the fare?"
       ]
     ]
+  },
+  {
+    "number": 38,
+    "date": "2026-12-16",
+    "title": "搭乘計程車：指路與下車",
+    "words": [
+      [
+        "turn",
+        "/tɜrn/",
+        "[tɝn]",
+        "ㄊㄜㄦㄣ",
+        "轉彎（動詞）；turn left"
+      ],
+      [
+        "left",
+        "/left/",
+        "[lɛft]",
+        "ㄌㄝㄈㄊ",
+        "向左（副詞）；turn left"
+      ],
+      [
+        "right",
+        "/raɪt/",
+        "[raɪt]",
+        "ㄖㄞㄊ",
+        "向右（副詞）；turn right"
+      ],
+      [
+        "straight",
+        "/streɪt/",
+        "[stret]",
+        "ㄙㄊㄖㄟㄊ",
+        "直走、筆直地（副詞）；go straight"
+      ],
+      [
+        "entrance",
+        "/ˈentrəns/",
+        "[ˈɛntrəns]",
+        "ㄝㄣ－ㄊㄖㄜㄣㄙ",
+        "入口（名詞）；the entrance"
+      ]
+    ],
+    "dialog": [
+      [
+        "Turn left, please.",
+        "請左轉。",
+        "Turn：轉彎（原形動詞）；left：向左；please：請。祈使句省略主詞 you。"
+      ],
+      [
+        "Turn right, please.",
+        "請右轉。",
+        "Turn：轉彎；right：向右；please：請。"
+      ],
+      [
+        "Go straight, please.",
+        "請直走。",
+        "Go：前往（舊詞）；straight：直走；please：請。"
+      ],
+      [
+        "Stop here, please.",
+        "請在這裡停車。",
+        "Stop：停止（舊詞）；here：這裡（舊詞）；please：請。"
+      ],
+      [
+        "Where is the entrance?",
+        "入口在哪裡？",
+        "Where is：在哪裡；the：特指；entrance：入口。"
+      ],
+      [
+        "Can I get off here?",
+        "我可以在這裡下車嗎？",
+        "Can I：我可以嗎；get off：下車（舊片語）；here：這裡。"
+      ]
+    ],
+    "review": [
+      "舊詞：please [pliz] ㄆㄌㄧㄗ 請；go [go] ㄍㄡ 前往；stop [stɑp] ㄙㄊㄚㄆ 停止；here [hɪr] ㄏㄧㄦ 這裡；get off [ɡɛt ɔf] ㄍㄝㄊ ㄛㄈ 下車。",
+      "舊句：How much is the fare? / Can I go to this address? / Where is the exit?",
+      "數字：twelve [twɛlv] ㄊㄨㄝㄌㄈ 十二；twenty [ˈtwɛntɪ] ㄊㄨㄝㄣ－ㄊㄧ 二十。"
+    ],
+    "practice": [
+      "先教五個新詞及搭配，慢速拆讀，畫面不顯示 IPA；複習 please、go、stop、here、get off。",
+      "文法：祈使句以原形動詞開頭，省略主詞；please 放句尾；比較 Can I 問句。",
+      "聽力：從本課句型選題，先不給中文，一次一題。",
+      "情境：搭車時請司機左轉、右轉、直走、停車，詢問入口及下車；先獨立造句。",
+      "拼字：left、right、straight、entrance；正確即換題，只訂正錯處，不插話、不為填時間重複。"
+    ],
+    "plan": "19:00–19:05 舊課複習；19:05–19:15 新詞；19:15–19:30 文法；19:30–19:40 聽力；19:40–19:55 獨立造句與情境；19:55–20:00 十題短測驗、訂正及總結。共60分鐘。",
+    "quiz": [
+      [
+        "轉彎",
+        "turn"
+      ],
+      [
+        "向左",
+        "left"
+      ],
+      [
+        "向右",
+        "right"
+      ],
+      [
+        "直走",
+        "straight"
+      ],
+      [
+        "入口",
+        "entrance"
+      ],
+      [
+        "請左轉。",
+        "Turn left, please."
+      ],
+      [
+        "請右轉。",
+        "Turn right, please."
+      ],
+      [
+        "請直走。",
+        "Go straight, please."
+      ],
+      [
+        "請在這裡停車。",
+        "Stop here, please."
+      ],
+      [
+        "我可以在這裡下車嗎？",
+        "Can I get off here?"
+      ]
+    ]
   }
 ]
