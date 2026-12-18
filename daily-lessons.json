@@ -2339,5 +2339,135 @@
         "I ordered chicken and ate rice."
       ]
     ]
+  },
+  {
+    "number": 40,
+    "date": "2026-12-18",
+    "title": "餐廳進階：過去式疑問句與否定句",
+    "words": [
+      [
+        "did",
+        "/dɪd/",
+        "[dɪd]",
+        "ㄉㄧㄉ",
+        "過去式助動詞（do 的變化，文法功能詞，不計新詞）"
+      ],
+      [
+        "soup",
+        "/suːp/",
+        "[sup]",
+        "ㄙㄨㄆ",
+        "湯"
+      ],
+      [
+        "salad",
+        "/ˈsæləd/",
+        "[ˈsæləd]",
+        "ㄙㄟㄚ－ㄌㄜㄉ",
+        "沙拉"
+      ],
+      [
+        "dessert",
+        "/dɪˈzɜːrt/",
+        "[dɪˈzɝt]",
+        "ㄉㄧ－ㄗㄜㄦㄊ",
+        "甜點"
+      ],
+      [
+        "noodles",
+        "/ˈnuːdəlz/",
+        "[ˈnudəlz]",
+        "ㄋㄨ－ㄉㄜㄌㄗ",
+        "麵條"
+      ],
+      [
+        "sandwich",
+        "/ˈsænwɪtʃ/",
+        "[ˈsænwɪtʃ]",
+        "ㄙㄟㄢ－ㄨㄧㄔ",
+        "三明治"
+      ]
+    ],
+    "dialog": [
+      [
+        "Did you order soup?",
+        "你有點湯嗎？",
+        "Did＋主詞＋原形動詞：詢問過去；order 不加 ed。you 是你。"
+      ],
+      [
+        "I did not order soup.",
+        "我沒有點湯。",
+        "主詞＋did not＋原形動詞：過去否定；not 表示不。"
+      ],
+      [
+        "Did you eat salad?",
+        "你有吃沙拉嗎？",
+        "did 已表示過去，eat 不用 ate。"
+      ],
+      [
+        "I did not eat dessert.",
+        "我沒有吃甜點。",
+        "did not 後用 eat 原形。"
+      ],
+      [
+        "Did you order noodles or a sandwich?",
+        "你點了麵還是三明治？",
+        "or 表示或；a sandwich 是一份三明治。"
+      ]
+    ],
+    "review": [
+      "複習 do、you、not、order/ordered、eat/ate、pay/paid、or、a；did 是 do 的變化，只作新文法功能教學，不計入五個新詞。",
+      "回想 I ordered chicken yesterday. 與 I ate rice yesterday.，答對直接進階。"
+    ],
+    "practice": [
+      "先教五個餐飲新詞及發音，再教 did 與 did not；不考拼字。",
+      "對比 I ordered soup. / Did you order soup? / I did not order soup.，說明過去標記移至 did。",
+      "聽力：逐題朗讀問句或否定句，不先給中文，等待完整回答。",
+      "情境：餐廳核對昨天的餐點，先自行造出過去疑問句及否定句，再訂正；答對即換題。",
+      "口頭總結；App 保留十題語意及文法選答，不考拼字。"
+    ],
+    "plan": "19:00–19:05 複習；19:05–19:15 新詞；19:15–19:30 新文法；19:30–19:40 聽力；19:40–19:55 獨立造句及情境；19:55–20:00 測驗訂正總結。共60分鐘。",
+    "quiz": [
+      [
+        "soup 是什麼？",
+        "湯"
+      ],
+      [
+        "salad 是什麼？",
+        "沙拉"
+      ],
+      [
+        "dessert 是什麼？",
+        "甜點"
+      ],
+      [
+        "noodles 是什麼？",
+        "麵條"
+      ],
+      [
+        "sandwich 是什麼？",
+        "三明治"
+      ],
+      [
+        "Did you order soup? 的意思？",
+        "你有點湯嗎？"
+      ],
+      [
+        "I did not order soup. 的意思？",
+        "我沒有點湯。"
+      ],
+      [
+        "Did you eat salad? 的意思？",
+        "你有吃沙拉嗎？"
+      ],
+      [
+        "I did not eat dessert. 的意思？",
+        "我沒有吃甜點。"
+      ],
+      [
+        "did 後應使用原形還是過去式動詞？",
+        "原形"
+      ]
+    ]
   }
 ]
