@@ -2469,5 +2469,123 @@
         "原形"
       ]
     ]
+  },
+  {
+    "number": 41,
+    "date": "2026-12-19",
+    "title": "餐廳進階：比較級與 than",
+    "words": [
+      [
+        "cheap",
+        "/tʃiːp/",
+        "[tʃip]",
+        "ㄑㄧㄆ",
+        "便宜的；cheaper 更便宜"
+      ],
+      [
+        "expensive",
+        "/ɪkˈspensɪv/",
+        "[ɪkˈspɛnsɪv]",
+        "ㄧㄎ－ㄙㄆㄝㄣ－ㄙㄧㄈ",
+        "昂貴的；more expensive 更貴"
+      ],
+      [
+        "small",
+        "/smɔːl/",
+        "[smɔl]",
+        "ㄙㄇㄛㄌ",
+        "小的；smaller 更小"
+      ],
+      [
+        "more",
+        "/mɔːr/",
+        "[mɔr]",
+        "ㄇㄛㄦ",
+        "更、更多；用於較長形容詞前"
+      ],
+      [
+        "than",
+        "/ðæn/",
+        "[ðæn]",
+        "ㄉㄟㄢ",
+        "比；引出比較對象"
+      ]
+    ],
+    "dialog": [
+      [
+        "Soup is cheaper than salad.",
+        "湯比沙拉便宜。",
+        "Soup 湯；is 是；cheap 加 er 成 cheaper；than 比；salad 沙拉。"
+      ],
+      [
+        "Salad is more expensive than soup.",
+        "沙拉比湯貴。",
+        "Salad 沙拉；is 是；more expensive 更貴，較長形容詞前加 more；than 比；soup 湯。"
+      ],
+      [
+        "This sandwich is smaller than that sandwich.",
+        "這份三明治比那份小。",
+        "This 這個；sandwich 三明治；is 是；small 加 er 成 smaller；than 比；that 那個（先複習 that）。"
+      ],
+      [
+        "Is soup cheaper than salad?",
+        "湯比沙拉便宜嗎？",
+        "Is 移至句首形成疑問句；soup 湯；cheaper 更便宜；than 比；salad 沙拉。"
+      ]
+    ],
+    "review": [
+      "複習 soup、salad、sandwich、this、that（這個／那個）、is、large；數字 ten、twenty。",
+      "複習 Did you order soup?；答對即進階。"
+    ],
+    "practice": [
+      "先教五個新詞及發音，再教 cheap→cheaper、small→smaller、more expensive；變化形式不另計新詞。",
+      "假設湯10元、沙拉20元，獨立比較價格；再比較兩份三明治大小。",
+      "聽力逐題朗讀英文，不先給中文，等待完整回答。",
+      "情境：比較餐點價格及大小，先自行造句，再練習比較級問句；答對即換題。",
+      "口頭總結比較級；不考拼字，App 保留10題語意及文法測驗。"
+    ],
+    "plan": "19:00–19:05 複習；19:05–19:15 新詞；19:15–19:30 新文法；19:30–19:40 聽力；19:40–19:55 獨立造句及情境；19:55–20:00 測驗訂正總結。共60分鐘。",
+    "quiz": [
+      [
+        "cheap 是什麼意思？",
+        "便宜的"
+      ],
+      [
+        "expensive 是什麼意思？",
+        "昂貴的"
+      ],
+      [
+        "small 是什麼意思？",
+        "小的"
+      ],
+      [
+        "more 在 more expensive 中表示什麼？",
+        "更"
+      ],
+      [
+        "than 是什麼意思？",
+        "比"
+      ],
+      [
+        "Soup is cheaper than salad. 的意思？",
+        "湯比沙拉便宜。"
+      ],
+      [
+        "Salad is more expensive than soup. 的意思？",
+        "沙拉比湯貴。"
+      ],
+      [
+        "This sandwich is smaller than that sandwich. 的意思？",
+        "這份三明治比那份小。"
+      ],
+      [
+        "Is soup cheaper than salad? 的意思？",
+        "湯比沙拉便宜嗎？"
+      ],
+      [
+        "expensive 的比較級使用 more 還是加 er？",
+        "more"
+      ]
+    ]
   }
 ]
