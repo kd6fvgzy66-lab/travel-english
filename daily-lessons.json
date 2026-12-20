@@ -2587,5 +2587,140 @@
         "more"
       ]
     ]
+  },
+  {
+    "number": 42,
+    "date": "2026-12-20",
+    "title": "餐廳進階：最高級與 the",
+    "words": [
+      [
+        "spicy",
+        "/ˈspaɪsi/",
+        "[ˈspaɪsɪ]",
+        "ㄙㄆㄞ－ㄙㄧ",
+        "辣的（形容詞）；spiciest 最辣的"
+      ],
+      [
+        "sweet",
+        "/swiːt/",
+        "[swit]",
+        "ㄙㄨㄧㄊ",
+        "甜的（形容詞）；sweetest 最甜的"
+      ],
+      [
+        "salty",
+        "/ˈsɔːlti/",
+        "[ˈsɔltɪ]",
+        "ㄙㄛㄌ－ㄊㄧ",
+        "鹹的（形容詞）；saltiest 最鹹的"
+      ],
+      [
+        "sour",
+        "/ˈsaʊər/",
+        "[saʊɚ]",
+        "ㄙㄠ－ㄦ",
+        "酸的（形容詞）；sourest 最酸的"
+      ],
+      [
+        "bitter",
+        "/ˈbɪtər/",
+        "[ˈbɪtɚ]",
+        "ㄅㄧ－ㄊㄜㄦ",
+        "苦的（形容詞）；bitterest 最苦的"
+      ],
+      [
+        "most",
+        "/moʊst/",
+        "[most]",
+        "ㄇㄡㄙㄊ",
+        "最（最高級功能詞）；the most expensive 最貴的"
+      ]
+    ],
+    "dialog": [
+      [
+        "The soup is the spiciest.",
+        "這份湯是最辣的。",
+        "The soup：這份特定的湯，第一個 the 指已知餐點；is：是；the spiciest：最辣的，spicy 的 y 改 i 再加 est，最高級前通常加 the。比較三種以上餐點時使用。"
+      ],
+      [
+        "The dessert is the sweetest.",
+        "這份甜點是最甜的。",
+        "The dessert：這份甜點；is：是；the sweetest：最甜的，sweet 加 est。兩個 the 功能不同：第一個限定名詞，第二個標示最高級。"
+      ],
+      [
+        "The salad is the most expensive.",
+        "這份沙拉是最貴的。",
+        "The salad：這份沙拉；is：是；the most expensive：最貴的。較長形容詞 expensive 前用 the most，不加 est。"
+      ],
+      [
+        "Which is the saltiest?",
+        "哪一個最鹹？",
+        "Which：哪一個（舊詞）；is：是；the saltiest：最鹹的，salty 的 y 改 i 加 est。"
+      ],
+      [
+        "The coffee is the bitterest.",
+        "這杯咖啡是最苦的。",
+        "The coffee：這杯咖啡；is：是；the bitterest：最苦的。bitter 加 est；也可用 the most bitter。"
+      ],
+      [
+        "The salad is the sourest.",
+        "這份沙拉是最酸的。",
+        "The salad：這份沙拉；is：是；the sourest：最酸的，sour 加 est。"
+      ]
+    ],
+    "review": [
+      "先補清楚 the [ðə] ㄉㄜ：指雙方知道的特定事物；昨天比較特定餐點可說 The soup is cheaper than the sandwich.；泛指食物種類時可不用 the。",
+      "舊詞 soup、dessert、salad、coffee、expensive、cheap、which、is、than；比較級 cheaper、more expensive；數字 ten、twenty、thirty。"
+    ],
+    "practice": [
+      "先教六個新詞及慢速發音，再教最高級；變化形式不另計新詞。",
+      "文法：先解釋名詞前的 the，再對照比較級 cheaper than 與最高級 the cheapest；最高級通常不接 than。短形容詞加 est，子音加 y 結尾改 i 加 est，較長形容詞用 the most。",
+      "聽力：老師從本課句型選題，先只朗讀英文，不提供中文，等待完整回答。",
+      "獨立造句：假設三份餐點價格分別為10、20、30元，先自行說出最便宜與最貴的餐點；再依假設口味詢問哪一份最鹹、最辣或最酸。答對即換題。",
+      "週日跨課複習：從機場或車站選一個尚未熟悉的句型；最後口頭總結，App 保留10題語意及文法選答，不考拼字。"
+    ],
+    "plan": "19:00–19:05 複習；19:05–19:15 新詞與發音；19:15–19:30 新文法；19:30–19:40 聽力；19:40–19:55 獨立造句及情境；19:55–20:00 測驗訂正總結。共60分鐘。",
+    "quiz": [
+      [
+        "spicy 是什麼意思？",
+        "辣的"
+      ],
+      [
+        "sweet 是什麼意思？",
+        "甜的"
+      ],
+      [
+        "salty 是什麼意思？",
+        "鹹的"
+      ],
+      [
+        "sour 是什麼意思？",
+        "酸的"
+      ],
+      [
+        "bitter 是什麼意思？",
+        "苦的"
+      ],
+      [
+        "the most expensive 是什麼意思？",
+        "最貴的"
+      ],
+      [
+        "The soup is the spiciest. 的意思？",
+        "這份湯是最辣的。"
+      ],
+      [
+        "Which is the saltiest? 的意思？",
+        "哪一個最鹹？"
+      ],
+      [
+        "比較三份特定餐點，最便宜應用哪個形式？",
+        "the cheapest"
+      ],
+      [
+        "The soup is the spiciest. 第一個 the 的功能？",
+        "指特定的湯"
+      ]
+    ]
   }
 ]
