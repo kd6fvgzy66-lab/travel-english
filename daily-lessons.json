@@ -2722,5 +2722,164 @@
         "指特定的湯"
       ]
     ]
+  },
+  {
+    "number": 43,
+    "date": "2026-12-21",
+    "title": "飯店進階：There is / There are 表達有無",
+    "words": [
+      [
+        "towel",
+        "/ˈtaʊəl/",
+        "[ˈtaʊəl]",
+        "ㄊㄠ－ㄜㄌ",
+        "毛巾（可數名詞）；a towel 一條毛巾"
+      ],
+      [
+        "soap",
+        "/soʊp/",
+        "[sop]",
+        "ㄙㄡㄆ",
+        "肥皂（本課作不可數名詞）"
+      ],
+      [
+        "shampoo",
+        "/ʃæmˈpuː/",
+        "[ʃæmˈpu]",
+        "ㄕㄟㄢ－ㄆㄨ",
+        "洗髮精（不可數名詞）"
+      ],
+      [
+        "pillow",
+        "/ˈpɪloʊ/",
+        "[ˈpɪlo]",
+        "ㄆㄧ－ㄌㄡ",
+        "枕頭（可數名詞）；a pillow 一個枕頭"
+      ],
+      [
+        "toothbrush",
+        "/ˈtuːθbrʌʃ/",
+        "[ˈtuθbrʌʃ]",
+        "ㄊㄨㄙ－ㄅㄖㄚㄕ",
+        "牙刷（可數名詞）；a toothbrush 一支牙刷"
+      ]
+    ],
+    "review": [
+      "跨課複習：room [rum] ㄖㄨㄇ 房間；in [ɪn] ㄧㄣ 在……裡；the [ðə] ㄉㄜ 指特定事物；a [ə] ㄜ 一個；two [tu] ㄊㄨ 二；is [ɪz] ㄧㄗ、are [ɑr] ㄚㄦ 是（be 動詞）；no [no] ㄋㄡ 沒有；not [nɑt] ㄋㄚㄊ 不。",
+      "文法功能詞預教：there [ðɛr] ㄉㄝㄦ，在 There is / There are 中不翻成『那裡』，而表示存在；some [sʌm] ㄙㄚㄇ 一些；any [ˈɛnɪ] ㄝㄋ－ㄧ 任何、一些（本課用於有無問句與否定句）；yes [jɛs] ㄧㄝㄙ 是的。功能詞另列，不計五個新名詞。",
+      "先教複數及發音：towels [ˈtaʊəlz] ㄊㄠ－ㄜㄌㄗ 毛巾（複數）；pillows [ˈpɪloz] ㄆㄧ－ㄌㄡㄗ 枕頭（複數）；toothbrushes [ˈtuθbrʌʃɪz] ㄊㄨㄙ－ㄅㄖㄚㄕ－ㄧㄗ 牙刷（複數）。一般加 s；sh 結尾加 es，念 [ɪz]。soap、shampoo 本課不加 s。",
+      "舊句型：Where is my seat? 我的座位在哪裡？ I have a reservation. 我有預訂。今天區分 I have（我擁有）與 There is / are（某處存在）。"
+    ],
+    "dialog": [
+      [
+        "There is a towel in the room.",
+        "房間裡有一條毛巾。",
+        "肯定公式：There is + a/an + 單數可數名詞 + 地點。There is 表示有；a towel 一條毛巾；in the room 在房間裡。"
+      ],
+      [
+        "There are two pillows in the room.",
+        "房間裡有兩個枕頭。",
+        "肯定公式：There are + 複數名詞（可加數量）+ 地點。two pillows 兩個枕頭；pillow 加 s，念 [z]；are 搭配複數。"
+      ],
+      [
+        "There is some soap in the room.",
+        "房間裡有一些肥皂。",
+        "肯定公式：There is + some + 不可數名詞 + 地點。soap 在本課不可數，用 is，不加 a 或 s。"
+      ],
+      [
+        "There is no shampoo in the room.",
+        "房間裡沒有洗髮精。",
+        "否定公式：There is + no + 不可數名詞或單數名詞 + 地點；no 表示沒有。也可用 There is not any + 不可數名詞；本課練習使用 no。"
+      ],
+      [
+        "There are no toothbrushes in the room.",
+        "房間裡沒有牙刷。",
+        "否定公式：There are + no + 複數名詞 + 地點。toothbrush 加 es，念 [ɪz]；no 後不用 a。"
+      ],
+      [
+        "Is there a towel in the room?",
+        "房間裡有毛巾嗎？",
+        "疑問公式：Is there + a/an + 單數名詞 + 地點？is 移至 there 前。"
+      ],
+      [
+        "Are there any pillows in the room?",
+        "房間裡有枕頭嗎？",
+        "疑問公式：Are there + any + 複數名詞 + 地點？are 移至 there 前；any 用於詢問是否有。"
+      ],
+      [
+        "Is there any shampoo in the room?",
+        "房間裡有洗髮精嗎？",
+        "疑問公式：Is there + any + 不可數名詞 + 地點？shampoo 不可數，使用 is。"
+      ],
+      [
+        "Yes, there is.",
+        "是的，有。",
+        "單數或不可數問句肯定短答：Yes, there is. 不需重複名詞。"
+      ],
+      [
+        "No, there is not.",
+        "不，沒有。",
+        "單數或不可數問句否定短答：No, there is not. 本課不使用縮寫。"
+      ],
+      [
+        "Yes, there are.",
+        "是的，有。",
+        "複數問句肯定短答：Yes, there are."
+      ],
+      [
+        "No, there are not.",
+        "不，沒有。",
+        "複數問句否定短答：No, there are not. 本課不使用縮寫。"
+      ]
+    ],
+    "practice": [
+      "聽力（只朗讀英文，一次一題）：依序選用 dialog 第2、4、7、8句，等待完整中文回答，不主動提示或重複。",
+      "獨立造句（只給中文，不先給英文）：房間裡有一條毛巾（第1句）；房間裡有一些肥皂（第3句）；房間裡沒有牙刷（第5句）；房間裡有枕頭嗎（第7句）。答對直接進階。",
+      "飯店情境：老師用第6句詢問毛巾，假設有，學員用第9句回答；老師用第8句詢問洗髮精，假設沒有，學員用第10句回答；老師用第7句詢問枕頭，分別依有或沒有的情境用第11或12句回答。",
+      "出題一次後停止說話，等待完整回答或明確要求提示；錯誤只訂正錯處。不加入未列入教材的英文問句、縮寫、字尾或文法，不考拼字。"
+    ],
+    "plan": "19:00–19:05 跨課複習；19:05–19:15 新詞及發音；19:15–19:30 新文法與功能詞、複數變化；19:30–19:40 聽力；19:40–19:55 獨立造句與情境；19:55–20:00 測驗訂正總結。共60分鐘。",
+    "quiz": [
+      [
+        "towel 是什麼意思？",
+        "毛巾"
+      ],
+      [
+        "soap 是什麼意思？",
+        "肥皂"
+      ],
+      [
+        "shampoo 是什麼意思？",
+        "洗髮精"
+      ],
+      [
+        "pillow 是什麼意思？",
+        "枕頭"
+      ],
+      [
+        "toothbrush 是什麼意思？",
+        "牙刷"
+      ],
+      [
+        "There are two pillows in the room. 的意思？",
+        "房間裡有兩個枕頭。"
+      ],
+      [
+        "There is no shampoo in the room. 的意思？",
+        "房間裡沒有洗髮精。"
+      ],
+      [
+        "房間裡沒有牙刷。",
+        "There are no toothbrushes in the room."
+      ],
+      [
+        "房間裡有毛巾嗎？",
+        "Is there a towel in the room?"
+      ],
+      [
+        "Are there any pillows in the room? 的肯定短答？",
+        "Yes, there are."
+      ]
+    ]
   }
 ]
