@@ -2881,5 +2881,175 @@
         "Yes, there are."
       ]
     ]
+  },
+  {
+    "number": 44,
+    "date": "2026-12-22",
+    "title": "飯店進階：Why 與 because 詢問及說明原因",
+    "words": [
+      [
+        "broken",
+        "/ˈbroʊkən/",
+        "[ˈbrokən]",
+        "ㄅㄖㄡ－ㄎㄣ",
+        "壞掉的（形容詞；本課不教 break 的動詞變化）"
+      ],
+      [
+        "dirty",
+        "/ˈdɝːti/",
+        "[ˈdɝtɪ]",
+        "ㄉㄜㄦ－ㄊㄧ",
+        "髒的（形容詞）"
+      ],
+      [
+        "noisy",
+        "/ˈnɔɪzi/",
+        "[ˈnɔɪzɪ]",
+        "ㄋㄛㄧ－ㄗㄧ",
+        "吵鬧的（形容詞）"
+      ],
+      [
+        "quiet",
+        "/ˈkwaɪət/",
+        "[ˈkwaɪət]",
+        "ㄎㄨㄞ－ㄜㄊ",
+        "安靜的（形容詞）"
+      ],
+      [
+        "why",
+        "/waɪ/",
+        "[waɪ]",
+        "ㄨㄞ",
+        "為什麼（疑問副詞）"
+      ],
+      [
+        "because",
+        "/bɪˈkɔːz/",
+        "[bɪˈkɔz]",
+        "ㄅㄧ－ㄎㄛㄗ",
+        "因為（連接詞，後接完整句子）"
+      ]
+    ],
+    "review": [
+      "舊詞預教與複習：I [aɪ] ㄞ 我；you [ju] ㄧㄨ 你；need [nid] ㄋㄧㄉ 需要；another [əˈnʌðɚ] ㄜ－ㄋㄚ－ㄉㄜㄦ 另一個；room [rum] ㄖㄨㄇ 房間；my [maɪ] ㄇㄞ 我的；the [ðə] ㄉㄜ 特定的；key [ki] ㄎㄧ 鑰匙；is [ɪz] ㄧㄗ 是；not [nɑt] ㄋㄚㄊ 不；do [du] ㄉㄨ 助動詞。",
+      "舊句型：There is a towel in the room. 房間裡有一條毛巾。I need a taxi. 我需要一輛計程車。a [ə] ㄜ 一個；towel [ˈtaʊəl] ㄊㄠ－ㄜㄌ 毛巾；in [ɪn] ㄧㄣ 在……裡；there [ðɛr] ㄉㄝㄦ 存在句功能詞；taxi [ˈtæksɪ] ㄊㄟㄎ－ㄙㄧ 計程車。",
+      "本課只用單數名詞與現在式，不使用縮寫、複數或動詞字尾變化。broken 當形容詞使用；不考過去分詞。another 後直接接單數名詞，不再加 a。"
+    ],
+    "dialog": [
+      [
+        "The key is broken.",
+        "鑰匙壞了。",
+        "舊公式：The + 單數名詞 + is + 形容詞。the key 特定鑰匙；broken 壞掉的。"
+      ],
+      [
+        "The room is dirty.",
+        "房間很髒。",
+        "The room 房間；is + dirty 表示狀態。"
+      ],
+      [
+        "The room is noisy.",
+        "房間很吵。",
+        "is + noisy 表示吵鬧的狀態。"
+      ],
+      [
+        "The room is quiet.",
+        "房間很安靜。",
+        "is + quiet 表示安靜的狀態。"
+      ],
+      [
+        "The room is not quiet.",
+        "房間不安靜。",
+        "否定公式：主詞 + is + not + 形容詞。not 放在 is 後，不用縮寫。"
+      ],
+      [
+        "I need another room.",
+        "我需要另一間房。",
+        "I + need + another + 單數名詞。another room 另一間房。"
+      ],
+      [
+        "I need another room because the room is dirty.",
+        "我需要另一間房，因為房間很髒。",
+        "新公式：結果完整句 + because + 原因完整句。because 後的 the room is dirty 有主詞、動詞與形容詞。"
+      ],
+      [
+        "I need another room because the room is noisy.",
+        "我需要另一間房，因為房間很吵。",
+        "結果 I need another room；原因 the room is noisy；because 連接原因，不倒裝。"
+      ],
+      [
+        "I need another room because the room is not quiet.",
+        "我需要另一間房，因為房間不安靜。",
+        "原因可用否定句：because + 主詞 + is not + 形容詞。"
+      ],
+      [
+        "Why do you need another room?",
+        "你為什麼需要另一間房？",
+        "新疑問公式：Why + do + you + 原形動詞 + 受詞？why 詢問原因；do 是助動詞；need 維持原形。"
+      ],
+      [
+        "Because the room is dirty.",
+        "因為房間很髒。",
+        "回答 Why 問句可用 Because + 完整原因句；對話中可省略已知結果。"
+      ],
+      [
+        "Because the room is noisy.",
+        "因為房間很吵。",
+        "Because + the room is noisy，回答原因。"
+      ],
+      [
+        "Because the room is not quiet.",
+        "因為房間不安靜。",
+        "Because + 否定原因句；is not 的位置不變。"
+      ]
+    ],
+    "practice": [
+      "聽力：只朗讀 dialog 第1、5、7、10句，逐題等待中文回答，不先顯示中文。",
+      "獨立造句：只給 dialog 第2、6、8、9、10句的中文，等學員自行回答；不提示英文。",
+      "飯店情境：先讓學員以第6句提出換房需求；老師只用第10句詢問原因；依髒、吵、不安靜三種情境，學員使用第11、12、13句之一回答。",
+      "一次出一題後停止說話，等待完整回答或明確要求提示。答對直接進階，答錯只訂正錯處。不臨時加入教材之外的英文、文法、字尾變化或拼字測驗。"
+    ],
+    "plan": "19:00–19:05 跨課複習；19:05–19:15 新詞與發音；19:15–19:30 新文法與句型；19:30–19:40 聽力；19:40–19:55 獨立造句及情境；19:55–20:00 測驗訂正總結。共60分鐘。",
+    "quiz": [
+      [
+        "broken 是什麼意思？",
+        "壞掉的"
+      ],
+      [
+        "dirty 是什麼意思？",
+        "髒的"
+      ],
+      [
+        "noisy 是什麼意思？",
+        "吵鬧的"
+      ],
+      [
+        "quiet 是什麼意思？",
+        "安靜的"
+      ],
+      [
+        "why 是什麼意思？",
+        "為什麼"
+      ],
+      [
+        "because 是什麼意思？",
+        "因為"
+      ],
+      [
+        "The room is not quiet. 的意思？",
+        "房間不安靜。"
+      ],
+      [
+        "我需要另一間房，因為房間很吵。",
+        "I need another room because the room is noisy."
+      ],
+      [
+        "你為什麼需要另一間房？",
+        "Why do you need another room?"
+      ],
+      [
+        "因為房間很髒。",
+        "Because the room is dirty."
+      ]
+    ]
   }
 ]
