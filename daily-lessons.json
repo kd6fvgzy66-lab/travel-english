@@ -3051,5 +3051,175 @@
         "Because the room is dirty."
       ]
     ]
+  },
+  {
+    "number": 45,
+    "date": "2026-12-23",
+    "title": "旅遊進階：If 條件句與 can",
+    "words": [
+      [
+        "if",
+        "/ɪf/",
+        "[ɪf]",
+        "ㄧㄈ",
+        "如果（連接詞）"
+      ],
+      [
+        "rain",
+        "/reɪn/",
+        "[ren]",
+        "ㄖㄟㄣ",
+        "下雨（動詞）；it rains 下雨"
+      ],
+      [
+        "umbrella",
+        "/ʌmˈbrelə/",
+        "[ʌmˈbrɛlə]",
+        "ㄚㄇ－ㄅㄖㄝ－ㄌㄜ",
+        "雨傘（可數名詞）；an umbrella"
+      ],
+      [
+        "outside",
+        "/ˌaʊtˈsaɪd/",
+        "[ˌaʊtˈsaɪd]",
+        "ㄠㄊ－ㄙㄞㄉ",
+        "在外面（副詞）；go outside"
+      ],
+      [
+        "stay",
+        "/steɪ/",
+        "[ste]",
+        "ㄙㄊㄟ",
+        "停留（動詞）；stay inside"
+      ],
+      [
+        "inside",
+        "/ˌɪnˈsaɪd/",
+        "[ˌɪnˈsaɪd]",
+        "ㄧㄣ－ㄙㄞㄉ",
+        "在裡面（副詞）"
+      ]
+    ],
+    "review": [
+      "舊詞預教：it [ɪt] ㄧㄊ 它（天氣句的形式主詞，不必翻譯）；can [kæn] ㄎㄟㄣ 可以；I [aɪ] ㄞ 我；you [ju] ㄧㄨ 你；need [nid] ㄋㄧㄉ 需要；an [ən] ㄜㄣ 一個（母音開頭前）；go [go] ㄍㄡ 去；not [nɑt] ㄋㄚㄊ 不；does [dʌz] ㄉㄚㄗ 第三人稱助動詞。",
+      "變化先教：rain → rains [renz] ㄖㄟㄣㄗ 下雨（it 為第三人稱單數，加 s，念 [z]）；it does not rain 不下雨，does 後 rain 恢復原形。can 後接原形 go 或 stay；can not 的標準合寫形式 cannot [ˈkænɑt] ㄎㄟㄣ－ㄋㄚㄊ 不能，本課不使用縮寫。",
+      "舊文法：because 表原因；if 表條件，不是已確定的原因。本課只練現在式條件＋現在式或 can，不延伸 will 或假設語氣。"
+    ],
+    "dialog": [
+      [
+        "It rains.",
+        "下雨。",
+        "it 是天氣形式主詞；rain 加 s 成 rains。"
+      ],
+      [
+        "It does not rain.",
+        "沒有下雨。",
+        "it + does not + 原形 rain；不加 s。"
+      ],
+      [
+        "I need an umbrella.",
+        "我需要一把雨傘。",
+        "I + need + an umbrella；umbrella 母音開頭用 an。"
+      ],
+      [
+        "I can stay inside.",
+        "我可以待在裡面。",
+        "can + 原形 stay；inside 表地點。"
+      ],
+      [
+        "I can go outside.",
+        "我可以去外面。",
+        "can + 原形 go；outside 表地點。"
+      ],
+      [
+        "If it rains, I need an umbrella.",
+        "如果下雨，我需要一把雨傘。",
+        "新公式：If + 主詞 + 現在式動詞, 主詞 + 現在式動詞。if 引導條件；條件放句首用逗號。"
+      ],
+      [
+        "If it rains, I can stay inside.",
+        "如果下雨，我可以待在裡面。",
+        "新公式：If + 主詞 + 現在式動詞, 主詞 + can + 原形動詞。"
+      ],
+      [
+        "If it does not rain, I can go outside.",
+        "如果沒有下雨，我可以去外面。",
+        "否定條件：If + it + does not + rain；主要句 can + go。"
+      ],
+      [
+        "If it rains, I cannot go outside.",
+        "如果下雨，我不能去外面。",
+        "主要句否定：主詞 + cannot + 原形 go；此為情境假設。"
+      ],
+      [
+        "Can I go outside if it does not rain?",
+        "如果沒有下雨，我可以去外面嗎？",
+        "疑問公式：Can + 主詞 + 原形動詞 + if + 條件句？if 在句尾通常不加逗號；條件句不倒裝。"
+      ],
+      [
+        "I can stay inside if it rains.",
+        "如果下雨，我可以待在裡面。",
+        "主要句在前、if 條件在後；意思同第7句，通常不用逗號。"
+      ],
+      [
+        "Yes, you can.",
+        "是的，你可以。",
+        "肯定短答：Yes + you + can。"
+      ],
+      [
+        "No, you cannot.",
+        "不，你不可以。",
+        "否定短答：No + you + cannot。"
+      ]
+    ],
+    "practice": [
+      "聽力：只朗讀 dialog 第6、8、9、10句，等待完整中文回答。",
+      "獨立造句：只給 dialog 第3、7、8、11句中文，等待完整英文回答。",
+      "旅遊情境：假設下雨，學員用第6或7句；假設沒有下雨，學員用第8句；學員用第10句詢問，老師依情境用第12或13句回答。",
+      "一次一題，出題後停止說話；不主動提示、不搶答，答對進階。只用正式教材句型，不考拼字。"
+    ],
+    "plan": "19:00–19:05 複習；19:05–19:15 新詞及發音；19:15–19:30 新文法；19:30–19:40 聽力；19:40–19:55 獨立造句及情境；19:55–20:00 測驗訂正總結。共60分鐘。",
+    "quiz": [
+      [
+        "if 是什麼意思？",
+        "如果"
+      ],
+      [
+        "umbrella 是什麼意思？",
+        "雨傘"
+      ],
+      [
+        "stay inside 是什麼意思？",
+        "待在裡面"
+      ],
+      [
+        "go outside 是什麼意思？",
+        "去外面"
+      ],
+      [
+        "It does not rain. 的意思？",
+        "沒有下雨。"
+      ],
+      [
+        "If it rains, I need an umbrella. 的意思？",
+        "如果下雨，我需要一把雨傘。"
+      ],
+      [
+        "如果下雨，我可以待在裡面。",
+        "If it rains, I can stay inside."
+      ],
+      [
+        "If it does not rain, I can go outside. 的意思？",
+        "如果沒有下雨，我可以去外面。"
+      ],
+      [
+        "If it rains, I cannot go outside. 的意思？",
+        "如果下雨，我不能去外面。"
+      ],
+      [
+        "如果沒有下雨，我可以去外面嗎？",
+        "Can I go outside if it does not rain?"
+      ]
+    ]
   }
 ]
