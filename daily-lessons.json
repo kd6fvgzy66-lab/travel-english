@@ -3221,5 +3221,237 @@
         "Can I go outside if it does not rain?"
       ]
     ]
+  },
+  {
+    "number": 46,
+    "date": "2026-12-24",
+    "title": "統整複習：飯店有無、原因與旅遊條件",
+    "words": [
+      [
+        "towel",
+        "/ˈtaʊəl/",
+        "[ˈtaʊəl]",
+        "ㄊㄠ－ㄜㄌ",
+        "毛巾（可數名詞）；a towel 一條毛巾"
+      ],
+      [
+        "pillow",
+        "/ˈpɪloʊ/",
+        "[ˈpɪlo]",
+        "ㄆㄧ－ㄌㄡ",
+        "枕頭（可數名詞）；a pillow 一個枕頭"
+      ],
+      [
+        "dirty",
+        "/ˈdɝːti/",
+        "[ˈdɝtɪ]",
+        "ㄉㄜㄦ－ㄊㄧ",
+        "髒的（形容詞）"
+      ],
+      [
+        "noisy",
+        "/ˈnɔɪzi/",
+        "[ˈnɔɪzɪ]",
+        "ㄋㄛㄧ－ㄗㄧ",
+        "吵鬧的（形容詞）"
+      ],
+      [
+        "because",
+        "/bɪˈkɔːz/",
+        "[bɪˈkɔz]",
+        "ㄅㄧ－ㄎㄛㄗ",
+        "因為（連接詞，後接完整句子）"
+      ],
+      [
+        "if",
+        "/ɪf/",
+        "[ɪf]",
+        "ㄧㄈ",
+        "如果（連接詞）"
+      ],
+      [
+        "rain",
+        "/reɪn/",
+        "[ren]",
+        "ㄖㄟㄣ",
+        "下雨（動詞）；it rains 下雨"
+      ],
+      [
+        "outside",
+        "/ˌaʊtˈsaɪd/",
+        "[ˌaʊtˈsaɪd]",
+        "ㄠㄊ－ㄙㄞㄉ",
+        "在外面（副詞）；go outside"
+      ],
+      [
+        "stay",
+        "/steɪ/",
+        "[ste]",
+        "ㄙㄊㄟ",
+        "停留（動詞）；stay inside"
+      ],
+      [
+        "inside",
+        "/ˌɪnˈsaɪd/",
+        "[ˌɪnˈsaɪd]",
+        "ㄧㄣ－ㄙㄞㄉ",
+        "在裡面（副詞）"
+      ]
+    ],
+    "dialog": [
+      [
+        "There is a towel in the room.",
+        "房間裡有一條毛巾。",
+        "肯定公式：There is + a/an + 單數可數名詞 + 地點。There is 表示有；a towel 一條毛巾；in the room 在房間裡。"
+      ],
+      [
+        "There are two pillows in the room.",
+        "房間裡有兩個枕頭。",
+        "肯定公式：There are + 複數名詞（可加數量）+ 地點。two pillows 兩個枕頭；pillow 加 s，念 [z]；are 搭配複數。"
+      ],
+      [
+        "There is no shampoo in the room.",
+        "房間裡沒有洗髮精。",
+        "否定公式：There is + no + 不可數名詞或單數名詞 + 地點；no 表示沒有。也可用 There is not any + 不可數名詞；本課練習使用 no。"
+      ],
+      [
+        "Is there a towel in the room?",
+        "房間裡有毛巾嗎？",
+        "疑問公式：Is there + a/an + 單數名詞 + 地點？is 移至 there 前。"
+      ],
+      [
+        "Are there any pillows in the room?",
+        "房間裡有枕頭嗎？",
+        "疑問公式：Are there + any + 複數名詞 + 地點？are 移至 there 前；any 用於詢問是否有。"
+      ],
+      [
+        "The room is dirty.",
+        "房間很髒。",
+        "The room 房間；is + dirty 表示狀態。"
+      ],
+      [
+        "The room is noisy.",
+        "房間很吵。",
+        "is + noisy 表示吵鬧的狀態。"
+      ],
+      [
+        "The room is not quiet.",
+        "房間不安靜。",
+        "否定公式：主詞 + is + not + 形容詞。not 放在 is 後，不用縮寫。"
+      ],
+      [
+        "I need another room because the room is dirty.",
+        "我需要另一間房，因為房間很髒。",
+        "新公式：結果完整句 + because + 原因完整句。because 後的 the room is dirty 有主詞、動詞與形容詞。"
+      ],
+      [
+        "I need another room because the room is noisy.",
+        "我需要另一間房，因為房間很吵。",
+        "結果 I need another room；原因 the room is noisy；because 連接原因，不倒裝。"
+      ],
+      [
+        "I need another room because the room is not quiet.",
+        "我需要另一間房，因為房間不安靜。",
+        "原因可用否定句：because + 主詞 + is not + 形容詞。"
+      ],
+      [
+        "Why do you need another room?",
+        "你為什麼需要另一間房？",
+        "新疑問公式：Why + do + you + 原形動詞 + 受詞？why 詢問原因；do 是助動詞；need 維持原形。"
+      ],
+      [
+        "Because the room is noisy.",
+        "因為房間很吵。",
+        "Because + the room is noisy，回答原因。"
+      ],
+      [
+        "It rains.",
+        "下雨。",
+        "it 是天氣形式主詞；rain 加 s 成 rains。"
+      ],
+      [
+        "It does not rain.",
+        "沒有下雨。",
+        "it + does not + 原形 rain；不加 s。"
+      ],
+      [
+        "If it rains, I can stay inside.",
+        "如果下雨，我可以待在裡面。",
+        "新公式：If + 主詞 + 現在式動詞, 主詞 + can + 原形動詞。"
+      ],
+      [
+        "If it does not rain, I can go outside.",
+        "如果沒有下雨，我可以去外面。",
+        "否定條件：If + it + does not + rain；主要句 can + go。"
+      ],
+      [
+        "Can I go outside if it does not rain?",
+        "如果沒有下雨，我可以去外面嗎？",
+        "疑問公式：Can + 主詞 + 原形動詞 + if + 條件句？if 在句尾通常不加逗號；條件句不倒裝。"
+      ]
+    ],
+    "review": [
+      "以上皆為舊單字；本課不新增核心文法或新詞。第43–45堂為三堂新文法課，今天分段統整，不要求混合成同一句。",
+      "跨課複習：room [rum] ㄖㄨㄇ 房間；in [ɪn] ㄧㄣ 在……裡；the [ðə] ㄉㄜ 指特定事物；a [ə] ㄜ 一個；two [tu] ㄊㄨ 二；is [ɪz] ㄧㄗ、are [ɑr] ㄚㄦ 是（be 動詞）；no [no] ㄋㄡ 沒有；not [nɑt] ㄋㄚㄊ 不。",
+      "文法功能詞預教：there [ðɛr] ㄉㄝㄦ，在 There is / There are 中不翻成『那裡』，而表示存在；some [sʌm] ㄙㄚㄇ 一些；any [ˈɛnɪ] ㄝㄋ－ㄧ 任何、一些（本課用於有無問句與否定句）；yes [jɛs] ㄧㄝㄙ 是的。功能詞另列，不計五個新名詞。",
+      "先教複數及發音：towels [ˈtaʊəlz] ㄊㄠ－ㄜㄌㄗ 毛巾（複數）；pillows [ˈpɪloz] ㄆㄧ－ㄌㄡㄗ 枕頭（複數）；toothbrushes [ˈtuθbrʌʃɪz] ㄊㄨㄙ－ㄅㄖㄚㄕ－ㄧㄗ 牙刷（複數）。一般加 s；sh 結尾加 es，念 [ɪz]。soap、shampoo 本課不加 s。",
+      "舊句型：Where is my seat? 我的座位在哪裡？ I have a reservation. 我有預訂。今天區分 I have（我擁有）與 There is / are（某處存在）。",
+      "舊詞預教與複習：I [aɪ] ㄞ 我；you [ju] ㄧㄨ 你；need [nid] ㄋㄧㄉ 需要；another [əˈnʌðɚ] ㄜ－ㄋㄚ－ㄉㄜㄦ 另一個；room [rum] ㄖㄨㄇ 房間；my [maɪ] ㄇㄞ 我的；the [ðə] ㄉㄜ 特定的；key [ki] ㄎㄧ 鑰匙；is [ɪz] ㄧㄗ 是；not [nɑt] ㄋㄚㄊ 不；do [du] ㄉㄨ 助動詞。",
+      "舊句型：There is a towel in the room. 房間裡有一條毛巾。I need a taxi. 我需要一輛計程車。a [ə] ㄜ 一個；towel [ˈtaʊəl] ㄊㄠ－ㄜㄌ 毛巾；in [ɪn] ㄧㄣ 在……裡；there [ðɛr] ㄉㄝㄦ 存在句功能詞；taxi [ˈtæksɪ] ㄊㄟㄎ－ㄙㄧ 計程車。",
+      "本課只用單數名詞與現在式，不使用縮寫、複數或動詞字尾變化。broken 當形容詞使用；不考過去分詞。another 後直接接單數名詞，不再加 a。",
+      "舊詞預教：it [ɪt] ㄧㄊ 它（天氣句的形式主詞，不必翻譯）；can [kæn] ㄎㄟㄣ 可以；I [aɪ] ㄞ 我；you [ju] ㄧㄨ 你；need [nid] ㄋㄧㄉ 需要；an [ən] ㄜㄣ 一個（母音開頭前）；go [go] ㄍㄡ 去；not [nɑt] ㄋㄚㄊ 不；does [dʌz] ㄉㄚㄗ 第三人稱助動詞。",
+      "變化先教：rain → rains [renz] ㄖㄟㄣㄗ 下雨（it 為第三人稱單數，加 s，念 [z]）；it does not rain 不下雨，does 後 rain 恢復原形。can 後接原形 go 或 stay；can not 的標準合寫形式 cannot [ˈkænɑt] ㄎㄟㄣ－ㄋㄚㄊ 不能，本課不使用縮寫。",
+      "舊文法：because 表原因；if 表條件，不是已確定的原因。本課只練現在式條件＋現在式或 can，不延伸 will 或假設語氣。",
+      "掌握判準：不同例句獨立正確運用2–3次；跟讀不等於掌握。先確認 noisy（吵）與 dirty（髒）的差異。"
+    ],
+    "practice": [
+      "先分別複習第43堂存在句、第44堂原因句、第45堂條件句。依 dialog 順序先教後練，答對進階，錯誤只訂正錯處。",
+      "獨立造句：依序只給 dialog 第1、2、4、8、9、10、11、16、17句中文，依實際掌握選題，不先給英文。",
+      "聽力：只朗讀 dialog 第3、5、6、7、12、13、14、15、18句，逐題等待中文回答。旅遊情境：先問房間有無毛巾或枕頭，再獨立說換房原因；另以天氣情境練條件句。只用 dialog 已教句型。",
+      "一次一題，等待完整回答或明確要求提示；不考拼字，不因填時間而重複熟句。"
+    ],
+    "plan": "19:00–19:05 舊詞與舊文法複習；19:05–19:15 舊詞發音補強；19:15–19:25 舊文法補強；19:25–19:45 文法口說及獨立造句；19:45–19:55 聽力及旅遊情境；19:55–20:00 訂正與總結。共60分鐘。",
+    "quiz": [
+      [
+        "There are two pillows in the room. 的意思？",
+        "房間裡有兩個枕頭。"
+      ],
+      [
+        "There is no shampoo in the room. 的意思？",
+        "房間裡沒有洗髮精。"
+      ],
+      [
+        "房間裡沒有牙刷。",
+        "There are no toothbrushes in the room."
+      ],
+      [
+        "房間裡有毛巾嗎？",
+        "Is there a towel in the room?"
+      ],
+      [
+        "The room is not quiet. 的意思？",
+        "房間不安靜。"
+      ],
+      [
+        "我需要另一間房，因為房間很吵。",
+        "I need another room because the room is noisy."
+      ],
+      [
+        "你為什麼需要另一間房？",
+        "Why do you need another room?"
+      ],
+      [
+        "如果下雨，我可以待在裡面。",
+        "If it rains, I can stay inside."
+      ],
+      [
+        "If it does not rain, I can go outside. 的意思？",
+        "如果沒有下雨，我可以去外面。"
+      ],
+      [
+        "If it rains, I cannot go outside. 的意思？",
+        "如果下雨，我不能去外面。"
+      ]
+    ]
   }
 ]
