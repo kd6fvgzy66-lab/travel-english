@@ -3453,5 +3453,176 @@
         "如果下雨，我不能去外面。"
       ]
     ]
+  },
+  {
+    "number": 47,
+    "date": "2026-12-27",
+    "title": "旅遊進階：should 表達建議與詢問建議",
+    "words": [
+      [
+        "should",
+        "/ʃʊd/",
+        "[ʃʊd]",
+        "ㄕㄨㄉ",
+        "應該、建議（情態助動詞）；後接原形動詞"
+      ],
+      [
+        "rest",
+        "/rest/",
+        "[rɛst]",
+        "ㄖㄝㄙㄊ",
+        "休息（動詞）"
+      ],
+      [
+        "drink",
+        "/drɪŋk/",
+        "[drɪŋk]",
+        "ㄉㄖㄧㄥㄎ",
+        "喝（動詞）；drink water 喝水；曾出現在基礎情境問句，本課正式補教"
+      ],
+      [
+        "medicine",
+        "/ˈmedɪsən/",
+        "[ˈmɛdəsən]",
+        "ㄇㄝ－ㄉㄜ－ㄙㄣ",
+        "藥（本課作不可數名詞）；take medicine 吃藥"
+      ],
+      [
+        "pharmacy",
+        "/ˈfɑːrməsi/",
+        "[ˈfɑrməsɪ]",
+        "ㄈㄚㄦ－ㄇㄜ－ㄙㄧ",
+        "藥局（可數名詞）；go to a pharmacy 去一家藥局"
+      ]
+    ],
+    "review": [
+      "歷史核對：GitHub 第20、22–46堂及五個基礎主題；第1–19、21堂完整正式教材未確認，不能保證新詞從未學過。drink 曾在基礎情境問句出現，未見正式單字解說，今日補教。",
+      "舊詞（第35堂）：feel [fil] ㄈㄧㄌ 感覺；sick [sɪk] ㄙㄧㄎ 不舒服；dizzy [ˈdɪzɪ] ㄉㄧ－ㄗㄧ 頭暈；doctor [ˈdɑktɚ] ㄉㄚㄎ－ㄊㄜㄦ 醫生；need [nid] ㄋㄧㄉ 需要。water [ˈwɔtɚ] ㄨㄛ－ㄊㄜㄦ 水（基礎餐廳主題）；take [tek] ㄊㄟㄎ 拿、服用（第26堂曾教搭乘，本課補充 take medicine 搭配）；go [go] ㄍㄡ 去、to [tu] ㄊㄨ 到（第27堂）。",
+      "功能詞複習：I [aɪ] ㄞ 我；you [ju] ㄧㄨ 你；a [ə] ㄜ 一個；not [nɑt] ㄋㄚㄊ 不；yes [jɛs] ㄧㄝㄙ 是的；no [no] ㄋㄡ 不。a pharmacy 一家藥局；water、medicine 本課不加 a。",
+      "舊文法：第33堂 Can I get a blanket?（詢問能否）；第45堂 can + 原形動詞、cannot + 原形動詞。本課 should 表建議，不等於 can 表能力或許可。先教肯定、否定、疑問及短答，再練習；should 不因主詞改變，不加 s，後面不加 to，動詞用原形。",
+      "本課只練 I、you 與 should；不教過去式、縮寫、其他情態助動詞或新的條件句。醫療句型僅為語言練習，實際用藥須依專業指示。"
+    ],
+    "dialog": [
+      [
+        "I feel sick.",
+        "我覺得不舒服。",
+        "舊句型（第35堂）：I + feel + 形容詞 sick。"
+      ],
+      [
+        "I feel dizzy.",
+        "我覺得頭暈。",
+        "舊句型（第35堂）：I + feel + dizzy。"
+      ],
+      [
+        "You should rest.",
+        "你應該休息。",
+        "新核心肯定公式：主詞 + should + 原形動詞。should 表建議；rest 不加 s 或 to。"
+      ],
+      [
+        "You should drink water.",
+        "你應該喝水。",
+        "you + should + drink + water；drink 用原形，water 不加 a。"
+      ],
+      [
+        "You should go to a pharmacy.",
+        "你應該去一家藥局。",
+        "should + go 原形；go to + 地點；a pharmacy 一家藥局。"
+      ],
+      [
+        "You should not go outside.",
+        "你不應該去外面。",
+        "否定公式：主詞 + should + not + 原形動詞；go outside 是第45堂舊片語。"
+      ],
+      [
+        "Should I rest?",
+        "我應該休息嗎？",
+        "疑問公式：Should + 主詞 + 原形動詞？should 移到主詞前，不使用 do。"
+      ],
+      [
+        "Should I drink water?",
+        "我應該喝水嗎？",
+        "Should + I + drink + water？drink 保持原形。"
+      ],
+      [
+        "Should I take medicine?",
+        "我應該吃藥嗎？",
+        "Should + I + take + medicine？take medicine 表服藥；medicine 此處不可數。"
+      ],
+      [
+        "Should I go to a pharmacy?",
+        "我應該去一家藥局嗎？",
+        "Should + I + go + to a pharmacy？to 屬於 go to 地點，不是 should to。"
+      ],
+      [
+        "Yes, you should.",
+        "是的，你應該。",
+        "肯定短答：Yes, + 主詞 + should。"
+      ],
+      [
+        "No, you should not.",
+        "不，你不應該。",
+        "否定短答：No, + 主詞 + should not。"
+      ],
+      [
+        "I need a doctor.",
+        "我需要醫生。",
+        "舊句型（第35堂）：I + need + a doctor。"
+      ],
+      [
+        "You should rest because you feel sick.",
+        "你應該休息，因為你覺得不舒服。",
+        "整合舊文法第44堂：結果完整句 + because + 原因完整句；先掌握 should 再練。because [bɪˈkɔz] ㄅㄧ－ㄎㄛㄗ 因為。"
+      ]
+    ],
+    "practice": [
+      "先複習第1、2、13句及舊功能詞，再教五個詞與第3–12句；最後才整合第14句。",
+      "獨立造句：依序給第3、4、5、6、7、8、9、10句中文，每次一題，等待完整英文回答。不同例句獨立正確2–3次才視為初步掌握。",
+      "聽力：只朗讀第3、5、6、9、14句英文，不先給中文；第14句在完成基礎練習後使用。",
+      "旅遊情境：旅客不舒服，用第1或2句描述，再用第7、8或10句詢問建議；老師只用第3、4、11、12句作語言示範。用藥問題只作翻譯，不提供個人用藥建議。",
+      "一次一題，不搶答，不主動提示，不考拼字；答對進階，錯誤只訂正錯處。"
+    ],
+    "plan": "19:00–19:05 舊詞與舊文法複習；19:05–19:15 新詞與發音；19:15–19:25 單一新文法；19:25–19:45 文法口說及獨立造句；19:45–19:55 聽力及旅遊情境；19:55–20:00 訂正與總結。共60分鐘。",
+    "quiz": [
+      [
+        "should 是什麼意思？",
+        "應該、建議"
+      ],
+      [
+        "pharmacy 是什麼意思？",
+        "藥局"
+      ],
+      [
+        "你應該休息。",
+        "You should rest."
+      ],
+      [
+        "你應該喝水。",
+        "You should drink water."
+      ],
+      [
+        "You should go to a pharmacy. 的意思？",
+        "你應該去一家藥局。"
+      ],
+      [
+        "你不應該去外面。",
+        "You should not go outside."
+      ],
+      [
+        "我應該休息嗎？",
+        "Should I rest?"
+      ],
+      [
+        "Should I take medicine? 的意思？",
+        "我應該吃藥嗎？"
+      ],
+      [
+        "我應該去一家藥局嗎？",
+        "Should I go to a pharmacy?"
+      ],
+      [
+        "You should rest because you feel sick. 的意思？",
+        "你應該休息，因為你覺得不舒服。"
+      ]
+    ]
   }
 ]
