@@ -3624,5 +3624,165 @@
         "你應該休息，因為你覺得不舒服。"
       ]
     ]
+  },
+  {
+    "number": 48,
+    "date": "2026-12-28",
+    "title": "交通進階：will 表達未來行程",
+    "words": [
+      [
+        "will",
+        "/wɪl/",
+        "[wɪl]",
+        "ㄨㄧㄌ",
+        "將會（助動詞）"
+      ],
+      [
+        "tomorrow",
+        "/təˈmɑːroʊ/",
+        "[təˈmɑro]",
+        "ㄊㄜ－ㄇㄚ－ㄖㄡ",
+        "明天"
+      ],
+      [
+        "tonight",
+        "/təˈnaɪt/",
+        "[təˈnaɪt]",
+        "ㄊㄜ－ㄋㄞㄊ",
+        "今晚"
+      ],
+      [
+        "visit",
+        "/ˈvɪzɪt/",
+        "[ˈvɪzɪt]",
+        "ㄨㄧ－ㄗㄧㄊ",
+        "造訪（動詞）"
+      ],
+      [
+        "museum",
+        "/mjuˈziːəm/",
+        "[mjuˈziəm]",
+        "ㄇㄧㄨ－ㄗㄧ－ㄜㄇ",
+        "博物館（可數名詞）"
+      ]
+    ],
+    "review": [
+      "歷史核對：現存第20、22–47堂與五個基礎主題；第1–19、21堂完整教材未確認。",
+      "舊詞：I [aɪ] ㄞ 我；you [ju] ㄧㄨ 你；the [ðə] ㄉㄜ 特定的；not [nɑt] ㄋㄚㄊ 不；yes [jɛs] ㄧㄝㄙ 是；no [no] ㄋㄡ 不；stay [ste] ㄙㄊㄟ 停留；inside [ˈɪnsaɪd] ㄧㄣ－ㄙㄞㄉ 裡面；rest [rɛst] ㄖㄝㄙㄊ 休息；leave [liv] ㄌㄧㄨ 離開（第23、25堂）；arrive [əˈraɪv] ㄜ－ㄖㄞㄨ 抵達（第25堂）。",
+      "第47堂 should 表建議，今天 will 表未來安排；兩者後接原形，但不可直接連用。第39堂 yesterday 表昨天；今天 tomorrow、tonight 表未來時間。",
+      "will 不加 s，後接原形，不加 to；否定 will not；問句將 will 移到主詞前。本課不使用縮寫，不新增其他未來式。the museum 指雙方知道的博物館。時間詞放句尾，不加介系詞。"
+    ],
+    "dialog": [
+      [
+        "You should rest.",
+        "你應該休息。",
+        "第47堂舊句：should + 原形，表示建議。"
+      ],
+      [
+        "I will rest tonight.",
+        "我今晚會休息。",
+        "肯定：主詞 + will + 原形動詞 + 時間。rest 不變化。"
+      ],
+      [
+        "I will leave tomorrow.",
+        "我明天會離開。",
+        "will + leave；tomorrow 放句尾。"
+      ],
+      [
+        "I will arrive tonight.",
+        "我今晚會抵達。",
+        "will + arrive；tonight 放句尾。"
+      ],
+      [
+        "I will visit the museum tomorrow.",
+        "我明天會去參觀博物館。",
+        "visit + 受詞 the museum；will 後用原形。"
+      ],
+      [
+        "I will stay inside tonight.",
+        "我今晚會待在室內。",
+        "第45堂舊片語 stay inside，搭配 will。"
+      ],
+      [
+        "I will not leave tonight.",
+        "我今晚不會離開。",
+        "否定：主詞 + will + not + 原形動詞。"
+      ],
+      [
+        "I will not visit the museum tomorrow.",
+        "我明天不會去參觀博物館。",
+        "will not + visit；不使用 do。"
+      ],
+      [
+        "Will you leave tomorrow?",
+        "你明天會離開嗎？",
+        "疑問：Will + 主詞 + 原形動詞 + 時間？"
+      ],
+      [
+        "Will you visit the museum tomorrow?",
+        "你明天會去參觀博物館嗎？",
+        "Will 移至 you 前；visit 保持原形。"
+      ],
+      [
+        "Yes, I will.",
+        "是的，我會。",
+        "肯定短答：Yes, I will。"
+      ],
+      [
+        "No, I will not.",
+        "不，我不會。",
+        "否定短答：No, I will not。"
+      ]
+    ],
+    "practice": [
+      "先複習第1句與舊詞，再教新詞及肯定、否定、疑問、短答公式。",
+      "獨立造句：逐題給第2–10句中文，依掌握程度選題；不同例句獨立正確2–3次再進階。",
+      "聽力：只朗讀第3、4、6、8、10句英文，等待完整中文回答。",
+      "旅遊情境：老師用第9或10句詢問明日行程，學員用第11或12句短答，再用第3或5句說明行程。",
+      "一次一題，不搶答、不催促、不考拼字；答對進階。"
+    ],
+    "plan": "19:00–19:05 舊詞與舊文法；19:05–19:15 新詞與發音；19:15–19:25 單一新文法；19:25–19:45 文法口說及獨立造句；19:45–19:55 聽力及旅遊情境；19:55–20:00 訂正與總結。共60分鐘。",
+    "quiz": [
+      [
+        "will 的意思？",
+        "將會"
+      ],
+      [
+        "tomorrow 的意思？",
+        "明天"
+      ],
+      [
+        "tonight 的意思？",
+        "今晚"
+      ],
+      [
+        "museum 的意思？",
+        "博物館"
+      ],
+      [
+        "我今晚會休息。",
+        "I will rest tonight."
+      ],
+      [
+        "我明天會離開。",
+        "I will leave tomorrow."
+      ],
+      [
+        "I will visit the museum tomorrow. 的意思？",
+        "我明天會去參觀博物館。"
+      ],
+      [
+        "我今晚不會離開。",
+        "I will not leave tonight."
+      ],
+      [
+        "你明天會離開嗎？",
+        "Will you leave tomorrow?"
+      ],
+      [
+        "No, I will not. 的意思？",
+        "不，我不會。"
+      ]
+    ]
   }
 ]
