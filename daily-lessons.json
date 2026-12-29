@@ -3784,5 +3784,117 @@
         "不，我不會。"
       ]
     ]
+  },
+  {
+    "number": 49,
+    "date": "2026-12-29",
+    "title": "交通進階：must 表達必要與禁止",
+    "words": [
+      [
+        "must",
+        "/mʌst/",
+        "[mʌst]",
+        "ㄇㄚㄙㄊ",
+        "必須；助動詞，後接原形"
+      ],
+      [
+        "must not",
+        "/mʌst nɑːt/",
+        "[mʌst nɑt]",
+        "ㄇㄚㄙㄊ ㄋㄚㄊ",
+        "不得、禁止；不是不必"
+      ]
+    ],
+    "review": [
+      "歷史核對：現存第20、22–48堂及五個基礎主題；第1–19、21堂完整教材未確認。",
+      "舊詞：I 我、you 你、my 我的、passport 護照、show 出示（31堂）、wait 等待（28堂）、here 這裡（23堂）、leave 離開（23堂）、rest 休息（47堂）、tonight 今晚（48堂）、outside 外面（45堂）、go 去（27堂）、not 不。",
+      "舊文法：47堂 should 表建議，48堂 will 表未來；must 表必要或規則，三者均接原形，不直接連用。"
+    ],
+    "dialog": [
+      [
+        "You must wait here.",
+        "你必須在這裡等待。",
+        "肯定：主詞 + must + 原形動詞；不加 to 或 s。wait here 在這裡等待。"
+      ],
+      [
+        "I must show my passport.",
+        "我必須出示我的護照。",
+        "must + show；my passport 我的護照。"
+      ],
+      [
+        "I must leave tonight.",
+        "我今晚必須離開。",
+        "must + leave；tonight 放句尾。"
+      ],
+      [
+        "You must not go outside.",
+        "你不得到外面去。",
+        "否定：主詞 + must + not + 原形動詞；表示禁止，不是不必。"
+      ],
+      [
+        "You must not leave.",
+        "你不得離開。",
+        "must not + leave；不使用 do。"
+      ],
+      [
+        "You should rest.",
+        "你應該休息。",
+        "47堂舊文法：should 表建議，不等於 must。"
+      ],
+      [
+        "I will leave tonight.",
+        "我今晚會離開。",
+        "48堂舊文法：will 表未來，不等於 must。"
+      ]
+    ],
+    "practice": [
+      "先複習舊詞，再教 must 與 must not；本課不教疑問句或不必的說法。",
+      "獨立造句：逐題給第1–5句中文，等待完整回答；不同例句獨立正確2–3次再進階。",
+      "聽力：朗讀第1、2、4、5句，不先給中文。",
+      "旅遊情境：機場人員用第1、4或5句說明規則，學員翻譯並用第2句描述必要事項。最後比較第3、6、7句的語氣。"
+    ],
+    "plan": "19:00–19:05 複習；19:05–19:15 新詞與發音；19:15–19:25 單一新文法；19:25–19:45 口說及獨立造句；19:45–19:55 聽力及情境；19:55–20:00 訂正與總結。共60分鐘。",
+    "quiz": [
+      [
+        "must 的意思？",
+        "必須"
+      ],
+      [
+        "must not 的意思？",
+        "不得、禁止"
+      ],
+      [
+        "你必須在這裡等待。",
+        "You must wait here."
+      ],
+      [
+        "我必須出示我的護照。",
+        "I must show my passport."
+      ],
+      [
+        "我今晚必須離開。",
+        "I must leave tonight."
+      ],
+      [
+        "你不得到外面去。",
+        "You must not go outside."
+      ],
+      [
+        "你不得離開。",
+        "You must not leave."
+      ],
+      [
+        "You should rest. 的意思？",
+        "你應該休息。"
+      ],
+      [
+        "I will leave tonight. 的意思？",
+        "我今晚會離開。"
+      ],
+      [
+        "must 後面接什麼？",
+        "原形動詞"
+      ]
+    ]
   }
 ]
