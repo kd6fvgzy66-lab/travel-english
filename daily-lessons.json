@@ -3896,5 +3896,125 @@
         "原形動詞"
       ]
     ]
+  },
+  {
+    "number": 50,
+    "date": "2026-12-30",
+    "title": "統整複習：should、will 與 must 旅遊口說",
+    "words": [],
+    "review": [
+      "第47–49堂三堂新文法後統整，不新增核心文法或新詞。歷史檔現存第20、22–49堂，第1–19、21堂完整教材未確認。",
+      "舊詞：should [ʃʊd] ㄕㄨㄉ 應該；will [wɪl] ㄨㄧㄌ 將會；must [mʌst] ㄇㄚㄙㄊ 必須；not [nɑt] ㄋㄚㄊ 不；I [aɪ] ㄞ 我；you [ju] ㄧㄨ 你；my [maɪ] ㄇㄞ 我的。",
+      "舊詞：rest [rɛst] ㄖㄝㄙㄊ 休息；drink [drɪŋk] ㄉㄖㄧㄥㄎ 喝；water [ˈwɔtɚ] ㄨㄛ－ㄊㄜㄦ 水；leave [liv] ㄌㄧㄨ 離開；tomorrow [təˈmɑro] ㄊㄜ－ㄇㄚ－ㄖㄡ 明天；tonight [təˈnaɪt] ㄊㄜ－ㄋㄞㄊ 今晚。",
+      "舊詞：show [ʃo] ㄕㄡ 出示；passport [ˈpæspɔrt] ㄆㄚㄙ－ㄆㄛㄦㄊ 護照；wait [wet] ㄨㄟㄊ 等待；here [hɪr] ㄏㄧㄦ 這裡。",
+      "三者後接原形動詞，不加 to 或 s，不直接連用。should 表建議、will 表未來、must 表必要；must not 表禁止，不是不必。只複習已教的 should、will 疑問句，不新增 must 疑問句。"
+    ],
+    "dialog": [
+      [
+        "You should rest.",
+        "你應該休息。",
+        "第47堂：主詞 + should + 原形動詞，表示建議。"
+      ],
+      [
+        "You should drink water.",
+        "你應該喝水。",
+        "should + drink；water 不加 a。"
+      ],
+      [
+        "Should I rest?",
+        "我應該休息嗎？",
+        "Should + 主詞 + 原形動詞？"
+      ],
+      [
+        "I will leave tomorrow.",
+        "我明天會離開。",
+        "第48堂：主詞 + will + 原形動詞，表示未來。"
+      ],
+      [
+        "I will not leave tonight.",
+        "我今晚不會離開。",
+        "主詞 + will + not + 原形動詞。"
+      ],
+      [
+        "Will you leave tomorrow?",
+        "你明天會離開嗎？",
+        "Will + 主詞 + 原形動詞？"
+      ],
+      [
+        "I must show my passport.",
+        "我必須出示我的護照。",
+        "第49堂：主詞 + must + 原形動詞，表示必要。"
+      ],
+      [
+        "I must wait here.",
+        "我必須在這裡等待。",
+        "must + wait；here 表地點。"
+      ],
+      [
+        "You must not leave.",
+        "你不得離開。",
+        "主詞 + must + not + 原形動詞，表示禁止。"
+      ],
+      [
+        "I must leave tonight.",
+        "我今晚必須離開。",
+        "must 表必要；與 will 表未來不同。"
+      ],
+      [
+        "I will leave tonight.",
+        "我今晚會離開。",
+        "will 表未來；不表示必須。"
+      ]
+    ],
+    "practice": [
+      "先複習舊詞及三種公式，再按第1–3、4–6、7–9句分組口說。",
+      "獨立造句：逐題給第2、4、5、7、8、9句中文；依實際表現選題，每種文法以不同例句獨立正確2–3次為建議判準。",
+      "比較第10、11句，說明必須與將會的差異。",
+      "聽力：只朗讀第1、4、7、9句英文，不先給中文。旅遊情境：老師以第3或6句提問，學員先翻譯，再用第1或4句描述建議或行程；機場規則使用第7–9句。",
+      "一次一題，等待完整回答，不搶答、不考拼字；答對進階，不為填時間重複。"
+    ],
+    "plan": "19:00–19:05 舊詞與舊文法；19:05–19:15 舊詞發音補強；19:15–19:25 三種舊文法比較；19:25–19:45 口說及獨立造句；19:45–19:55 聽力及旅遊情境；19:55–20:00 訂正與總結。共60分鐘。",
+    "quiz": [
+      [
+        "你應該休息。",
+        "You should rest."
+      ],
+      [
+        "你應該喝水。",
+        "You should drink water."
+      ],
+      [
+        "我應該休息嗎？",
+        "Should I rest?"
+      ],
+      [
+        "我明天會離開。",
+        "I will leave tomorrow."
+      ],
+      [
+        "我今晚不會離開。",
+        "I will not leave tonight."
+      ],
+      [
+        "你明天會離開嗎？",
+        "Will you leave tomorrow?"
+      ],
+      [
+        "我必須出示我的護照。",
+        "I must show my passport."
+      ],
+      [
+        "我必須在這裡等待。",
+        "I must wait here."
+      ],
+      [
+        "你不得離開。",
+        "You must not leave."
+      ],
+      [
+        "I must leave tonight. 與 I will leave tonight. 有何差異？",
+        "前者表示今晚必須離開，後者表示今晚會離開。"
+      ]
+    ]
   }
 ]
