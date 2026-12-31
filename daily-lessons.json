@@ -4016,5 +4016,100 @@
         "前者表示今晚必須離開，後者表示今晚會離開。"
       ]
     ]
+  },
+  {
+    "number": 51,
+    "date": "2026-12-31",
+    "title": "旅遊進階：Could you 禮貌請求協助",
+    "words": [
+      [
+        "could",
+        "/kʊd/",
+        "[kʊd]",
+        "ㄎㄨㄉ",
+        "可以、能否；本堂只教 Could you + 原形動詞 的禮貌請求"
+      ]
+    ],
+    "review": [
+      "歷史核對：現存第20、22–50堂及五個基礎主題未見 could 正式教學；第1–19、21堂完整教材未確認。",
+      "舊詞補強：you [ju] ㄧㄨ 你；I [aɪ] ㄞ 我；my [maɪ] ㄇㄞ 我的；help [hɛlp] ㄏㄝㄌㄆ 幫助（35堂）；show [ʃo] ㄕㄡ 出示（31堂）；wait [wet] ㄨㄟㄊ 等待（28堂）；here [hɪr] ㄏㄧㄦ 這裡（23堂）；me [mi] ㄇㄧ 我（受詞，help me 幫助我）；please [pliz] ㄆㄌㄧㄗ 請（餐廳基礎主題）；passport [ˈpæspɔrt] ㄆㄚㄙ－ㄆㄛㄦㄊ 護照；luggage [ˈlʌɡɪdʒ] ㄌㄚ－ㄍㄧㄐ 行李；check [tʃɛk] ㄑㄧㄝㄎ 檢查（30堂）；can [kæn] ㄎㄟㄣ 可以。",
+      "舊文法：Can I + 原形動詞？詢問自己能否做某事（飯店基礎主題）；should、will、must（47–49堂）後也接原形。"
+    ],
+    "dialog": [
+      [
+        "Could you help me, please?",
+        "可以請你幫我嗎？",
+        "Could + you + 原形動詞 + 其他成分 + please？禮貌請對方做事；could 不加 s，動詞不加 to 或 s，不使用 do。me 是 help 的受詞；please 可放句尾。"
+      ],
+      [
+        "Could you wait here, please?",
+        "可以請你在這裡等嗎？",
+        "Could you + wait；here 表地點。"
+      ],
+      [
+        "Could you check my passport, please?",
+        "可以請你檢查我的護照嗎？",
+        "Could you + check；my passport 我的護照。"
+      ],
+      [
+        "Could you check my luggage, please?",
+        "可以請你檢查我的行李嗎？",
+        "Could you + check；my luggage 我的行李。"
+      ],
+      [
+        "Can I leave my luggage here?",
+        "我可以把行李寄放在這裡嗎？",
+        "舊句型：Can I 詢問自己的行動；leave 留下。與 Could you 請對方行動不同。"
+      ]
+    ],
+    "practice": [
+      "先複習所有必要詞，尤其 me 的受詞用法，再教 could 發音及禮貌請求公式；不延伸過去能力、否定或其他疑問形式。",
+      "獨立造句：逐題給第1–4句中文，等待完整回答；不同例句獨立正確2–3次再進階。",
+      "聽力：只朗讀第2、3、4句英文，先不給中文。",
+      "情境：機場請工作人員協助、檢查護照或行李；飯店比較第1、5句。僅用已教句型，一次一題，不考拼字。"
+    ],
+    "plan": "19:00–19:05 舊詞與舊文法；19:05–19:15 新詞與發音；19:15–19:25 單一新文法；19:25–19:45 口說及獨立造句；19:45–19:55 聽力及情境；19:55–20:00 訂正與總結。共60分鐘。",
+    "quiz": [
+      [
+        "Could you 在本課用來做什麼？",
+        "禮貌請求對方做事"
+      ],
+      [
+        "Could you 後接什麼動詞形式？",
+        "原形動詞"
+      ],
+      [
+        "可以請你幫我嗎？",
+        "Could you help me, please?"
+      ],
+      [
+        "可以請你在這裡等嗎？",
+        "Could you wait here, please?"
+      ],
+      [
+        "可以請你檢查我的護照嗎？",
+        "Could you check my passport, please?"
+      ],
+      [
+        "可以請你檢查我的行李嗎？",
+        "Could you check my luggage, please?"
+      ],
+      [
+        "Could you help me, please? 的意思？",
+        "可以請你幫我嗎？"
+      ],
+      [
+        "me 在 help me 中的意思？",
+        "我（受詞）"
+      ],
+      [
+        "Can I leave my luggage here? 的意思？",
+        "我可以把行李寄放在這裡嗎？"
+      ],
+      [
+        "Can I 與 Could you 在本課的差異？",
+        "前者詢問自己能否做事，後者禮貌請對方做事"
+      ]
+    ]
   }
 ]
